@@ -105,6 +105,7 @@ NEW += [
  ("Games & Weeks", "Most Points by a Wide Receiver (Game)", "player_wr", "max", "The most fantasy points scored by one starting wide receiver in a game." + S21),
  ("Games & Weeks", "Most Points by a Tight End (Game)", "player_te", "max", "The most fantasy points scored by one starting tight end in a game." + S21),
  ("Games & Weeks", "Most Points by a Kicker (Game)", "player_k", "max", "The most fantasy points scored by one starting kicker in a game." + S21),
+ ("Games & Weeks", "Most Points: Defense + the Offense It Faced", "def_stack", "max", "The most fantasy points from one started defense plus every offensive player the same manager started that week from the NFL team the defense was playing: the defense and the opposing starters together, one manager, one week. Counted since 2021, the first Sleeper season."),
  ("Games & Weeks", "Most Points by a Defense (Game)", "player_def", "max", "The most fantasy points scored by one starting defense/special teams in a game." + S21),
  ("Sit / Start", "Best Sit/Start % (Career)", "sitstart_career", "max", "The best Toss-up % across a career: of the sit/start calls that were projected within 2 points of each other, the share where the starter finished above replacement and the bench option did not (the Sit/Start tool's Toss-up %). At least 10 toss-ups." + S21),
  ("Sit / Start", "Best Sit/Start % (Season)", "sitstart_season", "max", "The best Toss-up % in one season (the Sit/Start tool's Toss-up %), with at least 10 toss-ups." + S21),
