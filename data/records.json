@@ -50382,6 +50382,490 @@
    "verified": true
   },
   {
+   "id": "most-points-defense-the-offense-it-faced",
+   "name": "Most Points: Defense + the Offense It Faced",
+   "category": "Games & Weeks",
+   "source": "computed",
+   "metric": "def_stack",
+   "direction": "max",
+   "value": "46.66 (SF 22.36 + Brock Bowers 24.30)",
+   "value_num": 46.66,
+   "when": "Week 9 - 2026",
+   "holder": "Steven",
+   "holders": [
+    "Steven"
+   ],
+   "league_level": false,
+   "team": "No Country For Old Men",
+   "notes": [],
+   "evidence": [],
+   "replay": {
+    "season": 2026,
+    "week": 9,
+    "rid": 7,
+    "opp_rid": 8,
+    "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=9.7.8"
+   },
+   "previous": null,
+   "ties": [],
+   "locked": false,
+   "status": "active",
+   "era_pair": null,
+   "size_sensitive": false,
+   "needs_definition": null,
+   "engine_gap": null,
+   "definition": "The most fantasy points from one started defense plus every offensive player the same manager started that week from the NFL team the defense was playing: the defense and the opposing starters together, one manager, one week. Counted since 2021, the first Sleeper season.",
+   "updated": "2026-11-28",
+   "leaderboard": [
+    {
+     "value": "46.66 (SF 22.36 + Brock Bowers 24.30)",
+     "holder": "Steven",
+     "when": "Week 9 - 2026",
+     "replay": {
+      "season": 2026,
+      "week": 9,
+      "rid": 7,
+      "opp_rid": 8,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=9.7.8"
+     }
+    },
+    {
+     "value": "45.31 (CLE 6.81 + Tony Pollard 38.50)",
+     "holder": "Christian",
+     "when": "Week 7 - 2026",
+     "replay": {
+      "season": 2026,
+      "week": 7,
+      "rid": 9,
+      "opp_rid": 1,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=7.9.1"
+     },
+     "detail": {
+      "kind": "facts",
+      "title": "Defense + the offense it faced · Week 7, 2026",
+      "blocks": [
+       {
+        "head": "Christian",
+        "chip": null,
+        "rows": [
+         [
+          "CLE defense",
+          "6.81 pts"
+         ],
+         [
+          "Tony Pollard (RB, TEN)",
+          "38.50 pts"
+         ],
+         [
+          "Total",
+          "45.31 pts"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "41.82 (TB -3.00 + Dak Prescott 25.92 + CeeDee Lamb 18.90)",
+     "holder": "Tommy",
+     "when": "Week 1 - 2021",
+     "replay": {
+      "season": 2021,
+      "week": 1,
+      "rid": 9,
+      "opp_rid": 5,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=1.9.5&season=2021"
+     },
+     "detail": {
+      "kind": "facts",
+      "title": "Defense + the offense it faced · Week 1, 2021",
+      "blocks": [
+       {
+        "head": "Tommy",
+        "chip": null,
+        "rows": [
+         [
+          "TB defense",
+          "-3.00 pts"
+         ],
+         [
+          "Dak Prescott (QB, DAL)",
+          "25.92 pts"
+         ],
+         [
+          "CeeDee Lamb (WR, DAL)",
+          "18.90 pts"
+         ],
+         [
+          "Total",
+          "41.82 pts"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "41.68 (LAC 9.18 + Tyjae Spears 7.10 + Calvin Ridley 25.40)",
+     "holder": "Steven",
+     "when": "Week 10 - 2024",
+     "replay": {
+      "season": 2024,
+      "week": 10,
+      "rid": 7,
+      "opp_rid": 10,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=10.7.10&season=2024"
+     },
+     "detail": {
+      "kind": "facts",
+      "title": "Defense + the offense it faced · Week 10, 2024",
+      "blocks": [
+       {
+        "head": "Steven",
+        "chip": null,
+        "rows": [
+         [
+          "LAC defense",
+          "9.18 pts"
+         ],
+         [
+          "Tyjae Spears (RB, TEN)",
+          "7.10 pts"
+         ],
+         [
+          "Calvin Ridley (WR, TEN)",
+          "25.40 pts"
+         ],
+         [
+          "Total",
+          "41.68 pts"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "41.19 (SF 3.19 + Michael Wilson 38.00)",
+     "holder": "Ben",
+     "when": "Week 11 - 2025",
+     "replay": {
+      "season": 2025,
+      "week": 11,
+      "rid": 2,
+      "opp_rid": 9,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=11.2.9&season=2025"
+     },
+     "detail": {
+      "kind": "facts",
+      "title": "Defense + the offense it faced · Week 11, 2025",
+      "blocks": [
+       {
+        "head": "Ben",
+        "chip": null,
+        "rows": [
+         [
+          "SF defense",
+          "3.19 pts"
+         ],
+         [
+          "Michael Wilson (WR, ARI)",
+          "38.00 pts"
+         ],
+         [
+          "Total",
+          "41.19 pts"
+         ]
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "by_season": [
+    {
+     "s": 2026,
+     "n": 46.66,
+     "value": "46.66 (SF 22.36 + Brock Bowers 24.30)",
+     "holder": "Steven",
+     "holders": [
+      "Steven"
+     ],
+     "when": "Week 9 - 2026",
+     "replay": {
+      "season": 2026,
+      "week": 9,
+      "rid": 7,
+      "opp_rid": 8,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=9.7.8"
+     },
+     "detail": {
+      "kind": "facts",
+      "title": "Defense + the offense it faced · Week 9, 2026",
+      "blocks": [
+       {
+        "head": "Steven",
+        "chip": null,
+        "rows": [
+         [
+          "SF defense",
+          "22.36 pts"
+         ],
+         [
+          "Brock Bowers (TE, LV)",
+          "24.30 pts"
+         ],
+         [
+          "Total",
+          "46.66 pts"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "s": 2025,
+     "n": 41.19,
+     "value": "41.19 (SF 3.19 + Michael Wilson 38.00)",
+     "holder": "Ben",
+     "holders": [
+      "Ben"
+     ],
+     "when": "Week 11 - 2025",
+     "replay": {
+      "season": 2025,
+      "week": 11,
+      "rid": 2,
+      "opp_rid": 9,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=11.2.9&season=2025"
+     },
+     "detail": {
+      "kind": "facts",
+      "title": "Defense + the offense it faced · Week 11, 2025",
+      "blocks": [
+       {
+        "head": "Ben",
+        "chip": null,
+        "rows": [
+         [
+          "SF defense",
+          "3.19 pts"
+         ],
+         [
+          "Michael Wilson (WR, ARI)",
+          "38.00 pts"
+         ],
+         [
+          "Total",
+          "41.19 pts"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "s": 2024,
+     "n": 41.68,
+     "value": "41.68 (LAC 9.18 + Tyjae Spears 7.10 + Calvin Ridley 25.40)",
+     "holder": "Steven",
+     "holders": [
+      "Steven"
+     ],
+     "when": "Week 10 - 2024",
+     "replay": {
+      "season": 2024,
+      "week": 10,
+      "rid": 7,
+      "opp_rid": 10,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=10.7.10&season=2024"
+     },
+     "detail": {
+      "kind": "facts",
+      "title": "Defense + the offense it faced · Week 10, 2024",
+      "blocks": [
+       {
+        "head": "Steven",
+        "chip": null,
+        "rows": [
+         [
+          "LAC defense",
+          "9.18 pts"
+         ],
+         [
+          "Tyjae Spears (RB, TEN)",
+          "7.10 pts"
+         ],
+         [
+          "Calvin Ridley (WR, TEN)",
+          "25.40 pts"
+         ],
+         [
+          "Total",
+          "41.68 pts"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "s": 2023,
+     "n": 34.53,
+     "value": "34.53 (NO 22.93 + Chuba Hubbard 11.60)",
+     "holder": "Jake",
+     "holders": [
+      "Jake"
+     ],
+     "when": "Week 14 - 2023",
+     "replay": {
+      "season": 2023,
+      "week": 14,
+      "rid": 3,
+      "opp_rid": 10,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=14.3.10&season=2023"
+     },
+     "detail": {
+      "kind": "facts",
+      "title": "Defense + the offense it faced · Week 14, 2023",
+      "blocks": [
+       {
+        "head": "Jake",
+        "chip": null,
+        "rows": [
+         [
+          "NO defense",
+          "22.93 pts"
+         ],
+         [
+          "Chuba Hubbard (RB, CAR)",
+          "11.60 pts"
+         ],
+         [
+          "Total",
+          "34.53 pts"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "s": 2022,
+     "n": 39.3,
+     "value": "39.30 (BUF 4.00 + Justin Jefferson 35.30)",
+     "holder": "Aidan",
+     "holders": [
+      "Aidan"
+     ],
+     "when": "Week 10 - 2022",
+     "replay": {
+      "season": 2022,
+      "week": 10,
+      "rid": 1,
+      "opp_rid": 6,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=10.1.6&season=2022"
+     },
+     "detail": {
+      "kind": "facts",
+      "title": "Defense + the offense it faced · Week 10, 2022",
+      "blocks": [
+       {
+        "head": "Aidan",
+        "chip": null,
+        "rows": [
+         [
+          "BUF defense",
+          "4.00 pts"
+         ],
+         [
+          "Justin Jefferson (WR, MIN)",
+          "35.30 pts"
+         ],
+         [
+          "Total",
+          "39.30 pts"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "s": 2021,
+     "n": 41.82,
+     "value": "41.82 (TB -3.00 + Dak Prescott 25.92 + CeeDee Lamb 18.90)",
+     "holder": "Tommy",
+     "holders": [
+      "Tommy"
+     ],
+     "when": "Week 1 - 2021",
+     "replay": {
+      "season": 2021,
+      "week": 1,
+      "rid": 9,
+      "opp_rid": 5,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=1.9.5&season=2021"
+     },
+     "detail": {
+      "kind": "facts",
+      "title": "Defense + the offense it faced · Week 1, 2021",
+      "blocks": [
+       {
+        "head": "Tommy",
+        "chip": null,
+        "rows": [
+         [
+          "TB defense",
+          "-3.00 pts"
+         ],
+         [
+          "Dak Prescott (QB, DAL)",
+          "25.92 pts"
+         ],
+         [
+          "CeeDee Lamb (WR, DAL)",
+          "18.90 pts"
+         ],
+         [
+          "Total",
+          "41.82 pts"
+         ]
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "detail": {
+    "kind": "facts",
+    "title": "Defense + the offense it faced · Week 9, 2026",
+    "blocks": [
+     {
+      "head": "Steven",
+      "chip": null,
+      "rows": [
+       [
+        "SF defense",
+        "22.36 pts"
+       ],
+       [
+        "Brock Bowers (TE, LV)",
+        "24.30 pts"
+       ],
+       [
+        "Total",
+        "46.66 pts"
+       ]
+      ]
+     }
+    ]
+   },
+   "links": null,
+   "verified": true
+  },
+  {
    "id": "highest-projected-point-total",
    "name": "Highest Projected Point Total",
    "category": "Projections & NFL Clock",
@@ -65381,7 +65865,7 @@
      }
     },
     {
-     "value": "22 trades",
+     "value": "23 trades",
      "holder": "Alex",
      "when": "2021-",
      "replay": null,
@@ -66373,6 +66857,18 @@
      [
       2026,
       "Steven",
+      1,
+      1
+     ],
+     [
+      2026,
+      "Alex",
+      1,
+      1
+     ],
+     [
+      2026,
+      "Stephanie",
       1,
       1
      ]

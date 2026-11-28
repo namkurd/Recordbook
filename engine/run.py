@@ -14,13 +14,14 @@ import moments as MO
 import extras as EX
 import txns as TX
 import teams as TM
+import defstack as DS
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RC_BASE = os.environ.get("RC_BASE", "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html")
 args = set(sys.argv[1:]); BASELINE = "--baseline" in args; DRY = "--dry" in args
 TOL = {"rumble_pct": 1.0, "game_pts_adj": 0.15, "league_week_adj": 0.15, "league_week": 0.05, "pf_plus": 0.05, "pa_plus": 0.05}
 
-FORMATS = {**MK.FORMAT, **MO.FORMAT, **EX.FORMAT, **TX.FORMAT}
+FORMATS = {**MK.FORMAT, **MO.FORMAT, **EX.FORMAT, **TX.FORMAT, **DS.FORMAT}
 VERIFY = {"rumble_margin", "bench", "shot_league", "thu_league", "sat_pts", "mnf_overcome", "high_proj", "high_proj_adj"}     # seeded records whose game is in the 2021+ data: Sleeper wins on a mismatch
 NEW_MOMENTS = {"comeback", "blown_lead", "lead_changes", "upset_proj", "over_proj", "under_proj", "thu_pts", "mon_pts", "bench_season", "shot_week", "shot_season"}
 
@@ -121,7 +122,9 @@ def main():
     for k, fn in EXR.items(): M.REGISTRY[k] = (lambda f: (lambda _d: f()))(fn)
     TXR = TX.make(d)
     for k, fn in TXR.items(): M.REGISTRY[k] = (lambda f: (lambda _d: f()))(fn)
-    OWNED = set(MK.REG) - {"trades_league_season", "trades_team_season"} | {"trader_best", "trader_worst"} | set(EXR) | NEW_MOMENTS | set(TXR)
+    DSR = DS.make(d)
+    for k, fn in DSR.items(): M.REGISTRY[k] = (lambda f: (lambda _d: f()))(fn)
+    OWNED = set(MK.REG) - {"trades_league_season", "trades_team_season"} | {"trader_best", "trader_worst"} | set(EXR) | NEW_MOMENTS | set(TXR) | set(DSR)
     doc = json.load(open(f"{ROOT}/data/records.json")); log = []
     for r in doc["records"]:
         if not r["metric"]: continue
