@@ -15660,8 +15660,8 @@
    "by_season": [
     {
      "s": 2026,
-     "n": 149.95,
-     "value": "219.0 (149.95% of League Average)",
+     "n": 149.7,
+     "value": "219.0 (149.70% of League Average)",
      "holder": "Ben",
      "holders": [
       "Ben"
@@ -18152,7 +18152,7 @@
      }
     },
     {
-     "value": "71.59 (49.02% of League Average)",
+     "value": "71.59 (48.93% of League Average)",
      "holder": "Jake",
      "when": "Week 2 - 2026",
      "replay": {
@@ -18444,6 +18444,152 @@
      }
     },
     {
+     "value": "73.45 (50.21% of League Average)",
+     "holder": "Aidan",
+     "when": "Week 12 - 2026",
+     "replay": {
+      "season": 2026,
+      "week": 12,
+      "rid": 1,
+      "opp_rid": 3,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=12.1.3"
+     },
+     "cards": {
+      "season": 2026,
+      "week": 12,
+      "teams": [
+       {
+        "rid": 1,
+        "name": "Aidan",
+        "team": "Hot Ones Time Machine",
+        "won": false,
+        "act": 73.45,
+        "rumbles": 0,
+        "vs_field": 0,
+        "season_rumbles": 53,
+        "w": 2,
+        "l": 10,
+        "players": [
+         {
+          "pos": "RB",
+          "name": "Saquon Barkley",
+          "pts": 0.7
+         },
+         {
+          "pos": "RB",
+          "name": "Cam Skattebo",
+          "pts": 8.3
+         },
+         {
+          "pos": "TE",
+          "name": "Isaiah Likely",
+          "pts": 4.5
+         },
+         {
+          "pos": "RB",
+          "name": "Breece Hall",
+          "pts": 2.8
+         },
+         {
+          "pos": "WR",
+          "name": "Nico Collins",
+          "pts": 18.2
+         },
+         {
+          "pos": "WR",
+          "name": "Ladd McConkey",
+          "pts": 6.8
+         },
+         {
+          "pos": "QB",
+          "name": "J.J. McCarthy",
+          "pts": 13.27
+         },
+         {
+          "pos": "QB",
+          "name": "Matthew Stafford",
+          "pts": 4.25
+         },
+         {
+          "pos": "K",
+          "name": "Drew Stevens",
+          "pts": 12.5
+         },
+         {
+          "pos": "DEF",
+          "name": "Houston Texans",
+          "pts": 2.13
+         }
+        ]
+       },
+       {
+        "rid": 3,
+        "name": "Jake",
+        "team": "12 Teams 1 Cup",
+        "won": true,
+        "act": 184.94,
+        "rumbles": 20,
+        "vs_field": 11,
+        "season_rumbles": 146,
+        "w": 8,
+        "l": 4,
+        "players": [
+         {
+          "pos": "RB",
+          "name": "Javonte Williams",
+          "pts": 34.8
+         },
+         {
+          "pos": "RB",
+          "name": "Bucky Irving",
+          "pts": 32.2
+         },
+         {
+          "pos": "TE",
+          "name": "Colston Loveland",
+          "pts": -0.5
+         },
+         {
+          "pos": "WR",
+          "name": "Jalen Coker",
+          "pts": 30.2
+         },
+         {
+          "pos": "WR",
+          "name": "Konata Mumpfield",
+          "pts": 12.9
+         },
+         {
+          "pos": "WR",
+          "name": "Chimere Dike",
+          "pts": 14.29
+         },
+         {
+          "pos": "QB",
+          "name": "Cam Ward",
+          "pts": 26.32
+         },
+         {
+          "pos": "QB",
+          "name": "Trevor Lawrence",
+          "pts": 18.77
+         },
+         {
+          "pos": "K",
+          "name": "Evan McPherson",
+          "pts": 9.17
+         },
+         {
+          "pos": "DEF",
+          "name": "New York Giants",
+          "pts": 6.79
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
      "value": "58.51 (51.54% of League Average)",
      "holder": "Jake",
      "when": "Week 15 - 2021",
@@ -18588,159 +18734,13 @@
        }
       ]
      }
-    },
-    {
-     "value": "77.04 (51.94% of League Average)",
-     "holder": "Jake",
-     "when": "Week 11 - 2025",
-     "replay": {
-      "season": 2025,
-      "week": 11,
-      "rid": 3,
-      "opp_rid": 7,
-      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=11.3.7&season=2025"
-     },
-     "cards": {
-      "season": 2025,
-      "week": 11,
-      "teams": [
-       {
-        "rid": 3,
-        "name": "Jake",
-        "team": "Ladds, it's the DTF club",
-        "won": false,
-        "act": 77.04,
-        "rumbles": 0,
-        "vs_field": 0,
-        "season_rumbles": 82,
-        "w": 5,
-        "l": 6,
-        "players": [
-         {
-          "pos": "QB",
-          "name": "Caleb Williams",
-          "pts": 10.92
-         },
-         {
-          "pos": "RB",
-          "name": "Jaylen Warren",
-          "pts": 8.2
-         },
-         {
-          "pos": "RB",
-          "name": "Tyjae Spears",
-          "pts": 7.9
-         },
-         {
-          "pos": "TE",
-          "name": "Kyle Pitts Sr.",
-          "pts": 3.4
-         },
-         {
-          "pos": "WR",
-          "name": "Puka Nacua",
-          "pts": 16.3
-         },
-         {
-          "pos": "WR",
-          "name": "Ladd McConkey",
-          "pts": 4.3
-         },
-         {
-          "pos": "WR",
-          "name": "Rome Odunze",
-          "pts": 6.6
-         },
-         {
-          "pos": "QB",
-          "name": "Lamar Jackson",
-          "pts": 3.47
-         },
-         {
-          "pos": "K",
-          "name": "Jason Myers",
-          "pts": 14.7
-         },
-         {
-          "pos": "DEF",
-          "name": "Atlanta Falcons",
-          "pts": 1.25
-         }
-        ]
-       },
-       {
-        "rid": 7,
-        "name": "Steven",
-        "team": "No Country For Old Men",
-        "won": true,
-        "act": 203.36,
-        "rumbles": 18,
-        "vs_field": 9,
-        "season_rumbles": 147,
-        "w": 8,
-        "l": 3,
-        "players": [
-         {
-          "pos": "QB",
-          "name": "Patrick Mahomes",
-          "pts": 14.99
-         },
-         {
-          "pos": "RB",
-          "name": "James Cook III",
-          "pts": 21.4
-         },
-         {
-          "pos": "RB",
-          "name": "Bijan Robinson",
-          "pts": 33.8
-         },
-         {
-          "pos": "TE",
-          "name": "Trey McBride",
-          "pts": 29.5
-         },
-         {
-          "pos": "WR",
-          "name": "George Pickens",
-          "pts": 32.9
-         },
-         {
-          "pos": "WR",
-          "name": "Jaxon Smith-Njigba",
-          "pts": 24.6
-         },
-         {
-          "pos": "WR",
-          "name": "Rashee Rice",
-          "pts": 10.8
-         },
-         {
-          "pos": "QB",
-          "name": "Matthew Stafford",
-          "pts": 14.0
-         },
-         {
-          "pos": "K",
-          "name": "Matt Prater",
-          "pts": 8.9
-         },
-         {
-          "pos": "DEF",
-          "name": "Baltimore Ravens",
-          "pts": 12.47
-         }
-        ]
-       }
-      ]
-     }
     }
    ],
    "by_season": [
     {
      "s": 2026,
-     "n": 49.02,
-     "value": "71.59 (49.02% of League Average)",
+     "n": 48.93,
+     "value": "71.59 (48.93% of League Average)",
      "holder": "Jake",
      "holders": [
       "Jake"
@@ -20628,55 +20628,55 @@
    "by_season": [
     {
      "s": 2026,
-     "n": 88.15,
-     "value": "88.15",
+     "n": 102.39,
+     "value": "102.39",
      "holder": "Stephanie",
      "holders": [
       "Stephanie"
      ],
-     "when": "Week 3 - 2026",
+     "when": "Week 12 - 2026",
      "replay": {
       "season": 2026,
-      "week": 3,
+      "week": 12,
       "rid": 12,
-      "opp_rid": 8,
-      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=3.12.8"
+      "opp_rid": 11,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=12.12.11"
      },
      "detail": {
       "kind": "facts",
-      "title": "Bench · Week 3, 2026",
+      "title": "Bench · Week 12, 2026",
       "blocks": [
        {
         "head": "Stephanie",
         "chip": null,
         "rows": [
          [
-          "Bo Nix",
-          "25.7 pts"
-         ],
-         [
-          "Harold Fannin Jr.",
-          "24.6 pts"
-         ],
-         [
-          "Brian Robinson Jr.",
-          "14.7 pts"
+          "Joe Milton",
+          "31.5 pts"
          ],
          [
           "Rome Odunze",
-          "8.4 pts"
-         ],
-         [
-          "Quentin Johnston",
-          "8.0 pts"
+          "28.2 pts"
          ],
          [
           "Jacory Croskey-Merritt",
-          "6.8 pts"
+          "15.2 pts"
+         ],
+         [
+          "Jaylen Waddle",
+          "11.8 pts"
+         ],
+         [
+          "Samaje Perine",
+          "8.4 pts"
+         ],
+         [
+          "Germie Bernard",
+          "7.3 pts"
          ],
          [
           "All bench",
-          "88.2 pts"
+          "102.4 pts"
          ]
         ]
        }
@@ -20684,133 +20684,133 @@
      },
      "cards": {
       "season": 2026,
-      "week": 3,
+      "week": 12,
       "teams": [
        {
         "rid": 12,
         "name": "Stephanie",
         "team": "The Lady Greyhounds",
-        "won": false,
-        "act": 151.11,
-        "rumbles": 8,
-        "vs_field": 8,
-        "season_rumbles": 27,
-        "w": 1,
-        "l": 2,
+        "won": true,
+        "act": 154.72,
+        "rumbles": 14,
+        "vs_field": 5,
+        "season_rumbles": 131,
+        "w": 7,
+        "l": 5,
         "players": [
          {
           "pos": "RB",
-          "name": "Aaron Jones Sr.",
-          "pts": 16.2
+          "name": "D'Andre Swift",
+          "pts": 32.2
          },
          {
           "pos": "RB",
           "name": "Christian McCaffrey",
-          "pts": 24.6
+          "pts": 21.1
          },
          {
           "pos": "TE",
-          "name": "Dalton Schultz",
-          "pts": 6.5
+          "name": "Harold Fannin Jr.",
+          "pts": 12.4
          },
          {
-          "pos": "RB",
-          "name": "D'Andre Swift",
-          "pts": 12.3
+          "pos": "TE",
+          "name": "T.J. Hockenson",
+          "pts": 19.8
          },
          {
           "pos": "WR",
-          "name": "Jaylen Waddle",
-          "pts": 7.4
+          "name": "Luther Burden III",
+          "pts": 8.5
          },
          {
           "pos": "WR",
           "name": "Ja'Marr Chase",
-          "pts": 27.3
-         },
-         {
-          "pos": "QB",
-          "name": "Bryce Young",
-          "pts": 16.09
+          "pts": 3.0
          },
          {
           "pos": "QB",
           "name": "Jared Goff",
-          "pts": 21.26
+          "pts": 17.87
+         },
+         {
+          "pos": "QB",
+          "name": "Bryce Young",
+          "pts": 22.06
          },
          {
           "pos": "K",
-          "name": "Eddy Pineiro",
-          "pts": 8.04
+          "name": "Chris Boswell",
+          "pts": 11.0
          },
          {
           "pos": "DEF",
-          "name": "New York Giants",
-          "pts": 11.42
+          "name": "Jacksonville Jaguars",
+          "pts": 6.79
          }
         ]
        },
        {
-        "rid": 8,
-        "name": "Ankit",
-        "team": "diviNg to pYl on",
-        "won": true,
-        "act": 155.7,
-        "rumbles": 18,
-        "vs_field": 9,
-        "season_rumbles": 49,
-        "w": 3,
-        "l": 0,
+        "rid": 11,
+        "name": "Kaitlyn",
+        "team": "All-in on Allen",
+        "won": false,
+        "act": 127.27,
+        "rumbles": 2,
+        "vs_field": 2,
+        "season_rumbles": 110,
+        "w": 5,
+        "l": 7,
         "players": [
          {
           "pos": "RB",
-          "name": "Jahmyr Gibbs",
-          "pts": 45.4
+          "name": "Ashton Jeanty",
+          "pts": 16.3
          },
          {
           "pos": "RB",
-          "name": "Chase Brown",
-          "pts": 9.9
+          "name": "Tyler Allgeier",
+          "pts": 20.1
          },
          {
           "pos": "TE",
-          "name": "Kyle Pitts Sr.",
-          "pts": 1.5
-         },
-         {
-          "pos": "RB",
-          "name": "Breece Hall",
-          "pts": 11.0
+          "name": "Brenton Strange",
+          "pts": 12.8
          },
          {
           "pos": "WR",
-          "name": "Chris Olave",
-          "pts": 23.2
+          "name": "Khalil Shakir",
+          "pts": 7.3
          },
          {
           "pos": "WR",
-          "name": "Parker Washington",
-          "pts": 13.5
+          "name": "CeeDee Lamb",
+          "pts": 23.4
          },
          {
           "pos": "WR",
-          "name": "Davante Adams",
-          "pts": 22.7
+          "name": "Mike Evans",
+          "pts": 6.4
          },
          {
           "pos": "QB",
-          "name": "Malik Willis",
-          "pts": 12.2
+          "name": "Tyler Shough",
+          "pts": 15.72
+         },
+         {
+          "pos": "QB",
+          "name": "Josh Allen",
+          "pts": 4.44
          },
          {
           "pos": "K",
-          "name": "Evan McPherson",
-          "pts": 11.8
+          "name": "Cairo Santos",
+          "pts": 8.0
          },
          {
           "pos": "DEF",
-          "name": "Seattle Seahawks",
-          "pts": 4.5
+          "name": "Carolina Panthers",
+          "pts": 12.81
          }
         ]
        }
@@ -22117,6 +22117,152 @@
      }
     },
     {
+     "value": "111.49",
+     "holder": "Jake over Aidan",
+     "when": "Week 12 - 2026",
+     "replay": {
+      "season": 2026,
+      "week": 12,
+      "rid": 3,
+      "opp_rid": 1,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=12.3.1"
+     },
+     "cards": {
+      "season": 2026,
+      "week": 12,
+      "teams": [
+       {
+        "rid": 3,
+        "name": "Jake",
+        "team": "12 Teams 1 Cup",
+        "won": true,
+        "act": 184.94,
+        "rumbles": 20,
+        "vs_field": 11,
+        "season_rumbles": 146,
+        "w": 8,
+        "l": 4,
+        "players": [
+         {
+          "pos": "RB",
+          "name": "Javonte Williams",
+          "pts": 34.8
+         },
+         {
+          "pos": "RB",
+          "name": "Bucky Irving",
+          "pts": 32.2
+         },
+         {
+          "pos": "TE",
+          "name": "Colston Loveland",
+          "pts": -0.5
+         },
+         {
+          "pos": "WR",
+          "name": "Jalen Coker",
+          "pts": 30.2
+         },
+         {
+          "pos": "WR",
+          "name": "Konata Mumpfield",
+          "pts": 12.9
+         },
+         {
+          "pos": "WR",
+          "name": "Chimere Dike",
+          "pts": 14.29
+         },
+         {
+          "pos": "QB",
+          "name": "Cam Ward",
+          "pts": 26.32
+         },
+         {
+          "pos": "QB",
+          "name": "Trevor Lawrence",
+          "pts": 18.77
+         },
+         {
+          "pos": "K",
+          "name": "Evan McPherson",
+          "pts": 9.17
+         },
+         {
+          "pos": "DEF",
+          "name": "New York Giants",
+          "pts": 6.79
+         }
+        ]
+       },
+       {
+        "rid": 1,
+        "name": "Aidan",
+        "team": "Hot Ones Time Machine",
+        "won": false,
+        "act": 73.45,
+        "rumbles": 0,
+        "vs_field": 0,
+        "season_rumbles": 53,
+        "w": 2,
+        "l": 10,
+        "players": [
+         {
+          "pos": "RB",
+          "name": "Saquon Barkley",
+          "pts": 0.7
+         },
+         {
+          "pos": "RB",
+          "name": "Cam Skattebo",
+          "pts": 8.3
+         },
+         {
+          "pos": "TE",
+          "name": "Isaiah Likely",
+          "pts": 4.5
+         },
+         {
+          "pos": "RB",
+          "name": "Breece Hall",
+          "pts": 2.8
+         },
+         {
+          "pos": "WR",
+          "name": "Nico Collins",
+          "pts": 18.2
+         },
+         {
+          "pos": "WR",
+          "name": "Ladd McConkey",
+          "pts": 6.8
+         },
+         {
+          "pos": "QB",
+          "name": "J.J. McCarthy",
+          "pts": 13.27
+         },
+         {
+          "pos": "QB",
+          "name": "Matthew Stafford",
+          "pts": 4.25
+         },
+         {
+          "pos": "K",
+          "name": "Drew Stevens",
+          "pts": 12.5
+         },
+         {
+          "pos": "DEF",
+          "name": "Houston Texans",
+          "pts": 2.13
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
      "value": "102.25",
      "holder": "Ryan over Joe",
      "when": "Week 11 - 2021",
@@ -22256,152 +22402,6 @@
           "pos": "DEF",
           "name": "San Francisco 49ers",
           "pts": 11.0
-         }
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "100.28",
-     "holder": "Steven over Jake",
-     "when": "Week 3 - 2026",
-     "replay": {
-      "season": 2026,
-      "week": 3,
-      "rid": 7,
-      "opp_rid": 3,
-      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=3.7.3"
-     },
-     "cards": {
-      "season": 2026,
-      "week": 3,
-      "teams": [
-       {
-        "rid": 7,
-        "name": "Steven",
-        "team": "No Country For Old Men",
-        "won": true,
-        "act": 193.24,
-        "rumbles": 20,
-        "vs_field": 11,
-        "season_rumbles": 51,
-        "w": 3,
-        "l": 0,
-        "players": [
-         {
-          "pos": "RB",
-          "name": "Bijan Robinson",
-          "pts": 40.3
-         },
-         {
-          "pos": "RB",
-          "name": "Bucky Irving",
-          "pts": 8.8
-         },
-         {
-          "pos": "TE",
-          "name": "Brock Bowers",
-          "pts": 30.6
-         },
-         {
-          "pos": "WR",
-          "name": "George Pickens",
-          "pts": 17.2
-         },
-         {
-          "pos": "WR",
-          "name": "Christian Watson",
-          "pts": 24.6
-         },
-         {
-          "pos": "WR",
-          "name": "Tetairoa McMillan",
-          "pts": 4.2
-         },
-         {
-          "pos": "QB",
-          "name": "Geno Smith",
-          "pts": 27.59
-         },
-         {
-          "pos": "QB",
-          "name": "Deshaun Watson",
-          "pts": 21.56
-         },
-         {
-          "pos": "K",
-          "name": "Cam Little",
-          "pts": 4.0
-         },
-         {
-          "pos": "DEF",
-          "name": "Jacksonville Jaguars",
-          "pts": 14.39
-         }
-        ]
-       },
-       {
-        "rid": 3,
-        "name": "Jake",
-        "team": "12 Teams 1 Cup",
-        "won": false,
-        "act": 92.96,
-        "rumbles": 0,
-        "vs_field": 0,
-        "season_rumbles": 7,
-        "w": 0,
-        "l": 3,
-        "players": [
-         {
-          "pos": "RB",
-          "name": "Travis Etienne Jr.",
-          "pts": 11.5
-         },
-         {
-          "pos": "RB",
-          "name": "Javonte Williams",
-          "pts": 21.3
-         },
-         {
-          "pos": "TE",
-          "name": "Terrance Ferguson",
-          "pts": 2.4
-         },
-         {
-          "pos": "WR",
-          "name": "Dontayvion Wicks",
-          "pts": 6.2
-         },
-         {
-          "pos": "WR",
-          "name": "Jalen Coker",
-          "pts": 4.3
-         },
-         {
-          "pos": "WR",
-          "name": "Rashod Bateman",
-          "pts": 6.2
-         },
-         {
-          "pos": "QB",
-          "name": "Drake Maye",
-          "pts": 4.11
-         },
-         {
-          "pos": "QB",
-          "name": "Trevor Lawrence",
-          "pts": 21.33
-         },
-         {
-          "pos": "K",
-          "name": "Tyler Loop",
-          "pts": 12.6
-         },
-         {
-          "pos": "DEF",
-          "name": "New Orleans Saints",
-          "pts": 3.02
          }
         ]
        }
@@ -27174,6 +27174,152 @@
      }
     },
     {
+     "value": "2.52x",
+     "holder": "Jake over Aidan",
+     "when": "Week 12 - 2026",
+     "replay": {
+      "season": 2026,
+      "week": 12,
+      "rid": 3,
+      "opp_rid": 1,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=12.3.1"
+     },
+     "cards": {
+      "season": 2026,
+      "week": 12,
+      "teams": [
+       {
+        "rid": 3,
+        "name": "Jake",
+        "team": "12 Teams 1 Cup",
+        "won": true,
+        "act": 184.94,
+        "rumbles": 20,
+        "vs_field": 11,
+        "season_rumbles": 146,
+        "w": 8,
+        "l": 4,
+        "players": [
+         {
+          "pos": "RB",
+          "name": "Javonte Williams",
+          "pts": 34.8
+         },
+         {
+          "pos": "RB",
+          "name": "Bucky Irving",
+          "pts": 32.2
+         },
+         {
+          "pos": "TE",
+          "name": "Colston Loveland",
+          "pts": -0.5
+         },
+         {
+          "pos": "WR",
+          "name": "Jalen Coker",
+          "pts": 30.2
+         },
+         {
+          "pos": "WR",
+          "name": "Konata Mumpfield",
+          "pts": 12.9
+         },
+         {
+          "pos": "WR",
+          "name": "Chimere Dike",
+          "pts": 14.29
+         },
+         {
+          "pos": "QB",
+          "name": "Cam Ward",
+          "pts": 26.32
+         },
+         {
+          "pos": "QB",
+          "name": "Trevor Lawrence",
+          "pts": 18.77
+         },
+         {
+          "pos": "K",
+          "name": "Evan McPherson",
+          "pts": 9.17
+         },
+         {
+          "pos": "DEF",
+          "name": "New York Giants",
+          "pts": 6.79
+         }
+        ]
+       },
+       {
+        "rid": 1,
+        "name": "Aidan",
+        "team": "Hot Ones Time Machine",
+        "won": false,
+        "act": 73.45,
+        "rumbles": 0,
+        "vs_field": 0,
+        "season_rumbles": 53,
+        "w": 2,
+        "l": 10,
+        "players": [
+         {
+          "pos": "RB",
+          "name": "Saquon Barkley",
+          "pts": 0.7
+         },
+         {
+          "pos": "RB",
+          "name": "Cam Skattebo",
+          "pts": 8.3
+         },
+         {
+          "pos": "TE",
+          "name": "Isaiah Likely",
+          "pts": 4.5
+         },
+         {
+          "pos": "RB",
+          "name": "Breece Hall",
+          "pts": 2.8
+         },
+         {
+          "pos": "WR",
+          "name": "Nico Collins",
+          "pts": 18.2
+         },
+         {
+          "pos": "WR",
+          "name": "Ladd McConkey",
+          "pts": 6.8
+         },
+         {
+          "pos": "QB",
+          "name": "J.J. McCarthy",
+          "pts": 13.27
+         },
+         {
+          "pos": "QB",
+          "name": "Matthew Stafford",
+          "pts": 4.25
+         },
+         {
+          "pos": "K",
+          "name": "Drew Stevens",
+          "pts": 12.5
+         },
+         {
+          "pos": "DEF",
+          "name": "Houston Texans",
+          "pts": 2.13
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
      "value": "2.37x",
      "holder": "Tommy over Ben",
      "when": "Week 11 - 2023",
@@ -27313,152 +27459,6 @@
           "pos": "DEF",
           "name": "Jacksonville Jaguars",
           "pts": 7.45
-         }
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "2.11x",
-     "holder": "Christian over Alex",
-     "when": "Week 7 - 2025",
-     "replay": {
-      "season": 2025,
-      "week": 7,
-      "rid": 9,
-      "opp_rid": 6,
-      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=7.9.6&season=2025"
-     },
-     "cards": {
-      "season": 2025,
-      "week": 7,
-      "teams": [
-       {
-        "rid": 9,
-        "name": "Christian",
-        "team": "Spider 3 Y Banana",
-        "won": true,
-        "act": 154.0,
-        "rumbles": 14,
-        "vs_field": 5,
-        "season_rumbles": 55,
-        "w": 3,
-        "l": 4,
-        "players": [
-         {
-          "pos": "QB",
-          "name": "Aaron Rodgers",
-          "pts": 24.16
-         },
-         {
-          "pos": "RB",
-          "name": "David Montgomery",
-          "pts": 6.4
-         },
-         {
-          "pos": "RB",
-          "name": "Josh Jacobs",
-          "pts": 19.8
-         },
-         {
-          "pos": "TE",
-          "name": "AJ Barner",
-          "pts": 2.4
-         },
-         {
-          "pos": "WR",
-          "name": "Quentin Johnston",
-          "pts": 11.0
-         },
-         {
-          "pos": "WR",
-          "name": "DK Metcalf",
-          "pts": 8.5
-         },
-         {
-          "pos": "WR",
-          "name": "A.J. Brown",
-          "pts": 29.1
-         },
-         {
-          "pos": "QB",
-          "name": "Michael Penix Jr.",
-          "pts": 14.14
-         },
-         {
-          "pos": "K",
-          "name": "Eddy Pineiro",
-          "pts": 11.8
-         },
-         {
-          "pos": "DEF",
-          "name": "Cleveland Browns",
-          "pts": 26.7
-         }
-        ]
-       },
-       {
-        "rid": 6,
-        "name": "Alex",
-        "team": "The Double Dippers",
-        "won": false,
-        "act": 73.06,
-        "rumbles": 0,
-        "vs_field": 0,
-        "season_rumbles": 48,
-        "w": 3,
-        "l": 4,
-        "players": [
-         {
-          "pos": "QB",
-          "name": "Justin Fields",
-          "pts": 3.89
-         },
-         {
-          "pos": "RB",
-          "name": "Ashton Jeanty",
-          "pts": 4.4
-         },
-         {
-          "pos": "RB",
-          "name": "Rico Dowdle",
-          "pts": 13.1
-         },
-         {
-          "pos": "TE",
-          "name": "Sam LaPorta",
-          "pts": 5.0
-         },
-         {
-          "pos": "WR",
-          "name": "Jameson Williams",
-          "pts": 0.0
-         },
-         {
-          "pos": "WR",
-          "name": "Brian Thomas Jr.",
-          "pts": 6.6
-         },
-         {
-          "pos": "WR",
-          "name": "Drake London",
-          "pts": 9.2
-         },
-         {
-          "pos": "QB",
-          "name": "Daniel Jones",
-          "pts": 24.37
-         },
-         {
-          "pos": "K",
-          "name": "Matt Gay",
-          "pts": 2.0
-         },
-         {
-          "pos": "DEF",
-          "name": "Miami Dolphins",
-          "pts": 4.5
          }
         ]
        }
@@ -31775,13 +31775,13 @@
      "replay": null
     },
     {
-     "value": "156.1 (106.9% of League Average)",
+     "value": "156.1 (106.7% of League Average)",
      "holder": "DTFClub",
      "when": "Week 5 - 2026",
      "replay": null
     },
     {
-     "value": "156.1 (106.9% of League Average)",
+     "value": "156.1 (106.7% of League Average)",
      "holder": "DTFClub",
      "when": "Week 1 - 2026",
      "replay": null
@@ -31792,7 +31792,7 @@
     {
      "s": 2026,
      "n": 156.12,
-     "value": "156.1 (106.9% of League Average)",
+     "value": "156.1 (106.7% of League Average)",
      "holder": "DTFClub",
      "holders": [
       "DTFClub"
@@ -31916,8 +31916,8 @@
    "by_season": [
     {
      "s": 2026,
-     "n": 106.9,
-     "value": "106.9% of League Average",
+     "n": 106.7,
+     "value": "106.7% of League Average",
      "holder": "DTFClub",
      "holders": [
       "DTFClub"
@@ -32041,7 +32041,7 @@
     {
      "s": 2026,
      "n": 137.76,
-     "value": "137.8 (94.3% of League Average)",
+     "value": "137.8 (94.2% of League Average)",
      "holder": "DTFClub",
      "holders": [
       "DTFClub"
@@ -32164,8 +32164,8 @@
    "by_season": [
     {
      "s": 2026,
-     "n": 94.3,
-     "value": "94.3% of League Average",
+     "n": 94.2,
+     "value": "94.2% of League Average",
      "holder": "DTFClub",
      "holders": [
       "DTFClub"
@@ -43023,145 +43023,145 @@
      }
     },
     {
-     "value": "-59.2 pts",
-     "holder": "Steven",
-     "when": "Week 14 - 2022",
+     "value": "-59.9 pts",
+     "holder": "Aidan",
+     "when": "Week 12 - 2026",
      "replay": {
-      "season": 2022,
-      "week": 14,
-      "rid": 7,
-      "opp_rid": 1,
-      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=14.7.1&season=2022"
+      "season": 2026,
+      "week": 12,
+      "rid": 1,
+      "opp_rid": 3,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=12.1.3"
      },
      "cards": {
-      "season": 2022,
-      "week": 14,
+      "season": 2026,
+      "week": 12,
       "teams": [
        {
-        "rid": 7,
-        "name": "Steven",
-        "team": "The Goodell Boys Club",
+        "rid": 1,
+        "name": "Aidan",
+        "team": "Hot Ones Time Machine",
         "won": false,
-        "act": 72.3,
+        "act": 73.45,
         "rumbles": 0,
         "vs_field": 0,
-        "season_rumbles": 71,
-        "w": 4,
+        "season_rumbles": 53,
+        "w": 2,
         "l": 10,
         "players": [
          {
-          "pos": "QB",
-          "name": "Tua Tagovailoa",
-          "pts": 11.6
+          "pos": "RB",
+          "name": "Saquon Barkley",
+          "pts": 0.7
          },
          {
           "pos": "RB",
-          "name": "Travis Etienne Jr.",
-          "pts": 3.2
-         },
-         {
-          "pos": "RB",
-          "name": "Christian McCaffrey",
-          "pts": 29.3
-         },
-         {
-          "pos": "WR",
-          "name": "Amari Cooper",
-          "pts": 6.2
-         },
-         {
-          "pos": "WR",
-          "name": "Mack Hollins",
-          "pts": 8.2
+          "name": "Cam Skattebo",
+          "pts": 8.3
          },
          {
           "pos": "TE",
-          "name": "George Kittle",
-          "pts": 5.8
+          "name": "Isaiah Likely",
+          "pts": 4.5
+         },
+         {
+          "pos": "RB",
+          "name": "Breece Hall",
+          "pts": 2.8
          },
          {
           "pos": "WR",
-          "name": "DJ Moore",
-          "pts": 0.6
+          "name": "Nico Collins",
+          "pts": 18.2
          },
          {
           "pos": "WR",
-          "name": "Chris Godwin Jr.",
-          "pts": 10.4
+          "name": "Ladd McConkey",
+          "pts": 6.8
+         },
+         {
+          "pos": "QB",
+          "name": "J.J. McCarthy",
+          "pts": 13.27
+         },
+         {
+          "pos": "QB",
+          "name": "Matthew Stafford",
+          "pts": 4.25
          },
          {
           "pos": "K",
-          "name": "Graham Gano",
-          "pts": 2.0
+          "name": "Drew Stevens",
+          "pts": 12.5
          },
          {
           "pos": "DEF",
-          "name": "Tampa Bay Buccaneers",
-          "pts": -5.0
+          "name": "Houston Texans",
+          "pts": 2.13
          }
         ]
        },
        {
-        "rid": 1,
-        "name": "Aidan",
-        "team": "Dawg Daly Afternoon",
+        "rid": 3,
+        "name": "Jake",
+        "team": "12 Teams 1 Cup",
         "won": true,
-        "act": 86.42,
-        "rumbles": 11,
-        "vs_field": 2,
-        "season_rumbles": 179,
-        "w": 11,
-        "l": 3,
+        "act": 184.94,
+        "rumbles": 20,
+        "vs_field": 11,
+        "season_rumbles": 146,
+        "w": 8,
+        "l": 4,
         "players": [
          {
-          "pos": "QB",
-          "name": "Tyler Huntley",
-          "pts": 5.12
+          "pos": "RB",
+          "name": "Javonte Williams",
+          "pts": 34.8
          },
          {
           "pos": "RB",
-          "name": "Saquon Barkley",
-          "pts": 6.8
-         },
-         {
-          "pos": "RB",
-          "name": "Jamaal Williams",
-          "pts": 3.7
-         },
-         {
-          "pos": "WR",
-          "name": "Michael Gallup",
-          "pts": 6.0
-         },
-         {
-          "pos": "WR",
-          "name": "Justin Jefferson",
-          "pts": 33.3
+          "name": "Bucky Irving",
+          "pts": 32.2
          },
          {
           "pos": "TE",
-          "name": "Gerald Everett",
-          "pts": 6.8
-         },
-         {
-          "pos": "RB",
-          "name": "Jeff Wilson",
-          "pts": 1.6
+          "name": "Colston Loveland",
+          "pts": -0.5
          },
          {
           "pos": "WR",
-          "name": "Jaylen Waddle",
-          "pts": 5.1
+          "name": "Jalen Coker",
+          "pts": 30.2
+         },
+         {
+          "pos": "WR",
+          "name": "Konata Mumpfield",
+          "pts": 12.9
+         },
+         {
+          "pos": "WR",
+          "name": "Chimere Dike",
+          "pts": 14.29
+         },
+         {
+          "pos": "QB",
+          "name": "Cam Ward",
+          "pts": 26.32
+         },
+         {
+          "pos": "QB",
+          "name": "Trevor Lawrence",
+          "pts": 18.77
          },
          {
           "pos": "K",
-          "name": "Jason Myers",
-          "pts": 6.0
+          "name": "Evan McPherson",
+          "pts": 9.17
          },
          {
           "pos": "DEF",
-          "name": "Buffalo Bills",
-          "pts": 12.0
+          "name": "New York Giants",
+          "pts": 6.79
          }
         ]
        }
@@ -43309,149 +43309,149 @@
    "by_season": [
     {
      "s": 2026,
-     "n": 53.92,
-     "value": "-53.9 pts",
-     "holder": "Jake",
+     "n": 59.89,
+     "value": "-59.9 pts",
+     "holder": "Aidan",
      "holders": [
-      "Jake"
+      "Aidan"
      ],
-     "when": "Week 2 - 2026",
+     "when": "Week 12 - 2026",
      "replay": {
       "season": 2026,
-      "week": 2,
-      "rid": 3,
-      "opp_rid": 12,
-      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=2.3.12"
+      "week": 12,
+      "rid": 1,
+      "opp_rid": 3,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=12.1.3"
      },
      "cards": {
       "season": 2026,
-      "week": 2,
+      "week": 12,
       "teams": [
        {
-        "rid": 3,
-        "name": "Jake",
-        "team": "12 Teams 1 Cup",
+        "rid": 1,
+        "name": "Aidan",
+        "team": "Hot Ones Time Machine",
         "won": false,
-        "act": 71.59,
+        "act": 73.45,
         "rumbles": 0,
         "vs_field": 0,
-        "season_rumbles": 7,
-        "w": 0,
-        "l": 2,
+        "season_rumbles": 53,
+        "w": 2,
+        "l": 10,
         "players": [
          {
           "pos": "RB",
-          "name": "Travis Etienne Jr.",
-          "pts": 7.6
+          "name": "Saquon Barkley",
+          "pts": 0.7
          },
          {
           "pos": "RB",
-          "name": "Javonte Williams",
-          "pts": 8.0
+          "name": "Cam Skattebo",
+          "pts": 8.3
          },
          {
           "pos": "TE",
-          "name": "Colston Loveland",
-          "pts": 1.3
+          "name": "Isaiah Likely",
+          "pts": 4.5
          },
          {
-          "pos": "TE",
-          "name": "Colby Parkinson",
-          "pts": 4.0
-         },
-         {
-          "pos": "WR",
-          "name": "Jalen Coker",
-          "pts": 18.06
+          "pos": "RB",
+          "name": "Breece Hall",
+          "pts": 2.8
          },
          {
           "pos": "WR",
-          "name": "Jayden Reed",
-          "pts": 1.4
+          "name": "Nico Collins",
+          "pts": 18.2
+         },
+         {
+          "pos": "WR",
+          "name": "Ladd McConkey",
+          "pts": 6.8
          },
          {
           "pos": "QB",
-          "name": "Drake Maye",
-          "pts": 8.67
+          "name": "J.J. McCarthy",
+          "pts": 13.27
          },
          {
           "pos": "QB",
-          "name": "Trevor Lawrence",
-          "pts": 7.46
+          "name": "Matthew Stafford",
+          "pts": 4.25
          },
          {
           "pos": "K",
-          "name": "Tyler Loop",
-          "pts": 5.9
+          "name": "Drew Stevens",
+          "pts": 12.5
          },
          {
           "pos": "DEF",
-          "name": "San Francisco 49ers",
-          "pts": 9.2
+          "name": "Houston Texans",
+          "pts": 2.13
          }
         ]
        },
        {
-        "rid": 12,
-        "name": "Stephanie",
-        "team": "The Lady Greyhounds",
+        "rid": 3,
+        "name": "Jake",
+        "team": "12 Teams 1 Cup",
         "won": true,
-        "act": 218.54,
-        "rumbles": 19,
-        "vs_field": 10,
-        "season_rumbles": 19,
-        "w": 1,
-        "l": 1,
+        "act": 184.94,
+        "rumbles": 20,
+        "vs_field": 11,
+        "season_rumbles": 146,
+        "w": 8,
+        "l": 4,
         "players": [
          {
           "pos": "RB",
-          "name": "D'Andre Swift",
-          "pts": 15.4
+          "name": "Javonte Williams",
+          "pts": 34.8
          },
          {
           "pos": "RB",
-          "name": "Christian McCaffrey",
-          "pts": 24.6
+          "name": "Bucky Irving",
+          "pts": 32.2
          },
          {
           "pos": "TE",
-          "name": "Dalton Schultz",
-          "pts": 29.0
-         },
-         {
-          "pos": "RB",
-          "name": "Aaron Jones Sr.",
-          "pts": 12.0
+          "name": "Colston Loveland",
+          "pts": -0.5
          },
          {
           "pos": "WR",
-          "name": "Jaylen Waddle",
-          "pts": 24.8
+          "name": "Jalen Coker",
+          "pts": 30.2
          },
          {
           "pos": "WR",
-          "name": "Ja'Marr Chase",
-          "pts": 27.0
+          "name": "Konata Mumpfield",
+          "pts": 12.9
+         },
+         {
+          "pos": "WR",
+          "name": "Chimere Dike",
+          "pts": 14.29
          },
          {
           "pos": "QB",
-          "name": "Bryce Young",
-          "pts": 25.58
+          "name": "Cam Ward",
+          "pts": 26.32
          },
          {
           "pos": "QB",
-          "name": "Jared Goff",
-          "pts": 30.78
+          "name": "Trevor Lawrence",
+          "pts": 18.77
          },
          {
           "pos": "K",
-          "name": "Eddy Pineiro",
-          "pts": 5.0
+          "name": "Evan McPherson",
+          "pts": 9.17
          },
          {
           "pos": "DEF",
-          "name": "New England Patriots",
-          "pts": 24.38
+          "name": "New York Giants",
+          "pts": 6.79
          }
         ]
        }
@@ -46667,149 +46667,149 @@
    "by_season": [
     {
      "s": 2026,
-     "n": 52.06,
-     "value": "52.06",
-     "holder": "Ben",
+     "n": 62.4,
+     "value": "62.40",
+     "holder": "Jake",
      "holders": [
-      "Ben"
+      "Jake"
      ],
-     "when": "Week 6 - 2026",
+     "when": "Week 12 - 2026",
      "replay": {
       "season": 2026,
-      "week": 6,
-      "rid": 2,
-      "opp_rid": 11,
-      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=6.2.11"
+      "week": 12,
+      "rid": 3,
+      "opp_rid": 1,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=12.3.1"
      },
      "cards": {
       "season": 2026,
-      "week": 6,
+      "week": 12,
       "teams": [
        {
-        "rid": 2,
-        "name": "Ben",
-        "team": "🏆🏆🏆 Lore of the Rings 🏆🏆🏆",
+        "rid": 3,
+        "name": "Jake",
+        "team": "12 Teams 1 Cup",
         "won": true,
-        "act": 151.66,
-        "rumbles": 16,
-        "vs_field": 7,
-        "season_rumbles": 78,
-        "w": 4,
-        "l": 2,
+        "act": 184.94,
+        "rumbles": 20,
+        "vs_field": 11,
+        "season_rumbles": 146,
+        "w": 8,
+        "l": 4,
         "players": [
          {
           "pos": "RB",
-          "name": "Emmett Johnson",
-          "pts": 6.9
+          "name": "Javonte Williams",
+          "pts": 34.8
          },
          {
           "pos": "RB",
-          "name": "Bhayshul Tuten",
-          "pts": 26.2
+          "name": "Bucky Irving",
+          "pts": 32.2
          },
          {
           "pos": "TE",
-          "name": "Chig Okonkwo",
-          "pts": 15.4
+          "name": "Colston Loveland",
+          "pts": -0.5
          },
          {
           "pos": "WR",
-          "name": "Stefon Diggs",
-          "pts": 17.4
+          "name": "Jalen Coker",
+          "pts": 30.2
          },
          {
           "pos": "WR",
-          "name": "Jaxon Smith-Njigba",
-          "pts": 29.4
+          "name": "Konata Mumpfield",
+          "pts": 12.9
          },
          {
           "pos": "WR",
-          "name": "Denzel Boston",
-          "pts": 3.0
+          "name": "Chimere Dike",
+          "pts": 14.29
          },
          {
           "pos": "QB",
-          "name": "Patrick Mahomes",
-          "pts": 12.88
+          "name": "Cam Ward",
+          "pts": 26.32
          },
          {
           "pos": "QB",
-          "name": "Brock Purdy",
-          "pts": 19.26
+          "name": "Trevor Lawrence",
+          "pts": 18.77
          },
          {
           "pos": "K",
-          "name": "Tyler Loop",
-          "pts": 3.4
+          "name": "Evan McPherson",
+          "pts": 9.17
          },
          {
           "pos": "DEF",
-          "name": "Pittsburgh Steelers",
-          "pts": 17.82
+          "name": "New York Giants",
+          "pts": 6.79
          }
         ]
        },
        {
-        "rid": 11,
-        "name": "Kaitlyn",
-        "team": "All-in on Allen",
+        "rid": 1,
+        "name": "Aidan",
+        "team": "Hot Ones Time Machine",
         "won": false,
-        "act": 139.8,
-        "rumbles": 6,
-        "vs_field": 6,
-        "season_rumbles": 63,
-        "w": 3,
-        "l": 3,
+        "act": 73.45,
+        "rumbles": 0,
+        "vs_field": 0,
+        "season_rumbles": 53,
+        "w": 2,
+        "l": 10,
         "players": [
          {
           "pos": "RB",
-          "name": "Ashton Jeanty",
-          "pts": 17.3
+          "name": "Saquon Barkley",
+          "pts": 0.7
          },
          {
           "pos": "RB",
-          "name": "Rachaad White",
-          "pts": 16.2
+          "name": "Cam Skattebo",
+          "pts": 8.3
          },
          {
           "pos": "TE",
-          "name": "Brenton Strange",
-          "pts": 9.9
+          "name": "Isaiah Likely",
+          "pts": 4.5
+         },
+         {
+          "pos": "RB",
+          "name": "Breece Hall",
+          "pts": 2.8
          },
          {
           "pos": "WR",
-          "name": "Devaughn Vele",
-          "pts": 7.7
+          "name": "Nico Collins",
+          "pts": 18.2
          },
          {
           "pos": "WR",
-          "name": "CeeDee Lamb",
-          "pts": 18.0
-         },
-         {
-          "pos": "WR",
-          "name": "Mike Evans",
-          "pts": 13.9
+          "name": "Ladd McConkey",
+          "pts": 6.8
          },
          {
           "pos": "QB",
-          "name": "Josh Allen",
-          "pts": 20.2
+          "name": "J.J. McCarthy",
+          "pts": 13.27
          },
          {
           "pos": "QB",
-          "name": "Tyler Shough",
-          "pts": 28.16
+          "name": "Matthew Stafford",
+          "pts": 4.25
          },
          {
           "pos": "K",
-          "name": "Jason Myers",
-          "pts": 7.9
+          "name": "Drew Stevens",
+          "pts": 12.5
          },
          {
           "pos": "DEF",
-          "name": "Philadelphia Eagles",
-          "pts": 0.54
+          "name": "Houston Texans",
+          "pts": 2.13
          }
         ]
        }
@@ -48162,6 +48162,42 @@
      }
     },
     {
+     "value": "51.70 pts",
+     "holder": "Ankit — Jahmyr Gibbs",
+     "when": "Week 12 - 2026",
+     "replay": {
+      "season": 2026,
+      "week": 12,
+      "rid": 8,
+      "opp_rid": 5,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=12.8.5"
+     },
+     "detail": {
+      "kind": "facts",
+      "title": "Running Back · Week 12, 2026",
+      "blocks": [
+       {
+        "head": "Ankit",
+        "chip": null,
+        "rows": [
+         [
+          "Player",
+          "Jahmyr Gibbs"
+         ],
+         [
+          "Points",
+          "51.70"
+         ],
+         [
+          "Team",
+          "Ankit (156.65 vs Joe 170.10)"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
      "value": "50.90 pts",
      "holder": "Ryan — Jonathan Taylor",
      "when": "Week 11 - 2021",
@@ -48196,64 +48232,28 @@
        }
       ]
      }
-    },
-    {
-     "value": "50.60 pts",
-     "holder": "Haan — Derrick Henry",
-     "when": "Week 17 - 2025",
-     "replay": {
-      "season": 2025,
-      "week": 17,
-      "rid": 4,
-      "opp_rid": 1,
-      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=17.4.1&season=2025"
-     },
-     "detail": {
-      "kind": "facts",
-      "title": "Running Back · Week 17, 2025",
-      "blocks": [
-       {
-        "head": "Haan",
-        "chip": null,
-        "rows": [
-         [
-          "Player",
-          "Derrick Henry"
-         ],
-         [
-          "Points",
-          "50.60"
-         ],
-         [
-          "Team",
-          "Haan (202.85 vs Aidan 120.95)"
-         ]
-        ]
-       }
-      ]
-     }
     }
    ],
    "by_season": [
     {
      "s": 2026,
-     "n": 48.7,
-     "value": "48.70 pts",
+     "n": 51.7,
+     "value": "51.70 pts",
      "holder": "Ankit — Jahmyr Gibbs",
      "holders": [
       "Ankit"
      ],
-     "when": "Week 10 - 2026",
+     "when": "Week 12 - 2026",
      "replay": {
       "season": 2026,
-      "week": 10,
+      "week": 12,
       "rid": 8,
-      "opp_rid": 11,
-      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=10.8.11"
+      "opp_rid": 5,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=12.8.5"
      },
      "detail": {
       "kind": "facts",
-      "title": "Running Back · Week 10, 2026",
+      "title": "Running Back · Week 12, 2026",
       "blocks": [
        {
         "head": "Ankit",
@@ -48265,11 +48265,11 @@
          ],
          [
           "Points",
-          "48.70"
+          "51.70"
          ],
          [
           "Team",
-          "Ankit (184.72 vs Kaitlyn 123.55)"
+          "Ankit (156.65 vs Joe 170.10)"
          ]
         ]
        }
@@ -53336,7 +53336,7 @@
    "by_season": [
     {
      "s": 2026,
-     "n": 106.78,
+     "n": 106.6,
      "value": "155.95 (7% above league average score)",
      "holder": "Ben",
      "holders": [
@@ -61135,8 +61135,8 @@
    "by_season": [
     {
      "s": 2026,
-     "n": 103.9,
-     "value": "+103.9 PAR",
+     "n": 135.6,
+     "value": "+135.6 PAR",
      "holder": "Alex over Ben",
      "holders": [
       "Alex"
@@ -61178,7 +61178,7 @@
          ],
          [
           "PAR since",
-          "-41.2"
+          "-72.9"
          ]
         ]
        },
@@ -62683,69 +62683,69 @@
      }
     },
     {
-     "value": "-72.6 PAR",
-     "holder": "Ryan (vs Aidan)",
-     "when": "Week 1 - 2025",
+     "value": "-72.9 PAR",
+     "holder": "Ben (vs Alex)",
+     "when": "Week 4 - 2026",
      "replay": null,
      "links": {
       "page": {
        "label": "This trade in Trade Network",
-       "url": "https://namkurd.github.io/SleeperTradeNodes/?season=2025&trade=1264639132152377344"
+       "url": "https://namkurd.github.io/SleeperTradeNodes/?season=2026&trade=1412110322529034240"
       },
       "row": {
        "label": "This trade in Trade Network",
-       "url": "https://namkurd.github.io/SleeperTradeNodes/?season=2025&trade=1264639132152377344"
+       "url": "https://namkurd.github.io/SleeperTradeNodes/?season=2026&trade=1412110322529034240"
       },
       "sheet": {
-       "label": "All 2025 trades · Trade Network",
-       "url": "https://namkurd.github.io/SleeperTradeNodes/?season=2025"
+       "label": "All 2026 trades · Trade Network",
+       "url": "https://namkurd.github.io/SleeperTradeNodes/?season=2026"
       }
      },
      "detail": {
       "kind": "trade",
-      "title": "Trade · Week 1, 2025",
+      "title": "Trade · Week 4, 2026",
       "blocks": [
        {
-        "head": "Aidan",
-        "chip": "WON",
-        "rows": [
-         [
-          "Got",
-          "RB Cam Skattebo (8.9)"
-         ],
-         [
-          "Gave",
-          "RB Trey Benson (8.9)"
-         ],
-         [
-          "Value in / out",
-          "8.9 / 8.9"
-         ],
-         [
-          "PAR since",
-          "+56.9"
-         ]
-        ]
-       },
-       {
-        "head": "Ryan",
+        "head": "Ben",
         "chip": null,
         "rows": [
          [
           "Got",
-          "RB Trey Benson (8.9)"
+          "RB Bhayshul Tuten (19.9)"
          ],
          [
           "Gave",
-          "RB Cam Skattebo (8.9)"
+          "WR Matthew Golden (12.8), RB Rhamondre Stevenson (6.5)"
          ],
          [
           "Value in / out",
-          "8.9 / 8.9"
+          "19.9 / 19.3"
          ],
          [
           "PAR since",
-          "-72.6"
+          "-72.9"
+         ]
+        ]
+       },
+       {
+        "head": "Alex",
+        "chip": "WON",
+        "rows": [
+         [
+          "Got",
+          "WR Matthew Golden (12.8), RB Rhamondre Stevenson (6.5)"
+         ],
+         [
+          "Gave",
+          "RB Bhayshul Tuten (19.9)"
+         ],
+         [
+          "Value in / out",
+          "19.3 / 19.9"
+         ],
+         [
+          "PAR since",
+          "+62.7"
          ]
         ]
        }
@@ -62821,8 +62821,8 @@
    "by_season": [
     {
      "s": 2026,
-     "n": -41.2,
-     "value": "-41.2 PAR",
+     "n": -72.9,
+     "value": "-72.9 PAR",
      "holder": "Ben (vs Alex)",
      "holders": [
       "Ben"
@@ -62864,7 +62864,7 @@
          ],
          [
           "PAR since",
-          "-41.2"
+          "-72.9"
          ]
         ]
        },
@@ -63707,7 +63707,7 @@
          ],
          [
           "PAR since",
-          "+3.6"
+          "-5.9"
          ]
         ]
        },
@@ -63729,7 +63729,7 @@
          ],
          [
           "PAR since",
-          "-3.6"
+          "+3.1"
          ]
         ]
        }
@@ -64552,7 +64552,7 @@
          ],
          [
           "PAR since",
-          "+30.0"
+          "+62.7"
          ]
         ]
        },
@@ -64574,7 +64574,7 @@
          ],
          [
           "PAR since",
-          "-30.0"
+          "-55.4"
          ]
         ]
        }
@@ -66957,8 +66957,8 @@
    "source": "computed",
    "metric": "trader_best",
    "direction": "max",
-   "value": "+596.6 PAR",
-   "value_num": 596.6,
+   "value": "+587.1 PAR",
+   "value_num": 587.1,
    "when": "15 trades, 2021-",
    "holder": "Aidan",
    "holders": [
@@ -66986,10 +66986,10 @@
    "needs_definition": null,
    "engine_gap": null,
    "definition": "Total PAR gained across every trade a manager has made (at least 3 trades). Counts trades since 2021 (the first Sleeper season).",
-   "updated": "2026-11-24",
+   "updated": "2026-12-02",
    "leaderboard": [
     {
-     "value": "+596.6 PAR",
+     "value": "+587.1 PAR",
      "holder": "Aidan",
      "when": "15 trades, 2021-",
      "replay": null,
@@ -67005,7 +67005,7 @@
      }
     },
     {
-     "value": "+389.5 PAR",
+     "value": "+389.2 PAR",
      "holder": "Joe",
      "when": "33 trades, 2021-",
      "replay": null,
@@ -67021,7 +67021,7 @@
      }
     },
     {
-     "value": "+227.1 PAR",
+     "value": "+228.8 PAR",
      "holder": "Steven",
      "when": "15 trades, 2021-",
      "replay": null,
@@ -67037,7 +67037,7 @@
      }
     },
     {
-     "value": "+77.8 PAR",
+     "value": "+110.5 PAR",
      "holder": "Jake",
      "when": "9 trades, 2021-",
      "replay": null,
@@ -67883,7 +67883,7 @@
      [
       2026,
       "Ben",
-      -41.2,
+      -72.9,
       1
      ],
      [
@@ -67943,61 +67943,73 @@
      [
       2026,
       "Alex",
-      5.6,
+      17.9,
       1
      ],
      [
       2026,
       "Ankit",
-      2.0,
-      1
-     ],
-     [
-      2026,
-      "Jake",
-      30.0,
-      1
-     ],
-     [
-      2026,
-      "Steven",
-      -30.0,
-      1
-     ],
-     [
-      2026,
-      "Joe",
       -14.5,
       1
      ],
      [
       2026,
-      "Ankit",
-      10.7,
-      1
-     ],
-     [
-      2026,
-      "Aidan",
-      3.6,
-      1
-     ],
-     [
-      2026,
-      "Ankit",
-      -3.6,
-      1
-     ],
-     [
-      2026,
-      "Alex",
-      1.8,
+      "Jake",
+      62.7,
       1
      ],
      [
       2026,
       "Steven",
-      0.0,
+      -55.4,
+      1
+     ],
+     [
+      2026,
+      "Joe",
+      -14.8,
+      1
+     ],
+     [
+      2026,
+      "Ankit",
+      16.9,
+      1
+     ],
+     [
+      2026,
+      "Aidan",
+      -5.9,
+      1
+     ],
+     [
+      2026,
+      "Ankit",
+      3.1,
+      1
+     ],
+     [
+      2026,
+      "Alex",
+      -25.3,
+      1
+     ],
+     [
+      2026,
+      "Steven",
+      27.1,
+      1
+     ],
+     [
+      2026,
+      "Alex",
+      -16.5,
+      1
+     ],
+     [
+      2026,
+      "Stephanie",
+      13.6,
       1
      ]
     ]
@@ -68010,8 +68022,8 @@
    "source": "computed",
    "metric": "trader_worst",
    "direction": "min",
-   "value": "-112.6 PAR",
-   "value_num": -112.6,
+   "value": "-144.3 PAR",
+   "value_num": -144.3,
    "when": "17 trades, 2021-",
    "holder": "Ben",
    "holders": [
@@ -68022,7 +68034,15 @@
    "notes": [],
    "evidence": [],
    "replay": null,
-   "previous": null,
+   "previous": {
+    "value": "-112.6 PAR",
+    "holder": "Ben",
+    "when": "17 trades, 2021-",
+    "team": "No Endz No Winz",
+    "evidence": [],
+    "replaced_on": "2026-12-02",
+    "replaced_by": "Ben"
+   },
    "ties": [],
    "locked": false,
    "status": "active",
@@ -68031,10 +68051,10 @@
    "needs_definition": null,
    "engine_gap": null,
    "definition": "Total PAR lost across every trade a manager has made (at least 3 trades). Counts trades since 2021 (the first Sleeper season).",
-   "updated": "2026-11-24",
+   "updated": "2026-12-02",
    "leaderboard": [
     {
-     "value": "-112.6 PAR",
+     "value": "-144.3 PAR",
      "holder": "Ben",
      "when": "17 trades, 2021-",
      "replay": null,
@@ -68046,6 +68066,38 @@
       "row": {
        "label": "Ben's trades · Trade Network",
        "url": "https://namkurd.github.io/SleeperTradeNodes/?manager=Ben"
+      }
+     }
+    },
+    {
+     "value": "-85.9 PAR",
+     "holder": "Alex",
+     "when": "23 trades, 2021-",
+     "replay": null,
+     "links": {
+      "page": {
+       "label": "Alex's trades · Trade Network",
+       "url": "https://namkurd.github.io/SleeperTradeNodes/?manager=Alex"
+      },
+      "row": {
+       "label": "Alex's trades · Trade Network",
+       "url": "https://namkurd.github.io/SleeperTradeNodes/?manager=Alex"
+      }
+     }
+    },
+    {
+     "value": "-71.5 PAR",
+     "holder": "Ankit",
+     "when": "21 trades, 2021-",
+     "replay": null,
+     "links": {
+      "page": {
+       "label": "Ankit's trades · Trade Network",
+       "url": "https://namkurd.github.io/SleeperTradeNodes/?manager=Ankit"
+      },
+      "row": {
+       "label": "Ankit's trades · Trade Network",
+       "url": "https://namkurd.github.io/SleeperTradeNodes/?manager=Ankit"
       }
      }
     },
@@ -68062,38 +68114,6 @@
       "row": {
        "label": "Christian's trades · Trade Network",
        "url": "https://namkurd.github.io/SleeperTradeNodes/?manager=Christian"
-      }
-     }
-    },
-    {
-     "value": "-67.9 PAR",
-     "holder": "Ankit",
-     "when": "21 trades, 2021-",
-     "replay": null,
-     "links": {
-      "page": {
-       "label": "Ankit's trades · Trade Network",
-       "url": "https://namkurd.github.io/SleeperTradeNodes/?manager=Ankit"
-      },
-      "row": {
-       "label": "Ankit's trades · Trade Network",
-       "url": "https://namkurd.github.io/SleeperTradeNodes/?manager=Ankit"
-      }
-     }
-    },
-    {
-     "value": "-54.6 PAR",
-     "holder": "Alex",
-     "when": "22 trades, 2021-",
-     "replay": null,
-     "links": {
-      "page": {
-       "label": "Alex's trades · Trade Network",
-       "url": "https://namkurd.github.io/SleeperTradeNodes/?manager=Alex"
-      },
-      "row": {
-       "label": "Alex's trades · Trade Network",
-       "url": "https://namkurd.github.io/SleeperTradeNodes/?manager=Alex"
       }
      }
     },
@@ -68928,7 +68948,7 @@
      [
       2026,
       "Ben",
-      -41.2,
+      -72.9,
       1
      ],
      [
@@ -68988,61 +69008,73 @@
      [
       2026,
       "Alex",
-      5.6,
+      17.9,
       1
      ],
      [
       2026,
       "Ankit",
-      2.0,
-      1
-     ],
-     [
-      2026,
-      "Jake",
-      30.0,
-      1
-     ],
-     [
-      2026,
-      "Steven",
-      -30.0,
-      1
-     ],
-     [
-      2026,
-      "Joe",
       -14.5,
       1
      ],
      [
       2026,
-      "Ankit",
-      10.7,
-      1
-     ],
-     [
-      2026,
-      "Aidan",
-      3.6,
-      1
-     ],
-     [
-      2026,
-      "Ankit",
-      -3.6,
-      1
-     ],
-     [
-      2026,
-      "Alex",
-      1.8,
+      "Jake",
+      62.7,
       1
      ],
      [
       2026,
       "Steven",
-      0.0,
+      -55.4,
+      1
+     ],
+     [
+      2026,
+      "Joe",
+      -14.8,
+      1
+     ],
+     [
+      2026,
+      "Ankit",
+      16.9,
+      1
+     ],
+     [
+      2026,
+      "Aidan",
+      -5.9,
+      1
+     ],
+     [
+      2026,
+      "Ankit",
+      3.1,
+      1
+     ],
+     [
+      2026,
+      "Alex",
+      -25.3,
+      1
+     ],
+     [
+      2026,
+      "Steven",
+      27.1,
+      1
+     ],
+     [
+      2026,
+      "Alex",
+      -16.5,
+      1
+     ],
+     [
+      2026,
+      "Stephanie",
+      13.6,
       1
      ]
     ]
@@ -72682,8 +72714,8 @@
    "by_season": [
     {
      "s": 2026,
-     "n": 60.7,
-     "value": "+60.7 PAR",
+     "n": 66.5,
+     "value": "+66.5 PAR",
      "holder": "Ryan — Kirk Cousins",
      "holders": [
       "Ryan"
@@ -72721,11 +72753,11 @@
          ],
          [
           "Points above replacement",
-          "+60.7 started · +75.9 rostered"
+          "+66.5 started · +82.3 rostered"
          ],
          [
           "Weeks started / benched",
-          "8 / 1"
+          "9 / 1"
          ],
          [
           "Outcome",
@@ -73069,6 +73101,58 @@
      }
     },
     {
+     "value": "+60.9 PAR",
+     "holder": "Ben — Emmett Johnson",
+     "when": "Week 1 - 2026",
+     "replay": null,
+     "links": {
+      "page": {
+       "label": "This pickup in FAB Management",
+       "url": "https://namkurd.github.io/FAB-Management/?season=2026&pickup=2026.1.13337"
+      },
+      "row": {
+       "label": "This pickup in FAB Management",
+       "url": "https://namkurd.github.io/FAB-Management/?season=2026&pickup=2026.1.13337"
+      },
+      "sheet": {
+       "label": "All 2026 FAB pickups · FAB Management",
+       "url": "https://namkurd.github.io/FAB-Management/?season=2026"
+      }
+     },
+     "detail": {
+      "kind": "pickup",
+      "title": "Pickup · Week 1, 2026",
+      "blocks": [
+       {
+        "head": "Ben",
+        "chip": null,
+        "rows": [
+         [
+          "Pickup",
+          "Emmett Johnson (RB)"
+         ],
+         [
+          "Winning bid",
+          "$0"
+         ],
+         [
+          "Points above replacement",
+          "+60.9 started · +73.6 rostered"
+         ],
+         [
+          "Weeks started / benched",
+          "4 / 8"
+         ],
+         [
+          "Outcome",
+          "active"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
      "value": "+54.8 PAR",
      "holder": "Jake — Jason Myers",
      "when": "Week 9 - 2025",
@@ -73166,58 +73250,6 @@
          [
           "Outcome",
           "Kept"
-         ]
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "+47.1 PAR",
-     "holder": "Ben — Emmett Johnson",
-     "when": "Week 1 - 2026",
-     "replay": null,
-     "links": {
-      "page": {
-       "label": "This pickup in FAB Management",
-       "url": "https://namkurd.github.io/FAB-Management/?season=2026&pickup=2026.1.13337"
-      },
-      "row": {
-       "label": "This pickup in FAB Management",
-       "url": "https://namkurd.github.io/FAB-Management/?season=2026&pickup=2026.1.13337"
-      },
-      "sheet": {
-       "label": "All 2026 FAB pickups · FAB Management",
-       "url": "https://namkurd.github.io/FAB-Management/?season=2026"
-      }
-     },
-     "detail": {
-      "kind": "pickup",
-      "title": "Pickup · Week 1, 2026",
-      "blocks": [
-       {
-        "head": "Ben",
-        "chip": null,
-        "rows": [
-         [
-          "Pickup",
-          "Emmett Johnson (RB)"
-         ],
-         [
-          "Winning bid",
-          "$0"
-         ],
-         [
-          "Points above replacement",
-          "+47.1 started · +58.0 rostered"
-         ],
-         [
-          "Weeks started / benched",
-          "3 / 8"
-         ],
-         [
-          "Outcome",
-          "active"
          ]
         ]
        }
@@ -73327,8 +73359,8 @@
    "by_season": [
     {
      "s": 2026,
-     "n": 47.1,
-     "value": "+47.1 PAR",
+     "n": 60.9,
+     "value": "+60.9 PAR",
      "holder": "Ben — Emmett Johnson",
      "holders": [
       "Ben"
@@ -73366,11 +73398,11 @@
          ],
          [
           "Points above replacement",
-          "+47.1 started · +58.0 rostered"
+          "+60.9 started · +73.6 rostered"
          ],
          [
           "Weeks started / benched",
-          "3 / 8"
+          "4 / 8"
          ],
          [
           "Outcome",
@@ -73854,11 +73886,11 @@
          ],
          [
           "Points above replacement",
-          "+50.4 started · +52.4 rostered"
+          "+51.9 started · +54.8 rostered"
          ],
          [
           "Weeks started / benched",
-          "6 / 2"
+          "6 / 3"
          ],
          [
           "Outcome",
@@ -74011,11 +74043,11 @@
          ],
          [
           "Points above replacement",
-          "+50.4 started · +52.4 rostered"
+          "+51.9 started · +54.8 rostered"
          ],
          [
           "Weeks started / benched",
-          "6 / 2"
+          "6 / 3"
          ],
          [
           "Outcome",
@@ -74617,8 +74649,8 @@
    "by_season": [
     {
      "s": 2026,
-     "n": -5.7,
-     "value": "-5.7 PAR",
+     "n": -4.7,
+     "value": "-4.7 PAR",
      "holder": "Ben — Denzel Boston",
      "holders": [
       "Ben"
@@ -74656,11 +74688,11 @@
          ],
          [
           "Points above replacement",
-          "-5.7 started · -1.3 rostered"
+          "-4.7 started · +0.7 rostered"
          ],
          [
           "Weeks started / benched",
-          "4 / 5"
+          "4 / 6"
          ],
          [
           "Outcome",
@@ -75056,6 +75088,58 @@
      }
     },
     {
+     "value": "3.67 PAR per $",
+     "holder": "Joe — Minnesota Vikings",
+     "when": "Week 2 - 2026",
+     "replay": null,
+     "links": {
+      "page": {
+       "label": "This pickup in FAB Management",
+       "url": "https://namkurd.github.io/FAB-Management/?season=2026&pickup=2026.2.MIN"
+      },
+      "row": {
+       "label": "This pickup in FAB Management",
+       "url": "https://namkurd.github.io/FAB-Management/?season=2026&pickup=2026.2.MIN"
+      },
+      "sheet": {
+       "label": "All 2026 FAB pickups · FAB Management",
+       "url": "https://namkurd.github.io/FAB-Management/?season=2026"
+      }
+     },
+     "detail": {
+      "kind": "pickup",
+      "title": "Pickup · Week 2, 2026",
+      "blocks": [
+       {
+        "head": "Joe",
+        "chip": null,
+        "rows": [
+         [
+          "Pickup",
+          "Minnesota Vikings (DEF)"
+         ],
+         [
+          "Winning bid",
+          "$11"
+         ],
+         [
+          "Points above replacement",
+          "+40.4 started · +57.0 rostered"
+         ],
+         [
+          "Weeks started / benched",
+          "8 / 2"
+         ],
+         [
+          "Outcome",
+          "active"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
      "value": "3.43 PAR per $",
      "holder": "Ben — Michael Wilson",
      "when": "Week 11 - 2025",
@@ -75108,18 +75192,18 @@
      }
     },
     {
-     "value": "3.05 PAR per $",
-     "holder": "Joe — Minnesota Vikings",
+     "value": "3.17 PAR per $",
+     "holder": "Ryan — Kirk Cousins",
      "when": "Week 2 - 2026",
      "replay": null,
      "links": {
       "page": {
        "label": "This pickup in FAB Management",
-       "url": "https://namkurd.github.io/FAB-Management/?season=2026&pickup=2026.2.MIN"
+       "url": "https://namkurd.github.io/FAB-Management/?season=2026&pickup=2026.2.1166"
       },
       "row": {
        "label": "This pickup in FAB Management",
-       "url": "https://namkurd.github.io/FAB-Management/?season=2026&pickup=2026.2.MIN"
+       "url": "https://namkurd.github.io/FAB-Management/?season=2026&pickup=2026.2.1166"
       },
       "sheet": {
        "label": "All 2026 FAB pickups · FAB Management",
@@ -75131,80 +75215,28 @@
       "title": "Pickup · Week 2, 2026",
       "blocks": [
        {
-        "head": "Joe",
-        "chip": null,
-        "rows": [
-         [
-          "Pickup",
-          "Minnesota Vikings (DEF)"
-         ],
-         [
-          "Winning bid",
-          "$11"
-         ],
-         [
-          "Points above replacement",
-          "+33.6 started · +51.2 rostered"
-         ],
-         [
-          "Weeks started / benched",
-          "7 / 2"
-         ],
-         [
-          "Outcome",
-          "active"
-         ]
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "2.92 PAR per $",
-     "holder": "Ryan — New England Patriots",
-     "when": "Week 8 - 2021",
-     "replay": null,
-     "links": {
-      "page": {
-       "label": "This pickup in FAB Management",
-       "url": "https://namkurd.github.io/FAB-Management/?season=2021&pickup=2021.8.NE"
-      },
-      "row": {
-       "label": "This pickup in FAB Management",
-       "url": "https://namkurd.github.io/FAB-Management/?season=2021&pickup=2021.8.NE"
-      },
-      "sheet": {
-       "label": "All 2021 FAB pickups · FAB Management",
-       "url": "https://namkurd.github.io/FAB-Management/?season=2021"
-      }
-     },
-     "detail": {
-      "kind": "pickup",
-      "title": "Pickup · Week 8, 2021",
-      "blocks": [
-       {
         "head": "Ryan",
         "chip": null,
         "rows": [
          [
           "Pickup",
-          "New England Patriots (DEF)"
+          "Kirk Cousins (QB)"
          ],
          [
           "Winning bid",
-          "$19"
+          "$21"
          ],
          [
           "Points above replacement",
-          "+55.5 started · +45.1 rostered"
+          "+66.5 started · +82.3 rostered"
          ],
          [
           "Weeks started / benched",
-          "7 / 2"
+          "9 / 1"
          ],
          [
           "Outcome",
-          "Kept"
+          "active"
          ]
         ]
        }
@@ -75262,8 +75294,8 @@
    "by_season": [
     {
      "s": 2026,
-     "n": 3.05,
-     "value": "3.05 PAR per $",
+     "n": 3.67,
+     "value": "3.67 PAR per $",
      "holder": "Joe — Minnesota Vikings",
      "holders": [
       "Joe"
@@ -75301,11 +75333,11 @@
          ],
          [
           "Points above replacement",
-          "+33.6 started · +51.2 rostered"
+          "+40.4 started · +57.0 rostered"
          ],
          [
           "Weeks started / benched",
-          "7 / 2"
+          "8 / 2"
          ],
          [
           "Outcome",
@@ -76819,6 +76851,50 @@
      }
     },
     {
+     "value": "66.5 PAR",
+     "holder": "Jake — Kirk Cousins",
+     "when": "Week 1 - 2026",
+     "replay": null,
+     "links": {
+      "page": {
+       "label": "Jake's FAB pickups in 2026 · FAB Management",
+       "url": "https://namkurd.github.io/FAB-Management/?season=2026&manager=Jake"
+      },
+      "row": {
+       "label": "Jake's FAB pickups in 2026 · FAB Management",
+       "url": "https://namkurd.github.io/FAB-Management/?season=2026&manager=Jake"
+      },
+      "sheet": {
+       "label": "All 2026 FAB pickups · FAB Management",
+       "url": "https://namkurd.github.io/FAB-Management/?season=2026"
+      }
+     },
+     "detail": {
+      "kind": "drop",
+      "title": "Drop · Week 1, 2026",
+      "blocks": [
+       {
+        "head": "Jake",
+        "chip": null,
+        "rows": [
+         [
+          "Dropped",
+          "Kirk Cousins (QB)"
+         ],
+         [
+          "Started PAR for others after the drop",
+          "+66.5"
+         ],
+         [
+          "Picked up by",
+          "Ryan"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
      "value": "65.5 PAR",
      "holder": "Alex — Tyler Lockett",
      "when": "Week 1 - 2022",
@@ -76856,50 +76932,6 @@
          [
           "Picked up by",
           "Tommy"
-         ]
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "60.7 PAR",
-     "holder": "Jake — Kirk Cousins",
-     "when": "Week 1 - 2026",
-     "replay": null,
-     "links": {
-      "page": {
-       "label": "Jake's FAB pickups in 2026 · FAB Management",
-       "url": "https://namkurd.github.io/FAB-Management/?season=2026&manager=Jake"
-      },
-      "row": {
-       "label": "Jake's FAB pickups in 2026 · FAB Management",
-       "url": "https://namkurd.github.io/FAB-Management/?season=2026&manager=Jake"
-      },
-      "sheet": {
-       "label": "All 2026 FAB pickups · FAB Management",
-       "url": "https://namkurd.github.io/FAB-Management/?season=2026"
-      }
-     },
-     "detail": {
-      "kind": "drop",
-      "title": "Drop · Week 1, 2026",
-      "blocks": [
-       {
-        "head": "Jake",
-        "chip": null,
-        "rows": [
-         [
-          "Dropped",
-          "Kirk Cousins (QB)"
-         ],
-         [
-          "Started PAR for others after the drop",
-          "+60.7"
-         ],
-         [
-          "Picked up by",
-          "Ryan"
          ]
         ]
        }
@@ -76949,8 +76981,8 @@
    "by_season": [
     {
      "s": 2026,
-     "n": 60.7,
-     "value": "60.7 PAR",
+     "n": 66.5,
+     "value": "66.5 PAR",
      "holder": "Jake — Kirk Cousins",
      "holders": [
       "Jake"
@@ -76984,7 +77016,7 @@
          ],
          [
           "Started PAR for others after the drop",
-          "+60.7"
+          "+66.5"
          ],
          [
           "Picked up by",
