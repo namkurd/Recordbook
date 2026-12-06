@@ -133,7 +133,8 @@ for cat, name, metric, direction, definition in NEW:
     add.append({"id": slug(name), "name": name, "category": cat, "source": "computed", "metric": metric, "direction": direction, "value": "", "value_num": None,
                 "when": "", "holder": "", "holders": [], "league_level": False, "team": "", "notes": [], "evidence": [], "replay": None, "previous": None, "ties": [],
                 "locked": False, "status": "active", "era_pair": None, "size_sensitive": False, "needs_definition": None, "engine_gap": None, "definition": definition, "updated": ""})
-SHORT = {"Longest Head-to-Head Win Streak vs One Opponent": "Longest Win Streak vs One Opponent", "Most Meetings Between Two Managers": "Most Games vs One Opponent",
+SHORT = {"Most Starts of One Quarterback": "QB Starts", "Most Starts of One Running Back": "RB Starts", "Most Starts of One Wide Receiver": "WR Starts", "Most Starts of One Tight End": "TE Starts",
+         "Most Starts of One Defense": "DEF Starts", "Most Starts of One Kicker": "K Starts", "Longest Head-to-Head Win Streak vs One Opponent": "Longest Win Streak vs One Opponent", "Most Meetings Between Two Managers": "Most Games vs One Opponent",
          "Most Playoff Meetings Between Two Managers": "Most Playoff Games vs One Opponent", "Biggest Comeback (Points Deficit Overcome)": "Biggest Comeback (Pts Overcome)",
          "Worst Trade by an Eventual Sacko (PAR)": "Worst Trade by a Sacko (PAR)"}     # row label only; the full name shows in the details view
 for r in doc["records"]:

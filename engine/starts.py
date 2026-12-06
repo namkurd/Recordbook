@@ -9,6 +9,16 @@ CODE = {"LAR": "LA", "JAC": "JAX", "WSH": "WAS"}
 FIRST = 2021
 
 
+def short(name, pos):
+    """The holder line's label: a player's last name ('Love'), a defense's nickname ('Steelers', the last word of its name)."""
+    parts = str(name).replace(".", ". ").split()
+    if pos == "DEF":
+        return parts[-1] if parts else name
+    suf = {"Jr.", "Sr.", "II", "III", "IV"}
+    last = [x for x in parts[1:] if x not in suf]
+    return " ".join(last) or (parts[-1] if parts else name)
+
+
 def make(d):
     G = {(g["season"], g["week"], g["rid"]): g for g in d.games}
     seasons = sorted({s for (s, _, _) in G if s >= FIRST})
@@ -30,7 +40,6 @@ def make(d):
                         key = pid
                     else:
                         pos, key = "DEF", CODE.get(pid, pid); nm = (names.get(pid) or [pid])[0]
-                        nm = f"{nm} defense" if nm == pid else nm
                     if pos not in POS:
                         continue
                     t = tally[(g["m"], pos, key)]
@@ -43,8 +52,8 @@ def make(d):
                 continue
             ys = sorted(t["by"]); k = len(ys)
             card = {"kind": "facts", "title": f'{t["name"]} · started by {m}', "blocks": [{"head": m, "chip": None, "rows": [[str(y), f'{t["by"][y]} starts'] for y in ys] + [["Total", f'{t["n"]} starts over {k} season{"s" if k != 1 else ""}']]}]}
-            out.append({"value": t["n"], "holders": [f'{m} \u2014 {t["name"]}'], "season": ys[-1], "week": None, "rid": None, "opp_rid": None, "detail": "", "when": f"{ys[0]}–{ys[-1]}" if k > 1 else str(ys[0]),
-                        "holder_text": f'{m} \u2014 {t["name"]}', "card": card, "display": f'{t["n"]} starts over {k} season{"s" if k != 1 else ""}'})
+            out.append({"value": t["n"], "holders": [f'{m} \u2014 {short(t["name"], p)}'], "season": ys[-1], "week": None, "rid": None, "opp_rid": None, "detail": "", "when": f"{ys[0]}–{ys[-1]}" if k > 1 else str(ys[0]),
+                        "holder_text": f'{m} \u2014 {short(t["name"], p)}', "card": card, "display": f'{t["n"]} ({k} season{"s" if k != 1 else ""})'})
         return out
     return {f"starts_{p.lower()}": (lambda pp: (lambda: cands(pp)))(p) for p in POS}
 
