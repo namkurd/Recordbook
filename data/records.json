@@ -627,13 +627,13 @@
     },
     {
      "value": "1",
-     "holder": "Ryan",
+     "holder": "Alex",
      "when": "2011",
      "replay": null
     },
     {
      "value": "1",
-     "holder": "Alex",
+     "holder": "Ryan",
      "when": "2011",
      "replay": null
     }
@@ -89629,6 +89629,1176 @@
      "url": "https://namkurd.github.io/FAB-Management/lineup.html?season=2022"
     }
    },
+   "verified": true
+  },
+  {
+   "id": "most-starts-of-one-quarterback",
+   "name": "Most Starts of One Quarterback",
+   "category": "Sit / Start",
+   "source": "computed",
+   "metric": "starts_qb",
+   "direction": "max",
+   "value": "49 starts over 4 seasons",
+   "value_num": 49,
+   "when": "2023–2026",
+   "holder": "Joe — Jordan Love",
+   "holders": [
+    "Joe — Jordan Love"
+   ],
+   "league_level": false,
+   "team": "",
+   "notes": [],
+   "evidence": [],
+   "replay": null,
+   "previous": null,
+   "ties": [],
+   "locked": false,
+   "status": "active",
+   "era_pair": null,
+   "size_sensitive": false,
+   "needs_definition": null,
+   "engine_gap": null,
+   "definition": "The most times one manager has started the same quarterback, counting the seasons those starts span (since 2021, the first Sleeper season).",
+   "updated": "2026-12-06",
+   "leaderboard": [
+    {
+     "value": "49 starts over 4 seasons",
+     "holder": "Joe — Jordan Love",
+     "when": "2023–2026",
+     "replay": null
+    },
+    {
+     "value": "32 starts over 2 seasons",
+     "holder": "Joe — Patrick Mahomes",
+     "when": "2021–2023",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Patrick Mahomes · started by Joe",
+      "blocks": [
+       {
+        "head": "Joe",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "16 starts"
+         ],
+         [
+          "2023",
+          "16 starts"
+         ],
+         [
+          "Total",
+          "32 starts over 2 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "31 starts over 3 seasons",
+     "holder": "Steven — Matthew Stafford",
+     "when": "2023–2025",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Matthew Stafford · started by Steven",
+      "blocks": [
+       {
+        "head": "Steven",
+        "chip": null,
+        "rows": [
+         [
+          "2023",
+          "12 starts"
+         ],
+         [
+          "2024",
+          "6 starts"
+         ],
+         [
+          "2025",
+          "13 starts"
+         ],
+         [
+          "Total",
+          "31 starts over 3 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "30 starts over 2 seasons",
+     "holder": "Alex — Jalen Hurts",
+     "when": "2022–2023",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Jalen Hurts · started by Alex",
+      "blocks": [
+       {
+        "head": "Alex",
+        "chip": null,
+        "rows": [
+         [
+          "2022",
+          "14 starts"
+         ],
+         [
+          "2023",
+          "16 starts"
+         ],
+         [
+          "Total",
+          "30 starts over 2 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "28 starts over 3 seasons",
+     "holder": "Haan — Dak Prescott",
+     "when": "2022–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Dak Prescott · started by Haan",
+      "blocks": [
+       {
+        "head": "Haan",
+        "chip": null,
+        "rows": [
+         [
+          "2022",
+          "11 starts"
+         ],
+         [
+          "2024",
+          "7 starts"
+         ],
+         [
+          "2026",
+          "10 starts"
+         ],
+         [
+          "Total",
+          "28 starts over 3 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "by_season": [],
+   "detail": {
+    "kind": "facts",
+    "title": "Jordan Love · started by Joe",
+    "blocks": [
+     {
+      "head": "Joe",
+      "chip": null,
+      "rows": [
+       [
+        "2023",
+        "10 starts"
+       ],
+       [
+        "2024",
+        "13 starts"
+       ],
+       [
+        "2025",
+        "15 starts"
+       ],
+       [
+        "2026",
+        "11 starts"
+       ],
+       [
+        "Total",
+        "49 starts over 4 seasons"
+       ]
+      ]
+     }
+    ]
+   },
+   "links": null,
+   "verified": true
+  },
+  {
+   "id": "most-starts-of-one-running-back",
+   "name": "Most Starts of One Running Back",
+   "category": "Sit / Start",
+   "source": "computed",
+   "metric": "starts_rb",
+   "direction": "max",
+   "value": "33 starts over 3 seasons",
+   "value_num": 33,
+   "when": "2022–2025",
+   "holder": "Joe — Kyren Williams",
+   "holders": [
+    "Joe — Kyren Williams"
+   ],
+   "league_level": false,
+   "team": "",
+   "notes": [],
+   "evidence": [],
+   "replay": null,
+   "previous": null,
+   "ties": [],
+   "locked": false,
+   "status": "active",
+   "era_pair": null,
+   "size_sensitive": false,
+   "needs_definition": null,
+   "engine_gap": null,
+   "definition": "The most times one manager has started the same running back, counting the seasons those starts span (since 2021, the first Sleeper season).",
+   "updated": "2026-12-06",
+   "leaderboard": [
+    {
+     "value": "33 starts over 3 seasons",
+     "holder": "Joe — Kyren Williams",
+     "when": "2022–2025",
+     "replay": null
+    },
+    {
+     "value": "32 starts over 2 seasons",
+     "holder": "Aidan — Bijan Robinson",
+     "when": "2023–2024",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Bijan Robinson · started by Aidan",
+      "blocks": [
+       {
+        "head": "Aidan",
+        "chip": null,
+        "rows": [
+         [
+          "2023",
+          "16 starts"
+         ],
+         [
+          "2024",
+          "16 starts"
+         ],
+         [
+          "Total",
+          "32 starts over 2 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "32 starts over 2 seasons",
+     "holder": "Aidan — Jahmyr Gibbs",
+     "when": "2024–2025",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Jahmyr Gibbs · started by Aidan",
+      "blocks": [
+       {
+        "head": "Aidan",
+        "chip": null,
+        "rows": [
+         [
+          "2024",
+          "16 starts"
+         ],
+         [
+          "2025",
+          "16 starts"
+         ],
+         [
+          "Total",
+          "32 starts over 2 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "31 starts over 2 seasons",
+     "holder": "Steven — Christian McCaffrey",
+     "when": "2022–2023",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Christian McCaffrey · started by Steven",
+      "blocks": [
+       {
+        "head": "Steven",
+        "chip": null,
+        "rows": [
+         [
+          "2022",
+          "15 starts"
+         ],
+         [
+          "2023",
+          "16 starts"
+         ],
+         [
+          "Total",
+          "31 starts over 2 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "29 starts over 2 seasons",
+     "holder": "Joe — Saquon Barkley",
+     "when": "2023–2025",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Saquon Barkley · started by Joe",
+      "blocks": [
+       {
+        "head": "Joe",
+        "chip": null,
+        "rows": [
+         [
+          "2023",
+          "13 starts"
+         ],
+         [
+          "2025",
+          "16 starts"
+         ],
+         [
+          "Total",
+          "29 starts over 2 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "by_season": [],
+   "detail": {
+    "kind": "facts",
+    "title": "Kyren Williams · started by Joe",
+    "blocks": [
+     {
+      "head": "Joe",
+      "chip": null,
+      "rows": [
+       [
+        "2022",
+        "1 starts"
+       ],
+       [
+        "2024",
+        "16 starts"
+       ],
+       [
+        "2025",
+        "16 starts"
+       ],
+       [
+        "Total",
+        "33 starts over 3 seasons"
+       ]
+      ]
+     }
+    ]
+   },
+   "links": null,
+   "verified": true
+  },
+  {
+   "id": "most-starts-of-one-wide-receiver",
+   "name": "Most Starts of One Wide Receiver",
+   "category": "Sit / Start",
+   "source": "computed",
+   "metric": "starts_wr",
+   "direction": "max",
+   "value": "50 starts over 4 seasons",
+   "value_num": 50,
+   "when": "2021–2025",
+   "holder": "Ben — Ja'Marr Chase",
+   "holders": [
+    "Ben — Ja'Marr Chase"
+   ],
+   "league_level": false,
+   "team": "",
+   "notes": [],
+   "evidence": [],
+   "replay": null,
+   "previous": null,
+   "ties": [],
+   "locked": false,
+   "status": "active",
+   "era_pair": null,
+   "size_sensitive": false,
+   "needs_definition": null,
+   "engine_gap": null,
+   "definition": "The most times one manager has started the same wide receiver, counting the seasons those starts span (since 2021, the first Sleeper season).",
+   "updated": "2026-12-06",
+   "leaderboard": [
+    {
+     "value": "50 starts over 4 seasons",
+     "holder": "Ben — Ja'Marr Chase",
+     "when": "2021–2025",
+     "replay": null
+    },
+    {
+     "value": "38 starts over 3 seasons",
+     "holder": "Haan — Stefon Diggs",
+     "when": "2021–2025",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Stefon Diggs · started by Haan",
+      "blocks": [
+       {
+        "head": "Haan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "16 starts"
+         ],
+         [
+          "2022",
+          "16 starts"
+         ],
+         [
+          "2025",
+          "6 starts"
+         ],
+         [
+          "Total",
+          "38 starts over 3 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "37 starts over 3 seasons",
+     "holder": "Haan — Deebo Samuel Sr.",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Deebo Samuel Sr. · started by Haan",
+      "blocks": [
+       {
+        "head": "Haan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "15 starts"
+         ],
+         [
+          "2023",
+          "14 starts"
+         ],
+         [
+          "2026",
+          "8 starts"
+         ],
+         [
+          "Total",
+          "37 starts over 3 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "34 starts over 3 seasons",
+     "holder": "Jake — Puka Nacua",
+     "when": "2023–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Puka Nacua · started by Jake",
+      "blocks": [
+       {
+        "head": "Jake",
+        "chip": null,
+        "rows": [
+         [
+          "2023",
+          "12 starts"
+         ],
+         [
+          "2025",
+          "15 starts"
+         ],
+         [
+          "2026",
+          "7 starts"
+         ],
+         [
+          "Total",
+          "34 starts over 3 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "31 starts over 2 seasons",
+     "holder": "Joe — Amon-Ra St. Brown",
+     "when": "2023–2025",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Amon-Ra St. Brown · started by Joe",
+      "blocks": [
+       {
+        "head": "Joe",
+        "chip": null,
+        "rows": [
+         [
+          "2023",
+          "15 starts"
+         ],
+         [
+          "2025",
+          "16 starts"
+         ],
+         [
+          "Total",
+          "31 starts over 2 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "by_season": [],
+   "detail": {
+    "kind": "facts",
+    "title": "Ja'Marr Chase · started by Ben",
+    "blocks": [
+     {
+      "head": "Ben",
+      "chip": null,
+      "rows": [
+       [
+        "2021",
+        "14 starts"
+       ],
+       [
+        "2022",
+        "5 starts"
+       ],
+       [
+        "2024",
+        "16 starts"
+       ],
+       [
+        "2025",
+        "15 starts"
+       ],
+       [
+        "Total",
+        "50 starts over 4 seasons"
+       ]
+      ]
+     }
+    ]
+   },
+   "links": null,
+   "verified": true
+  },
+  {
+   "id": "most-starts-of-one-tight-end",
+   "name": "Most Starts of One Tight End",
+   "category": "Sit / Start",
+   "source": "computed",
+   "metric": "starts_te",
+   "direction": "max",
+   "value": "42 starts over 3 seasons",
+   "value_num": 42,
+   "when": "2023–2026",
+   "holder": "Ryan — Travis Kelce",
+   "holders": [
+    "Ryan — Travis Kelce"
+   ],
+   "league_level": false,
+   "team": "",
+   "notes": [],
+   "evidence": [],
+   "replay": null,
+   "previous": null,
+   "ties": [],
+   "locked": false,
+   "status": "active",
+   "era_pair": null,
+   "size_sensitive": false,
+   "needs_definition": null,
+   "engine_gap": null,
+   "definition": "The most times one manager has started the same tight end, counting the seasons those starts span (since 2021, the first Sleeper season).",
+   "updated": "2026-12-06",
+   "leaderboard": [
+    {
+     "value": "42 starts over 3 seasons",
+     "holder": "Ryan — Travis Kelce",
+     "when": "2023–2026",
+     "replay": null
+    },
+    {
+     "value": "26 starts over 3 seasons",
+     "holder": "Aidan — Dallas Goedert",
+     "when": "2022–2025",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Dallas Goedert · started by Aidan",
+      "blocks": [
+       {
+        "head": "Aidan",
+        "chip": null,
+        "rows": [
+         [
+          "2022",
+          "10 starts"
+         ],
+         [
+          "2023",
+          "10 starts"
+         ],
+         [
+          "2025",
+          "6 starts"
+         ],
+         [
+          "Total",
+          "26 starts over 3 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "24 starts over 2 seasons",
+     "holder": "Ankit — Mark Andrews",
+     "when": "2022–2023",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Mark Andrews · started by Ankit",
+      "blocks": [
+       {
+        "head": "Ankit",
+        "chip": null,
+        "rows": [
+         [
+          "2022",
+          "14 starts"
+         ],
+         [
+          "2023",
+          "10 starts"
+         ],
+         [
+          "Total",
+          "24 starts over 2 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "24 starts over 2 seasons",
+     "holder": "Haan — George Kittle",
+     "when": "2024–2025",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "George Kittle · started by Haan",
+      "blocks": [
+       {
+        "head": "Haan",
+        "chip": null,
+        "rows": [
+         [
+          "2024",
+          "14 starts"
+         ],
+         [
+          "2025",
+          "10 starts"
+         ],
+         [
+          "Total",
+          "24 starts over 2 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "17 starts over 2 seasons",
+     "holder": "Aidan — Kyle Pitts Sr.",
+     "when": "2021–2022",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Kyle Pitts Sr. · started by Aidan",
+      "blocks": [
+       {
+        "head": "Aidan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "16 starts"
+         ],
+         [
+          "2022",
+          "1 starts"
+         ],
+         [
+          "Total",
+          "17 starts over 2 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "by_season": [],
+   "detail": {
+    "kind": "facts",
+    "title": "Travis Kelce · started by Ryan",
+    "blocks": [
+     {
+      "head": "Ryan",
+      "chip": null,
+      "rows": [
+       [
+        "2023",
+        "15 starts"
+       ],
+       [
+        "2024",
+        "16 starts"
+       ],
+       [
+        "2026",
+        "11 starts"
+       ],
+       [
+        "Total",
+        "42 starts over 3 seasons"
+       ]
+      ]
+     }
+    ]
+   },
+   "links": null,
+   "verified": true
+  },
+  {
+   "id": "most-starts-of-one-defense",
+   "name": "Most Starts of One Defense",
+   "category": "Sit / Start",
+   "source": "computed",
+   "metric": "starts_def",
+   "direction": "max",
+   "value": "29 starts over 3 seasons",
+   "value_num": 29,
+   "when": "2022–2025",
+   "holder": "Haan — San Francisco 49ers",
+   "holders": [
+    "Haan — San Francisco 49ers"
+   ],
+   "league_level": false,
+   "team": "",
+   "notes": [],
+   "evidence": [],
+   "replay": null,
+   "previous": null,
+   "ties": [],
+   "locked": false,
+   "status": "active",
+   "era_pair": null,
+   "size_sensitive": false,
+   "needs_definition": null,
+   "engine_gap": null,
+   "definition": "The most times one manager has started the same defense, counting the seasons those starts span (since 2021, the first Sleeper season) A defense counts by team..",
+   "updated": "2026-12-06",
+   "leaderboard": [
+    {
+     "value": "29 starts over 3 seasons",
+     "holder": "Haan — San Francisco 49ers",
+     "when": "2022–2025",
+     "replay": null
+    },
+    {
+     "value": "25 starts over 2 seasons",
+     "holder": "Aidan — Buffalo Bills",
+     "when": "2021–2022",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Buffalo Bills · started by Aidan",
+      "blocks": [
+       {
+        "head": "Aidan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "12 starts"
+         ],
+         [
+          "2022",
+          "13 starts"
+         ],
+         [
+          "Total",
+          "25 starts over 2 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "20 starts over 2 seasons",
+     "holder": "Joe — Pittsburgh Steelers",
+     "when": "2023–2024",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Pittsburgh Steelers · started by Joe",
+      "blocks": [
+       {
+        "head": "Joe",
+        "chip": null,
+        "rows": [
+         [
+          "2023",
+          "8 starts"
+         ],
+         [
+          "2024",
+          "12 starts"
+         ],
+         [
+          "Total",
+          "20 starts over 2 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "20 starts over 3 seasons",
+     "holder": "Ryan — Buffalo Bills",
+     "when": "2023–2025",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Buffalo Bills · started by Ryan",
+      "blocks": [
+       {
+        "head": "Ryan",
+        "chip": null,
+        "rows": [
+         [
+          "2023",
+          "11 starts"
+         ],
+         [
+          "2024",
+          "7 starts"
+         ],
+         [
+          "2025",
+          "2 starts"
+         ],
+         [
+          "Total",
+          "20 starts over 3 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "17 starts over 3 seasons",
+     "holder": "Joe — Denver Broncos",
+     "when": "2022–2025",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Denver Broncos · started by Joe",
+      "blocks": [
+       {
+        "head": "Joe",
+        "chip": null,
+        "rows": [
+         [
+          "2022",
+          "3 starts"
+         ],
+         [
+          "2023",
+          "2 starts"
+         ],
+         [
+          "2025",
+          "12 starts"
+         ],
+         [
+          "Total",
+          "17 starts over 3 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "by_season": [],
+   "detail": {
+    "kind": "facts",
+    "title": "San Francisco 49ers · started by Haan",
+    "blocks": [
+     {
+      "head": "Haan",
+      "chip": null,
+      "rows": [
+       [
+        "2022",
+        "14 starts"
+       ],
+       [
+        "2023",
+        "14 starts"
+       ],
+       [
+        "2025",
+        "1 starts"
+       ],
+       [
+        "Total",
+        "29 starts over 3 seasons"
+       ]
+      ]
+     }
+    ]
+   },
+   "links": null,
+   "verified": true
+  },
+  {
+   "id": "most-starts-of-one-kicker",
+   "name": "Most Starts of One Kicker",
+   "category": "Sit / Start",
+   "source": "computed",
+   "metric": "starts_k",
+   "direction": "max",
+   "value": "28 starts over 2 seasons",
+   "value_num": 28,
+   "when": "2023–2024",
+   "holder": "Ankit — Justin Tucker",
+   "holders": [
+    "Ankit — Justin Tucker"
+   ],
+   "league_level": false,
+   "team": "",
+   "notes": [],
+   "evidence": [],
+   "replay": null,
+   "previous": null,
+   "ties": [],
+   "locked": false,
+   "status": "active",
+   "era_pair": null,
+   "size_sensitive": false,
+   "needs_definition": null,
+   "engine_gap": null,
+   "definition": "The most times one manager has started the same kicker, counting the seasons those starts span (since 2021, the first Sleeper season).",
+   "updated": "2026-12-06",
+   "leaderboard": [
+    {
+     "value": "28 starts over 2 seasons",
+     "holder": "Ankit — Justin Tucker",
+     "when": "2023–2024",
+     "replay": null
+    },
+    {
+     "value": "19 starts over 2 seasons",
+     "holder": "Alex — Jake Elliott",
+     "when": "2022–2023",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Jake Elliott · started by Alex",
+      "blocks": [
+       {
+        "head": "Alex",
+        "chip": null,
+        "rows": [
+         [
+          "2022",
+          "3 starts"
+         ],
+         [
+          "2023",
+          "16 starts"
+         ],
+         [
+          "Total",
+          "19 starts over 2 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "18 starts over 2 seasons",
+     "holder": "Haan — Evan McPherson",
+     "when": "2022–2023",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Evan McPherson · started by Haan",
+      "blocks": [
+       {
+        "head": "Haan",
+        "chip": null,
+        "rows": [
+         [
+          "2022",
+          "16 starts"
+         ],
+         [
+          "2023",
+          "2 starts"
+         ],
+         [
+          "Total",
+          "18 starts over 2 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "18 starts over 2 seasons",
+     "holder": "Steven — Harrison Butker",
+     "when": "2024–2025",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Harrison Butker · started by Steven",
+      "blocks": [
+       {
+        "head": "Steven",
+        "chip": null,
+        "rows": [
+         [
+          "2024",
+          "9 starts"
+         ],
+         [
+          "2025",
+          "9 starts"
+         ],
+         [
+          "Total",
+          "18 starts over 2 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "17 starts over 2 seasons",
+     "holder": "Ryan — Daniel Carlson",
+     "when": "2021–2022",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Daniel Carlson · started by Ryan",
+      "blocks": [
+       {
+        "head": "Ryan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "1 starts"
+         ],
+         [
+          "2022",
+          "16 starts"
+         ],
+         [
+          "Total",
+          "17 starts over 2 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "by_season": [],
+   "detail": {
+    "kind": "facts",
+    "title": "Justin Tucker · started by Ankit",
+    "blocks": [
+     {
+      "head": "Ankit",
+      "chip": null,
+      "rows": [
+       [
+        "2023",
+        "15 starts"
+       ],
+       [
+        "2024",
+        "13 starts"
+       ],
+       [
+        "Total",
+        "28 starts over 2 seasons"
+       ]
+      ]
+     }
+    ]
+   },
+   "links": null,
    "verified": true
   },
   {
