@@ -53,7 +53,7 @@ def make(d):
             ys = sorted(t["by"]); k = len(ys)
             card = {"kind": "facts", "title": f'{t["name"]} · started by {m}', "blocks": [{"head": m, "chip": None, "rows": [[str(y), f'{t["by"][y]} starts'] for y in ys] + [["Total", f'{t["n"]} starts over {k} season{"s" if k != 1 else ""}']]}]}
             out.append({"value": t["n"], "holders": [f'{m} \u2014 {short(t["name"], p)}'], "season": ys[-1], "week": None, "rid": None, "opp_rid": None, "detail": "", "when": f"{ys[0]}–{ys[-1]}" if k > 1 else str(ys[0]),
-                        "holder_text": f'{m} \u2014 {short(t["name"], p)}', "card": card, "display": f'{t["n"]} ({k} season{"s" if k != 1 else ""})'})
+                        "holder_text": f'{m} \u2014 {short(t["name"], p)}', "card": card, "display": f'{t["n"]} ({k} yr{"s" if k != 1 else ""})'})
         return out
     return {f"starts_{p.lower()}": (lambda pp: (lambda: cands(pp)))(p) for p in POS}
 

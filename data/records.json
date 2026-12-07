@@ -129681,7 +129681,7 @@
    "source": "computed",
    "metric": "starts_qb",
    "direction": "max",
-   "value": "49 (4 seasons)",
+   "value": "49 (4 yrs)",
    "value_num": 49,
    "when": "2023–2026",
    "holder": "Joe — Love",
@@ -129705,13 +129705,13 @@
    "updated": "2026-12-06",
    "leaderboard": [
     {
-     "value": "49 (4 seasons)",
+     "value": "49 (4 yrs)",
      "holder": "Joe — Love",
      "when": "2023–2026",
      "replay": null
     },
     {
-     "value": "32 (2 seasons)",
+     "value": "32 (2 yrs)",
      "holder": "Joe — Mahomes",
      "when": "2021–2023",
      "replay": null,
@@ -129741,7 +129741,7 @@
      }
     },
     {
-     "value": "31 (3 seasons)",
+     "value": "31 (3 yrs)",
      "holder": "Steven — Stafford",
      "when": "2023–2025",
      "replay": null,
@@ -129775,7 +129775,7 @@
      }
     },
     {
-     "value": "30 (2 seasons)",
+     "value": "30 (2 yrs)",
      "holder": "Alex — Hurts",
      "when": "2022–2023",
      "replay": null,
@@ -129805,7 +129805,7 @@
      }
     },
     {
-     "value": "28 (3 seasons)",
+     "value": "28 (3 yrs)",
      "holder": "Haan — Prescott",
      "when": "2022–2026",
      "replay": null,
@@ -129839,7 +129839,7 @@
      }
     },
     {
-     "value": "27 (2 seasons)",
+     "value": "27 (2 yrs)",
      "holder": "Christian — Allen",
      "when": "2024–2025",
      "replay": null,
@@ -129869,7 +129869,7 @@
      }
     },
     {
-     "value": "23 (3 seasons)",
+     "value": "23 (3 yrs)",
      "holder": "Jake — Smith",
      "when": "2023–2025",
      "replay": null,
@@ -129903,7 +129903,7 @@
      }
     },
     {
-     "value": "21 (3 seasons)",
+     "value": "21 (3 yrs)",
      "holder": "Steven — Burrow",
      "when": "2021–2025",
      "replay": null,
@@ -129937,7 +129937,7 @@
      }
     },
     {
-     "value": "20 (2 seasons)",
+     "value": "20 (2 yrs)",
      "holder": "Aidan — Goff",
      "when": "2023–2024",
      "replay": null,
@@ -129967,7 +129967,7 @@
      }
     },
     {
-     "value": "20 (2 seasons)",
+     "value": "20 (2 yrs)",
      "holder": "Ankit — Murray",
      "when": "2024–2025",
      "replay": null,
@@ -129997,7 +129997,7 @@
      }
     },
     {
-     "value": "20 (2 seasons)",
+     "value": "20 (2 yrs)",
      "holder": "Christian — Hurts",
      "when": "2024–2026",
      "replay": null,
@@ -130071,7 +130071,7 @@
    "source": "computed",
    "metric": "starts_rb",
    "direction": "max",
-   "value": "33 (3 seasons)",
+   "value": "33 (3 yrs)",
    "value_num": 33,
    "when": "2022–2025",
    "holder": "Joe — Williams",
@@ -130095,13 +130095,13 @@
    "updated": "2026-12-06",
    "leaderboard": [
     {
-     "value": "33 (3 seasons)",
+     "value": "33 (3 yrs)",
      "holder": "Joe — Williams",
      "when": "2022–2025",
      "replay": null
     },
     {
-     "value": "32 (2 seasons)",
+     "value": "32 (2 yrs)",
      "holder": "Aidan — Robinson",
      "when": "2023–2024",
      "replay": null,
@@ -130131,7 +130131,7 @@
      }
     },
     {
-     "value": "32 (2 seasons)",
+     "value": "32 (2 yrs)",
      "holder": "Aidan — Gibbs",
      "when": "2024–2025",
      "replay": null,
@@ -130161,7 +130161,7 @@
      }
     },
     {
-     "value": "31 (2 seasons)",
+     "value": "31 (2 yrs)",
      "holder": "Steven — McCaffrey",
      "when": "2022–2023",
      "replay": null,
@@ -130191,7 +130191,7 @@
      }
     },
     {
-     "value": "29 (2 seasons)",
+     "value": "29 (2 yrs)",
      "holder": "Joe — Barkley",
      "when": "2023–2025",
      "replay": null,
@@ -130221,7 +130221,7 @@
      }
     },
     {
-     "value": "28 (3 seasons)",
+     "value": "28 (3 yrs)",
      "holder": "Steven — Etienne",
      "when": "2022–2026",
      "replay": null,
@@ -130255,7 +130255,7 @@
      }
     },
     {
-     "value": "27 (2 seasons)",
+     "value": "27 (2 yrs)",
      "holder": "Steven — Robinson",
      "when": "2025–2026",
      "replay": null,
@@ -130285,7 +130285,7 @@
      }
     },
     {
-     "value": "25 (2 seasons)",
+     "value": "25 (2 yrs)",
      "holder": "Ben — Jacobs",
      "when": "2022–2023",
      "replay": null,
@@ -130315,7 +130315,7 @@
      }
     },
     {
-     "value": "25 (2 seasons)",
+     "value": "25 (2 yrs)",
      "holder": "Aidan — Barkley",
      "when": "2022–2026",
      "replay": null,
@@ -130345,7 +130345,7 @@
      }
     },
     {
-     "value": "24 (2 seasons)",
+     "value": "24 (2 yrs)",
      "holder": "Haan — Henry",
      "when": "2021–2025",
      "replay": null,
@@ -130375,7 +130375,7 @@
      }
     },
     {
-     "value": "23 (2 seasons)",
+     "value": "23 (2 yrs)",
      "holder": "Haan — Taylor",
      "when": "2022–2026",
      "replay": null,
@@ -130445,7 +130445,7 @@
    "source": "computed",
    "metric": "starts_wr",
    "direction": "max",
-   "value": "50 (4 seasons)",
+   "value": "50 (4 yrs)",
    "value_num": 50,
    "when": "2021–2025",
    "holder": "Ben — Chase",
@@ -130469,13 +130469,13 @@
    "updated": "2026-12-06",
    "leaderboard": [
     {
-     "value": "50 (4 seasons)",
+     "value": "50 (4 yrs)",
      "holder": "Ben — Chase",
      "when": "2021–2025",
      "replay": null
     },
     {
-     "value": "38 (3 seasons)",
+     "value": "38 (3 yrs)",
      "holder": "Haan — Diggs",
      "when": "2021–2025",
      "replay": null,
@@ -130509,7 +130509,7 @@
      }
     },
     {
-     "value": "37 (3 seasons)",
+     "value": "37 (3 yrs)",
      "holder": "Haan — Samuel",
      "when": "2021–2026",
      "replay": null,
@@ -130543,7 +130543,7 @@
      }
     },
     {
-     "value": "34 (3 seasons)",
+     "value": "34 (3 yrs)",
      "holder": "Jake — Nacua",
      "when": "2023–2026",
      "replay": null,
@@ -130577,7 +130577,7 @@
      }
     },
     {
-     "value": "31 (2 seasons)",
+     "value": "31 (2 yrs)",
      "holder": "Joe — St. Brown",
      "when": "2023–2025",
      "replay": null,
@@ -130607,7 +130607,7 @@
      }
     },
     {
-     "value": "30 (3 seasons)",
+     "value": "30 (3 yrs)",
      "holder": "Joe — Metcalf",
      "when": "2021–2025",
      "replay": null,
@@ -130641,7 +130641,7 @@
      }
     },
     {
-     "value": "30 (2 seasons)",
+     "value": "30 (2 yrs)",
      "holder": "Haan — Adams",
      "when": "2022–2025",
      "replay": null,
@@ -130671,7 +130671,7 @@
      }
     },
     {
-     "value": "29 (2 seasons)",
+     "value": "29 (2 yrs)",
      "holder": "Haan — J. Brown",
      "when": "2023–2024",
      "replay": null,
@@ -130701,7 +130701,7 @@
      }
     },
     {
-     "value": "29 (3 seasons)",
+     "value": "29 (3 yrs)",
      "holder": "Haan — Jefferson",
      "when": "2023–2026",
      "replay": null,
@@ -130735,7 +130735,7 @@
      }
     },
     {
-     "value": "28 (2 seasons)",
+     "value": "28 (2 yrs)",
      "holder": "Ankit — Kupp",
      "when": "2021–2024",
      "replay": null,
@@ -130765,7 +130765,7 @@
      }
     },
     {
-     "value": "27 (2 seasons)",
+     "value": "27 (2 yrs)",
      "holder": "Aidan — Smith",
      "when": "2021–2023",
      "replay": null,
@@ -130839,7 +130839,7 @@
    "source": "computed",
    "metric": "starts_te",
    "direction": "max",
-   "value": "42 (3 seasons)",
+   "value": "42 (3 yrs)",
    "value_num": 42,
    "when": "2023–2026",
    "holder": "Ryan — Kelce",
@@ -130863,13 +130863,13 @@
    "updated": "2026-12-06",
    "leaderboard": [
     {
-     "value": "42 (3 seasons)",
+     "value": "42 (3 yrs)",
      "holder": "Ryan — Kelce",
      "when": "2023–2026",
      "replay": null
     },
     {
-     "value": "26 (3 seasons)",
+     "value": "26 (3 yrs)",
      "holder": "Aidan — Goedert",
      "when": "2022–2025",
      "replay": null,
@@ -130903,7 +130903,7 @@
      }
     },
     {
-     "value": "24 (2 seasons)",
+     "value": "24 (2 yrs)",
      "holder": "Ankit — Andrews",
      "when": "2022–2023",
      "replay": null,
@@ -130933,7 +130933,7 @@
      }
     },
     {
-     "value": "24 (2 seasons)",
+     "value": "24 (2 yrs)",
      "holder": "Haan — Kittle",
      "when": "2024–2025",
      "replay": null,
@@ -130963,7 +130963,7 @@
      }
     },
     {
-     "value": "17 (2 seasons)",
+     "value": "17 (2 yrs)",
      "holder": "Aidan — Pitts",
      "when": "2021–2022",
      "replay": null,
@@ -130993,7 +130993,7 @@
      }
     },
     {
-     "value": "16 (1 season)",
+     "value": "16 (1 yr)",
      "holder": "Ryan — Andrews",
      "when": "2021",
      "replay": null,
@@ -131019,7 +131019,7 @@
      }
     },
     {
-     "value": "16 (2 seasons)",
+     "value": "16 (2 yrs)",
      "holder": "Tommy — Goedert",
      "when": "2021–2022",
      "replay": null,
@@ -131049,7 +131049,7 @@
      }
     },
     {
-     "value": "16 (1 season)",
+     "value": "16 (1 yr)",
      "holder": "Joe — Kelce",
      "when": "2022",
      "replay": null,
@@ -131075,7 +131075,7 @@
      }
     },
     {
-     "value": "16 (1 season)",
+     "value": "16 (1 yr)",
      "holder": "Jake — J. Hockenson",
      "when": "2023",
      "replay": null,
@@ -131101,7 +131101,7 @@
      }
     },
     {
-     "value": "16 (1 season)",
+     "value": "16 (1 yr)",
      "holder": "Joe — Kittle",
      "when": "2023",
      "replay": null,
@@ -131127,7 +131127,7 @@
      }
     },
     {
-     "value": "16 (2 seasons)",
+     "value": "16 (2 yrs)",
      "holder": "Alex — Ferguson",
      "when": "2023–2025",
      "replay": null,
@@ -131197,7 +131197,7 @@
    "source": "computed",
    "metric": "starts_def",
    "direction": "max",
-   "value": "29 (3 seasons)",
+   "value": "29 (3 yrs)",
    "value_num": 29,
    "when": "2022–2025",
    "holder": "Haan — 49ers",
@@ -131221,13 +131221,13 @@
    "updated": "2026-12-06",
    "leaderboard": [
     {
-     "value": "29 (3 seasons)",
+     "value": "29 (3 yrs)",
      "holder": "Haan — 49ers",
      "when": "2022–2025",
      "replay": null
     },
     {
-     "value": "25 (2 seasons)",
+     "value": "25 (2 yrs)",
      "holder": "Aidan — Bills",
      "when": "2021–2022",
      "replay": null,
@@ -131257,7 +131257,7 @@
      }
     },
     {
-     "value": "20 (2 seasons)",
+     "value": "20 (2 yrs)",
      "holder": "Joe — Steelers",
      "when": "2023–2024",
      "replay": null,
@@ -131287,7 +131287,7 @@
      }
     },
     {
-     "value": "20 (3 seasons)",
+     "value": "20 (3 yrs)",
      "holder": "Ryan — Bills",
      "when": "2023–2025",
      "replay": null,
@@ -131321,7 +131321,7 @@
      }
     },
     {
-     "value": "17 (3 seasons)",
+     "value": "17 (3 yrs)",
      "holder": "Joe — Broncos",
      "when": "2022–2025",
      "replay": null,
@@ -131355,7 +131355,7 @@
      }
     },
     {
-     "value": "17 (3 seasons)",
+     "value": "17 (3 yrs)",
      "holder": "Haan — Vikings",
      "when": "2022–2025",
      "replay": null,
@@ -131389,7 +131389,7 @@
      }
     },
     {
-     "value": "16 (1 season)",
+     "value": "16 (1 yr)",
      "holder": "Tommy — Buccaneers",
      "when": "2021",
      "replay": null,
@@ -131415,7 +131415,7 @@
      }
     },
     {
-     "value": "16 (3 seasons)",
+     "value": "16 (3 yrs)",
      "holder": "Jake — Eagles",
      "when": "2021–2023",
      "replay": null,
@@ -131449,7 +131449,7 @@
      }
     },
     {
-     "value": "15 (1 season)",
+     "value": "15 (1 yr)",
      "holder": "Tommy — Ravens",
      "when": "2022",
      "replay": null,
@@ -131475,7 +131475,7 @@
      }
     },
     {
-     "value": "15 (3 seasons)",
+     "value": "15 (3 yrs)",
      "holder": "Aidan — Texans",
      "when": "2024–2026",
      "replay": null,
@@ -131509,7 +131509,7 @@
      }
     },
     {
-     "value": "13 (3 seasons)",
+     "value": "13 (3 yrs)",
      "holder": "Aidan — Seahawks",
      "when": "2021–2025",
      "replay": null,
@@ -131583,7 +131583,7 @@
    "source": "computed",
    "metric": "starts_k",
    "direction": "max",
-   "value": "28 (2 seasons)",
+   "value": "28 (2 yrs)",
    "value_num": 28,
    "when": "2023–2024",
    "holder": "Ankit — Tucker",
@@ -131607,13 +131607,13 @@
    "updated": "2026-12-06",
    "leaderboard": [
     {
-     "value": "28 (2 seasons)",
+     "value": "28 (2 yrs)",
      "holder": "Ankit — Tucker",
      "when": "2023–2024",
      "replay": null
     },
     {
-     "value": "19 (2 seasons)",
+     "value": "19 (2 yrs)",
      "holder": "Alex — Elliott",
      "when": "2022–2023",
      "replay": null,
@@ -131643,7 +131643,7 @@
      }
     },
     {
-     "value": "18 (2 seasons)",
+     "value": "18 (2 yrs)",
      "holder": "Haan — McPherson",
      "when": "2022–2023",
      "replay": null,
@@ -131673,7 +131673,7 @@
      }
     },
     {
-     "value": "18 (2 seasons)",
+     "value": "18 (2 yrs)",
      "holder": "Steven — Butker",
      "when": "2024–2025",
      "replay": null,
@@ -131703,7 +131703,7 @@
      }
     },
     {
-     "value": "17 (2 seasons)",
+     "value": "17 (2 yrs)",
      "holder": "Ryan — Carlson",
      "when": "2021–2022",
      "replay": null,
@@ -131733,7 +131733,7 @@
      }
     },
     {
-     "value": "16 (1 season)",
+     "value": "16 (1 yr)",
      "holder": "Haan — Tucker",
      "when": "2021",
      "replay": null,
@@ -131759,7 +131759,7 @@
      }
     },
     {
-     "value": "16 (1 season)",
+     "value": "16 (1 yr)",
      "holder": "Tommy — Tucker",
      "when": "2022",
      "replay": null,
@@ -131785,7 +131785,7 @@
      }
     },
     {
-     "value": "16 (1 season)",
+     "value": "16 (1 yr)",
      "holder": "Ryan — Butker",
      "when": "2023",
      "replay": null,
@@ -131811,7 +131811,7 @@
      }
     },
     {
-     "value": "16 (1 season)",
+     "value": "16 (1 yr)",
      "holder": "Ankit — Aubrey",
      "when": "2025",
      "replay": null,
@@ -131837,7 +131837,7 @@
      }
     },
     {
-     "value": "15 (1 season)",
+     "value": "15 (1 yr)",
      "holder": "Aidan — Gay",
      "when": "2021",
      "replay": null,
@@ -131863,7 +131863,7 @@
      }
     },
     {
-     "value": "14 (1 season)",
+     "value": "14 (1 yr)",
      "holder": "Tommy — Butker",
      "when": "2021",
      "replay": null,
