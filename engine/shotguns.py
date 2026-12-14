@@ -1,4 +1,5 @@
-"""Who counts as a Shotgun, under the league's rule: a starter (not a defense) who scores exactly 0.0, unless he was ruled OUT.
+"""Who counts as a Shotgun, under the league's rule: a starter (not a defense) who scores exactly 0.0, unless he was ruled OUT during his game
+(a player listed Out before the game still counts: the manager started him).
 
 The 2024 rule says "a 0 or less from a non-DST"; it was entered wrongly and is now "exactly 0.0", so only a 0.0 counts (never a negative
 score). The 2025 amendment excludes a player ruled OUT (Doubtful does not count as OUT unless the pending 2026 proposal passes). So a starter
@@ -64,9 +65,13 @@ def refresh(seasons, current=None, force=False):
     if changed: save(o)
     return o
 
-def shot_list(zeros, out_ids):
-    """[[player id, 0.0]] for the starters who scored exactly 0.0 and were not ruled out (a defense or an empty slot never counts)."""
-    return [[p, 0.0] for p in zeros if p != "0" and not (len(p) <= 3 and p.isalpha()) and p not in out_ids]
+def shot_list(zeros, out_ids=()):
+    """[[player id, 0.0]] for the starters who scored exactly 0.0 (a defense or an empty slot never counts).
+
+    The league's ruling (Dec 2026): a player already listed OUT before his game is still a Shotgun if a manager started him and he scored 0.0;
+    only a player ruled out DURING his game is exempt (Rumble Central's in-game log, the QB-injury adjustment and the commissioner's overrides,
+    applied by the Hub and by qb_out in moments.py). So `out_ids` (the NFL's pre-game report) no longer removes anyone; it is kept for callers."""
+    return [[p, 0.0] for p in zeros if p != "0" and not (len(p) <= 3 and p.isalpha())]
 
 def recompute(cache):
     """Rewrites every cached week's `shot` list from its zeros under the rule above. Returns {season: (before, after)}."""
