@@ -73,6 +73,7 @@ def load():
         for wk, rows in allw.items():
             wk = int(wk); n = len(rows)
             for rid, g in rows.items():
+                if g.get("opponent_roster_id") is None: continue   # a playoff bye (or a consolation team off the bracket) played no game
                 games.append({"season": y, "week": wk, "m": name.get(int(rid), f"roster{rid}"), "rid": int(rid),
                               "pts": g["points"], "opp": name.get(g["opponent_roster_id"]), "opp_rid": g["opponent_roster_id"],
                               "opp_pts": g["opponent_points"], "win": g["h2h_win"], "n": n,
