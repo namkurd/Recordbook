@@ -717,13 +717,13 @@
     },
     {
      "value": "1",
-     "holder": "Ben",
+     "holder": "Ryan",
      "when": "2014",
      "replay": null
     },
     {
      "value": "1",
-     "holder": "Ryan",
+     "holder": "Ben",
      "when": "2014",
      "replay": null
     },
@@ -1940,13 +1940,13 @@
     },
     {
      "value": "2",
-     "holder": "Jake",
+     "holder": "Haan",
      "when": "2013-2014",
      "replay": null
     },
     {
      "value": "2",
-     "holder": "Haan",
+     "holder": "Jake",
      "when": "2013-2014",
      "replay": null
     },
@@ -3618,13 +3618,13 @@
     },
     {
      "value": "3",
-     "holder": "Ankit",
+     "holder": "Ryan",
      "when": "2019-2021",
      "replay": null
     },
     {
      "value": "3",
-     "holder": "Ryan",
+     "holder": "Ankit",
      "when": "2019-2021",
      "replay": null
     },
@@ -15805,15 +15805,15 @@
      "replay": null
     },
     {
-     "value": "2",
+     "value": "1",
      "holder": "Aidan",
-     "when": "Week 14 2026 - Week 15 2026",
+     "when": "Week 1 2021 - Week 1 2021",
      "replay": null
     },
     {
      "value": "1",
-     "holder": "Aidan",
-     "when": "Week 1 2021 - Week 1 2021",
+     "holder": "Joe",
+     "when": "Week 2 2021 - Week 2 2021",
      "replay": null
     }
    ],
@@ -17652,7 +17652,7 @@
      }
     },
     {
-     "value": "209.09 (143% of League Average)",
+     "value": "209.09 (144% of League Average)",
      "holder": "Christian",
      "when": "Week 4 - 2026",
      "replay": {
@@ -19923,7 +19923,7 @@
      }
     },
     {
-     "value": "219.0 (150.13% of League Average)",
+     "value": "219.0 (150.38% of League Average)",
      "holder": "Ben",
      "when": "Week 2 - 2026",
      "replay": {
@@ -20074,7 +20074,7 @@
      }
     },
     {
-     "value": "218.54 (149.82% of League Average)",
+     "value": "218.54 (150.06% of League Average)",
      "holder": "Stephanie",
      "when": "Week 2 - 2026",
      "replay": {
@@ -20504,8 +20504,8 @@
    "by_season": [
     {
      "s": 2026,
-     "n": 150.13,
-     "value": "219.0 (150.13% of League Average)",
+     "n": 150.38,
+     "value": "219.0 (150.38% of League Average)",
      "holder": "Ben",
      "holders": [
       "Ben"
@@ -23872,7 +23872,7 @@
      }
     },
     {
-     "value": "71.59 (49.08% of League Average)",
+     "value": "71.59 (49.16% of League Average)",
      "holder": "Jake",
      "when": "Week 2 - 2026",
      "replay": {
@@ -24164,7 +24164,7 @@
      }
     },
     {
-     "value": "73.45 (50.35% of League Average)",
+     "value": "73.45 (50.44% of League Average)",
      "holder": "Aidan",
      "when": "Week 12 - 2026",
      "replay": {
@@ -24894,7 +24894,153 @@
      }
     },
     {
-     "value": "81.69 (56.00% of League Average)",
+     "value": "72.3 (56.08% of League Average)",
+     "holder": "Steven",
+     "when": "Week 14 - 2022",
+     "replay": {
+      "season": 2022,
+      "week": 14,
+      "rid": 7,
+      "opp_rid": 1,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=14.7.1&season=2022"
+     },
+     "cards": {
+      "season": 2022,
+      "week": 14,
+      "teams": [
+       {
+        "rid": 7,
+        "name": "Steven",
+        "team": "The Goodell Boys Club",
+        "won": false,
+        "act": 72.3,
+        "rumbles": 0,
+        "vs_field": 0,
+        "season_rumbles": 71,
+        "w": 4,
+        "l": 10,
+        "players": [
+         {
+          "pos": "QB",
+          "name": "Tua Tagovailoa",
+          "pts": 11.6
+         },
+         {
+          "pos": "RB",
+          "name": "Travis Etienne Jr.",
+          "pts": 3.2
+         },
+         {
+          "pos": "RB",
+          "name": "Christian McCaffrey",
+          "pts": 29.3
+         },
+         {
+          "pos": "WR",
+          "name": "Amari Cooper",
+          "pts": 6.2
+         },
+         {
+          "pos": "WR",
+          "name": "Mack Hollins",
+          "pts": 8.2
+         },
+         {
+          "pos": "TE",
+          "name": "George Kittle",
+          "pts": 5.8
+         },
+         {
+          "pos": "WR",
+          "name": "DJ Moore",
+          "pts": 0.6
+         },
+         {
+          "pos": "WR",
+          "name": "Chris Godwin Jr.",
+          "pts": 10.4
+         },
+         {
+          "pos": "K",
+          "name": "Graham Gano",
+          "pts": 2.0
+         },
+         {
+          "pos": "DEF",
+          "name": "Tampa Bay Buccaneers",
+          "pts": -5.0
+         }
+        ]
+       },
+       {
+        "rid": 1,
+        "name": "Aidan",
+        "team": "Dawg Daly Afternoon",
+        "won": true,
+        "act": 86.42,
+        "rumbles": 11,
+        "vs_field": 2,
+        "season_rumbles": 179,
+        "w": 11,
+        "l": 3,
+        "players": [
+         {
+          "pos": "QB",
+          "name": "Tyler Huntley",
+          "pts": 5.12
+         },
+         {
+          "pos": "RB",
+          "name": "Saquon Barkley",
+          "pts": 6.8
+         },
+         {
+          "pos": "RB",
+          "name": "Jamaal Williams",
+          "pts": 3.7
+         },
+         {
+          "pos": "WR",
+          "name": "Michael Gallup",
+          "pts": 6.0
+         },
+         {
+          "pos": "WR",
+          "name": "Justin Jefferson",
+          "pts": 33.3
+         },
+         {
+          "pos": "TE",
+          "name": "Gerald Everett",
+          "pts": 6.8
+         },
+         {
+          "pos": "RB",
+          "name": "Jeff Wilson",
+          "pts": 1.6
+         },
+         {
+          "pos": "WR",
+          "name": "Jaylen Waddle",
+          "pts": 5.1
+         },
+         {
+          "pos": "K",
+          "name": "Jason Myers",
+          "pts": 6.0
+         },
+         {
+          "pos": "DEF",
+          "name": "Buffalo Bills",
+          "pts": 12.0
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "81.69 (56.09% of League Average)",
      "holder": "Aidan",
      "when": "Week 2 - 2026",
      "replay": {
@@ -25038,152 +25184,6 @@
           "pos": "QB",
           "name": "Jameis Winston",
           "pts": 3.44
-         }
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "72.3 (56.08% of League Average)",
-     "holder": "Steven",
-     "when": "Week 14 - 2022",
-     "replay": {
-      "season": 2022,
-      "week": 14,
-      "rid": 7,
-      "opp_rid": 1,
-      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=14.7.1&season=2022"
-     },
-     "cards": {
-      "season": 2022,
-      "week": 14,
-      "teams": [
-       {
-        "rid": 7,
-        "name": "Steven",
-        "team": "The Goodell Boys Club",
-        "won": false,
-        "act": 72.3,
-        "rumbles": 0,
-        "vs_field": 0,
-        "season_rumbles": 71,
-        "w": 4,
-        "l": 10,
-        "players": [
-         {
-          "pos": "QB",
-          "name": "Tua Tagovailoa",
-          "pts": 11.6
-         },
-         {
-          "pos": "RB",
-          "name": "Travis Etienne Jr.",
-          "pts": 3.2
-         },
-         {
-          "pos": "RB",
-          "name": "Christian McCaffrey",
-          "pts": 29.3
-         },
-         {
-          "pos": "WR",
-          "name": "Amari Cooper",
-          "pts": 6.2
-         },
-         {
-          "pos": "WR",
-          "name": "Mack Hollins",
-          "pts": 8.2
-         },
-         {
-          "pos": "TE",
-          "name": "George Kittle",
-          "pts": 5.8
-         },
-         {
-          "pos": "WR",
-          "name": "DJ Moore",
-          "pts": 0.6
-         },
-         {
-          "pos": "WR",
-          "name": "Chris Godwin Jr.",
-          "pts": 10.4
-         },
-         {
-          "pos": "K",
-          "name": "Graham Gano",
-          "pts": 2.0
-         },
-         {
-          "pos": "DEF",
-          "name": "Tampa Bay Buccaneers",
-          "pts": -5.0
-         }
-        ]
-       },
-       {
-        "rid": 1,
-        "name": "Aidan",
-        "team": "Dawg Daly Afternoon",
-        "won": true,
-        "act": 86.42,
-        "rumbles": 11,
-        "vs_field": 2,
-        "season_rumbles": 179,
-        "w": 11,
-        "l": 3,
-        "players": [
-         {
-          "pos": "QB",
-          "name": "Tyler Huntley",
-          "pts": 5.12
-         },
-         {
-          "pos": "RB",
-          "name": "Saquon Barkley",
-          "pts": 6.8
-         },
-         {
-          "pos": "RB",
-          "name": "Jamaal Williams",
-          "pts": 3.7
-         },
-         {
-          "pos": "WR",
-          "name": "Michael Gallup",
-          "pts": 6.0
-         },
-         {
-          "pos": "WR",
-          "name": "Justin Jefferson",
-          "pts": 33.3
-         },
-         {
-          "pos": "TE",
-          "name": "Gerald Everett",
-          "pts": 6.8
-         },
-         {
-          "pos": "RB",
-          "name": "Jeff Wilson",
-          "pts": 1.6
-         },
-         {
-          "pos": "WR",
-          "name": "Jaylen Waddle",
-          "pts": 5.1
-         },
-         {
-          "pos": "K",
-          "name": "Jason Myers",
-          "pts": 6.0
-         },
-         {
-          "pos": "DEF",
-          "name": "Buffalo Bills",
-          "pts": 12.0
          }
         ]
        }
@@ -25340,8 +25340,8 @@
    "by_season": [
     {
      "s": 2026,
-     "n": 49.08,
-     "value": "71.59 (49.08% of League Average)",
+     "n": 49.16,
+     "value": "71.59 (49.16% of League Average)",
      "holder": "Jake",
      "holders": [
       "Jake"
@@ -44748,13 +44748,13 @@
      "replay": null
     },
     {
-     "value": "156.1 (107.0% of League Average)",
+     "value": "156.1 (107.2% of League Average)",
      "holder": "DTFClub",
      "when": "Week 5 - 2026",
      "replay": null
     },
     {
-     "value": "156.1 (107.0% of League Average)",
+     "value": "156.1 (107.2% of League Average)",
      "holder": "DTFClub",
      "when": "Week 1 - 2026",
      "replay": null
@@ -44772,7 +44772,7 @@
      "replay": null
     },
     {
-     "value": "152.1 (104.2% of League Average)",
+     "value": "152.1 (104.4% of League Average)",
      "holder": "DTFClub",
      "when": "Week 14 - 2026",
      "replay": null
@@ -44784,15 +44784,15 @@
      "replay": null
     },
     {
-     "value": "151.4 (103.8% of League Average)",
+     "value": "151.4 (104.0% of League Average)",
      "holder": "DTFClub",
      "when": "Week 4 - 2026",
      "replay": null
     },
     {
-     "value": "150.9 (103.4% of League Average)",
+     "value": "150.4 (103.3% of League Average)",
      "holder": "DTFClub",
-     "when": "Week 15 - 2026",
+     "when": "Week 10 - 2026",
      "replay": null
     }
    ],
@@ -44801,7 +44801,7 @@
     {
      "s": 2026,
      "n": 156.12,
-     "value": "156.1 (107.0% of League Average)",
+     "value": "156.1 (107.2% of League Average)",
      "holder": "DTFClub",
      "holders": [
       "DTFClub"
@@ -44945,13 +44945,13 @@
      "replay": null
     },
     {
-     "value": "107.0% of League Average",
+     "value": "107.2% of League Average",
      "holder": "DTFClub",
      "when": "Week 1 - 2026",
      "replay": null
     },
     {
-     "value": "107.0% of League Average",
+     "value": "107.2% of League Average",
      "holder": "DTFClub",
      "when": "Week 5 - 2026",
      "replay": null
@@ -44961,8 +44961,8 @@
    "by_season": [
     {
      "s": 2026,
-     "n": 107.0,
-     "value": "107.0% of League Average",
+     "n": 107.2,
+     "value": "107.2% of League Average",
      "holder": "DTFClub",
      "holders": [
       "DTFClub"
@@ -45122,7 +45122,7 @@
     {
      "s": 2026,
      "n": 131.21,
-     "value": "131.2 (90.0% of League Average)",
+     "value": "131.2 (90.1% of League Average)",
      "holder": "DTFClub",
      "holders": [
       "DTFClub"
@@ -45260,7 +45260,7 @@
      "replay": null
     },
     {
-     "value": "90.0% of League Average",
+     "value": "90.1% of League Average",
      "holder": "DTFClub",
      "when": "Week 13 - 2026",
      "replay": null
@@ -45281,8 +45281,8 @@
    "by_season": [
     {
      "s": 2026,
-     "n": 90.0,
-     "value": "90.0% of League Average",
+     "n": 90.1,
+     "value": "90.1% of League Average",
      "holder": "DTFClub",
      "holders": [
       "DTFClub"
@@ -47485,8 +47485,8 @@
         "act": 204.72,
         "rumbles": 20,
         "vs_field": 11,
-        "season_rumbles": 184,
-        "w": 10,
+        "season_rumbles": 164,
+        "w": 9,
         "l": 5,
         "players": [
          {
@@ -47549,9 +47549,9 @@
         "act": 127.56,
         "rumbles": 2,
         "vs_field": 2,
-        "season_rumbles": 150,
+        "season_rumbles": 148,
         "w": 8,
-        "l": 7,
+        "l": 6,
         "players": [
          {
           "pos": "RB",
@@ -56239,8 +56239,8 @@
         "act": 167.12,
         "rumbles": 19,
         "vs_field": 10,
-        "season_rumbles": 178,
-        "w": 10,
+        "season_rumbles": 159,
+        "w": 9,
         "l": 5,
         "players": [
          {
@@ -56303,9 +56303,9 @@
         "act": 153.33,
         "rumbles": 7,
         "vs_field": 7,
-        "season_rumbles": 162,
+        "season_rumbles": 155,
         "w": 7,
-        "l": 8,
+        "l": 7,
         "players": [
          {
           "pos": "RB",
@@ -77829,7 +77829,7 @@
    "by_season": [
     {
      "s": 2026,
-     "n": 106.91,
+     "n": 107.09,
      "value": "155.95 (7% above league average score)",
      "holder": "Ben",
      "holders": [
@@ -132301,12 +132301,6 @@
     },
     {
      "value": "8-3",
-     "holder": "Jake vs Haan",
-     "when": "2021-",
-     "replay": null
-    },
-    {
-     "value": "8-3",
      "holder": "Aidan vs Ankit",
      "when": "2021-",
      "replay": null
@@ -132314,6 +132308,12 @@
     {
      "value": "8-3",
      "holder": "Steven vs Jake",
+     "when": "2021-",
+     "replay": null
+    },
+    {
+     "value": "5-2",
+     "holder": "Ryan vs Tommy",
      "when": "2021-",
      "replay": null
     }
