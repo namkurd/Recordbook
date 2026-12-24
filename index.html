@@ -93,6 +93,8 @@ main{padding-bottom:10px;min-width:0}
 .cchip.on{background:var(--b);color:#0f1115;font-weight:700}
 .cchip .n{font-size:12px;opacity:.75;font-variant-numeric:tabular-nums}
 .cchip.all{--b:#e8eaf0}
+/* filter chips are neutral; the category colour is a dot, the selected chip takes the accent */
+.cchip:not(.on){border-color:var(--line);color:var(--text);background:var(--surface)}.cchip:not(.on):hover{background:var(--surface2)}.cchip.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}.cchip>span:first-child::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--b);margin-right:7px;vertical-align:1px}.cchip.on>span:first-child::before{box-shadow:0 0 0 2px var(--accent-ink)}
 .cchip.cat0{--b:var(--b0)}.cchip.cat1{--b:var(--b1)}.cchip.cat2{--b:var(--b2)}.cchip.cat3{--b:var(--b3)}.cchip.cat4{--b:var(--b4)}.cchip.cat5{--b:var(--b5)}.cchip.cat6{--b:var(--b6)}.cchip.cat7{--b:var(--b7)}.cchip.cat8{--b:var(--b8)}
 @media(max-width:860px){.rlay{grid-template-columns:1fr;gap:0}.cchips{flex-direction:row;overflow-x:auto;position:static;scrollbar-width:none;padding:2px 0 4px}.cchips::-webkit-scrollbar{display:none}.cchip{flex:none;width:auto;border-radius:999px;padding:6px 12px;white-space:nowrap}}
 section.cat{margin:14px 0;border-radius:12px;overflow:clip;border:1px solid var(--line);border-left:5px solid var(--hd)}
