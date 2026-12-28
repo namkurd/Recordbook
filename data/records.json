@@ -699,13 +699,13 @@
     },
     {
      "value": "1",
-     "holder": "Alex",
+     "holder": "Ryan",
      "when": "2011",
      "replay": null
     },
     {
      "value": "1",
-     "holder": "Ryan",
+     "holder": "Alex",
      "when": "2011",
      "replay": null
     },
@@ -717,25 +717,25 @@
     },
     {
      "value": "1",
-     "holder": "Ben",
-     "when": "2014",
-     "replay": null
-    },
-    {
-     "value": "1",
      "holder": "Ryan",
      "when": "2014",
      "replay": null
     },
     {
      "value": "1",
-     "holder": "Tommy",
-     "when": "2015",
+     "holder": "Ben",
+     "when": "2014",
      "replay": null
     },
     {
      "value": "1",
      "holder": "Eli",
+     "when": "2015",
+     "replay": null
+    },
+    {
+     "value": "1",
+     "holder": "Tommy",
      "when": "2015",
      "replay": null
     },
@@ -1916,13 +1916,13 @@
     },
     {
      "value": "3",
-     "holder": "Haan",
+     "holder": "Aidan",
      "when": "2016-2018",
      "replay": null
     },
     {
      "value": "3",
-     "holder": "Aidan",
+     "holder": "Haan",
      "when": "2016-2018",
      "replay": null
     },
@@ -3642,13 +3642,13 @@
     },
     {
      "value": "2",
-     "holder": "Alex",
+     "holder": "Ryan",
      "when": "2013-2014",
      "replay": null
     },
     {
      "value": "2",
-     "holder": "Ryan",
+     "holder": "Alex",
      "when": "2013-2014",
      "replay": null
     }
@@ -4121,13 +4121,13 @@
     },
     {
      "value": "3",
-     "holder": "Haan",
+     "holder": "Aidan",
      "when": "2016-2018",
      "replay": null
     },
     {
      "value": "3",
-     "holder": "Aidan",
+     "holder": "Haan",
      "when": "2016-2018",
      "replay": null
     },
@@ -4163,13 +4163,13 @@
     },
     {
      "value": "2",
-     "holder": "Oleg",
+     "holder": "Jake",
      "when": "2020-2021",
      "replay": null
     },
     {
      "value": "2",
-     "holder": "Jake",
+     "holder": "Oleg",
      "when": "2020-2021",
      "replay": null
     }
@@ -132579,7 +132579,8 @@
     ]
    },
    "links": null,
-   "verified": true
+   "verified": true,
+   "short": "QB Pts from Starts"
   },
   {
    "id": "most-points-from-rb-starts-career",
@@ -133058,7 +133059,8 @@
     ]
    },
    "links": null,
-   "verified": true
+   "verified": true,
+   "short": "RB Pts from Starts"
   },
   {
    "id": "most-points-from-wr-starts-career",
@@ -133537,7 +133539,8 @@
     ]
    },
    "links": null,
-   "verified": true
+   "verified": true,
+   "short": "WR Pts from Starts"
   },
   {
    "id": "most-points-from-te-starts-career",
@@ -134016,7 +134019,8 @@
     ]
    },
    "links": null,
-   "verified": true
+   "verified": true,
+   "short": "TE Pts from Starts"
   },
   {
    "id": "most-points-from-k-starts-career",
@@ -134495,7 +134499,8 @@
     ]
    },
    "links": null,
-   "verified": true
+   "verified": true,
+   "short": "K Pts from Starts"
   },
   {
    "id": "most-points-from-def-starts-career",
@@ -134925,6 +134930,2869 @@
          [
           "Career",
           "46 starts · 376.4 pts · 8.18/start"
+         ]
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "by_season": [],
+   "detail": {
+    "kind": "facts",
+    "title": "Aidan · Defense starts",
+    "blocks": [
+     {
+      "head": "Aidan",
+      "chip": null,
+      "rows": [
+       [
+        "2021",
+        "16 starts · 145.0 pts · 9.06/start"
+       ],
+       [
+        "2022",
+        "17 starts · 133.0 pts · 7.82/start"
+       ],
+       [
+        "2023",
+        "17 starts · 158.2 pts · 9.31/start"
+       ],
+       [
+        "2024",
+        "17 starts · 203.5 pts · 11.97/start"
+       ],
+       [
+        "2025",
+        "17 starts · 211.3 pts · 12.43/start"
+       ],
+       [
+        "2026",
+        "15 starts · 125.5 pts · 8.36/start"
+       ],
+       [
+        "Career",
+        "99 starts · 976.4 pts · 9.86/start"
+       ]
+      ]
+     }
+    ]
+   },
+   "links": null,
+   "verified": true,
+   "short": "DEF Pts from Starts"
+  },
+  {
+   "id": "best-points-per-start-at-qb-career",
+   "name": "Best Points per Start at QB (Career)",
+   "category": "Sit / Start",
+   "source": "computed",
+   "metric": "ppst_qb",
+   "direction": "max",
+   "value": "18.85/start (147 starts, 2,770 pts)",
+   "value_num": 18.846,
+   "when": "2021–2026",
+   "holder": "Ben",
+   "holders": [
+    "Ben"
+   ],
+   "league_level": false,
+   "team": "",
+   "notes": [],
+   "evidence": [],
+   "replay": null,
+   "previous": null,
+   "ties": [],
+   "locked": false,
+   "status": "active",
+   "era_pair": null,
+   "size_sensitive": false,
+   "needs_definition": null,
+   "engine_gap": null,
+   "definition": "The highest career points per start at quarterback by one manager: every quarterback he has started, since 2021 (the first Sleeper season). Needs at least 50 starts at the position. Shows the starts and total points; the details view lists each season.",
+   "updated": "2026-12-28",
+   "leaderboard": [
+    {
+     "value": "18.85/start (147 starts, 2,770 pts)",
+     "holder": "Ben",
+     "when": "2021–2026",
+     "replay": null
+    },
+    {
+     "value": "18.65/start (163 starts, 3,039 pts)",
+     "holder": "Haan",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Haan · Quarterback starts",
+      "blocks": [
+       {
+        "head": "Haan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 386.9 pts · 22.76/start"
+         ],
+         [
+          "2022",
+          "17 starts · 258.7 pts · 15.22/start"
+         ],
+         [
+          "2023",
+          "33 starts · 473.7 pts · 14.35/start"
+         ],
+         [
+          "2024",
+          "33 starts · 576.7 pts · 17.47/start"
+         ],
+         [
+          "2025",
+          "33 starts · 645.1 pts · 19.55/start"
+         ],
+         [
+          "2026",
+          "30 starts · 698.2 pts · 23.27/start"
+         ],
+         [
+          "Career",
+          "163 starts · 3,039.2 pts · 18.65/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "18.19/start (140 starts, 2,546 pts)",
+     "holder": "Alex",
+     "when": "2022–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Alex · Quarterback starts",
+      "blocks": [
+       {
+        "head": "Alex",
+        "chip": null,
+        "rows": [
+         [
+          "2022",
+          "17 starts · 379.1 pts · 22.30/start"
+         ],
+         [
+          "2023",
+          "31 starts · 610.3 pts · 19.69/start"
+         ],
+         [
+          "2024",
+          "31 starts · 459.1 pts · 14.81/start"
+         ],
+         [
+          "2025",
+          "34 starts · 654.4 pts · 19.25/start"
+         ],
+         [
+          "2026",
+          "27 starts · 443.1 pts · 16.41/start"
+         ],
+         [
+          "Career",
+          "140 starts · 2,546.1 pts · 18.19/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "17.99/start (92 starts, 1,655 pts)",
+     "holder": "Christian",
+     "when": "2024–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Christian · Quarterback starts",
+      "blocks": [
+       {
+        "head": "Christian",
+        "chip": null,
+        "rows": [
+         [
+          "2024",
+          "33 starts · 646.5 pts · 19.59/start"
+         ],
+         [
+          "2025",
+          "32 starts · 605.3 pts · 18.91/start"
+         ],
+         [
+          "2026",
+          "27 starts · 403.4 pts · 14.94/start"
+         ],
+         [
+          "Career",
+          "92 starts · 1,655.1 pts · 17.99/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "17.76/start (165 starts, 2,931 pts)",
+     "holder": "Joe",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Joe · Quarterback starts",
+      "blocks": [
+       {
+        "head": "Joe",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 326.8 pts · 19.22/start"
+         ],
+         [
+          "2022",
+          "17 starts · 291.7 pts · 17.16/start"
+         ],
+         [
+          "2023",
+          "34 starts · 499.7 pts · 14.70/start"
+         ],
+         [
+          "2024",
+          "34 starts · 680.1 pts · 20.00/start"
+         ],
+         [
+          "2025",
+          "34 starts · 608.3 pts · 17.89/start"
+         ],
+         [
+          "2026",
+          "29 starts · 524.3 pts · 18.08/start"
+         ],
+         [
+          "Career",
+          "165 starts · 2,930.8 pts · 17.76/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "17.74/start (166 starts, 2,944 pts)",
+     "holder": "Jake",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Jake · Quarterback starts",
+      "blocks": [
+       {
+        "head": "Jake",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 301.1 pts · 17.71/start"
+         ],
+         [
+          "2022",
+          "17 starts · 339.1 pts · 19.94/start"
+         ],
+         [
+          "2023",
+          "34 starts · 586.8 pts · 17.26/start"
+         ],
+         [
+          "2024",
+          "34 starts · 564.1 pts · 16.59/start"
+         ],
+         [
+          "2025",
+          "34 starts · 564.8 pts · 16.61/start"
+         ],
+         [
+          "2026",
+          "30 starts · 588.3 pts · 19.61/start"
+         ],
+         [
+          "Career",
+          "166 starts · 2,944.1 pts · 17.74/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "17.29/start (150 starts, 2,594 pts)",
+     "holder": "Steven",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Steven · Quarterback starts",
+      "blocks": [
+       {
+        "head": "Steven",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 336.1 pts · 19.77/start"
+         ],
+         [
+          "2022",
+          "17 starts · 238.7 pts · 14.04/start"
+         ],
+         [
+          "2023",
+          "28 starts · 453.8 pts · 16.21/start"
+         ],
+         [
+          "2024",
+          "33 starts · 562.6 pts · 17.05/start"
+         ],
+         [
+          "2025",
+          "33 starts · 685.8 pts · 20.78/start"
+         ],
+         [
+          "2026",
+          "22 starts · 316.7 pts · 14.40/start"
+         ],
+         [
+          "Career",
+          "150 starts · 2,593.6 pts · 17.29/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "16.87/start (156 starts, 2,632 pts)",
+     "holder": "Aidan",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Aidan · Quarterback starts",
+      "blocks": [
+       {
+        "head": "Aidan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 351.0 pts · 20.65/start"
+         ],
+         [
+          "2022",
+          "17 starts · 296.6 pts · 17.45/start"
+         ],
+         [
+          "2023",
+          "32 starts · 490.6 pts · 15.33/start"
+         ],
+         [
+          "2024",
+          "27 starts · 410.9 pts · 15.22/start"
+         ],
+         [
+          "2025",
+          "33 starts · 670.0 pts · 20.30/start"
+         ],
+         [
+          "2026",
+          "30 starts · 412.9 pts · 13.76/start"
+         ],
+         [
+          "Career",
+          "156 starts · 2,632.1 pts · 16.87/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "16.57/start (67 starts, 1,110 pts)",
+     "holder": "Tommy",
+     "when": "2021–2023",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Tommy · Quarterback starts",
+      "blocks": [
+       {
+        "head": "Tommy",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 296.9 pts · 17.46/start"
+         ],
+         [
+          "2022",
+          "17 starts · 316.6 pts · 18.62/start"
+         ],
+         [
+          "2023",
+          "33 starts · 496.9 pts · 15.06/start"
+         ],
+         [
+          "Career",
+          "67 starts · 1,110.4 pts · 16.57/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "16.53/start (150 starts, 2,479 pts)",
+     "holder": "Ankit",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Ankit · Quarterback starts",
+      "blocks": [
+       {
+        "head": "Ankit",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "16 starts · 260.8 pts · 16.30/start"
+         ],
+         [
+          "2022",
+          "17 starts · 280.6 pts · 16.50/start"
+         ],
+         [
+          "2023",
+          "31 starts · 464.6 pts · 14.99/start"
+         ],
+         [
+          "2024",
+          "32 starts · 562.3 pts · 17.57/start"
+         ],
+         [
+          "2025",
+          "29 starts · 550.4 pts · 18.98/start"
+         ],
+         [
+          "2026",
+          "25 starts · 360.7 pts · 14.43/start"
+         ],
+         [
+          "Career",
+          "150 starts · 2,479.4 pts · 16.53/start"
+         ]
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "by_season": [],
+   "detail": {
+    "kind": "facts",
+    "title": "Ben · Quarterback starts",
+    "blocks": [
+     {
+      "head": "Ben",
+      "chip": null,
+      "rows": [
+       [
+        "2021",
+        "17 starts · 306.5 pts · 18.03/start"
+       ],
+       [
+        "2022",
+        "17 starts · 327.6 pts · 19.27/start"
+       ],
+       [
+        "2023",
+        "27 starts · 443.2 pts · 16.41/start"
+       ],
+       [
+        "2024",
+        "25 starts · 454.3 pts · 18.17/start"
+       ],
+       [
+        "2025",
+        "34 starts · 639.3 pts · 18.80/start"
+       ],
+       [
+        "2026",
+        "27 starts · 599.4 pts · 22.20/start"
+       ],
+       [
+        "Career",
+        "147 starts · 2,770.3 pts · 18.85/start"
+       ]
+      ]
+     }
+    ]
+   },
+   "links": null,
+   "verified": true
+  },
+  {
+   "id": "best-points-per-start-at-rb-career",
+   "name": "Best Points per Start at RB (Career)",
+   "category": "Sit / Start",
+   "source": "computed",
+   "metric": "ppst_rb",
+   "direction": "max",
+   "value": "16.39/start (256 starts, 4,197 pts)",
+   "value_num": 16.394,
+   "when": "2021–2026",
+   "holder": "Steven",
+   "holders": [
+    "Steven"
+   ],
+   "league_level": false,
+   "team": "",
+   "notes": [],
+   "evidence": [],
+   "replay": null,
+   "previous": null,
+   "ties": [],
+   "locked": false,
+   "status": "active",
+   "era_pair": null,
+   "size_sensitive": false,
+   "needs_definition": null,
+   "engine_gap": null,
+   "definition": "The highest career points per start at running back by one manager: every running back he has started, since 2021 (the first Sleeper season). Needs at least 50 starts at the position. Shows the starts and total points; the details view lists each season.",
+   "updated": "2026-12-28",
+   "leaderboard": [
+    {
+     "value": "16.39/start (256 starts, 4,197 pts)",
+     "holder": "Steven",
+     "when": "2021–2026",
+     "replay": null
+    },
+    {
+     "value": "16.36/start (238 starts, 3,895 pts)",
+     "holder": "Ankit",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Ankit · Running Back starts",
+      "blocks": [
+       {
+        "head": "Ankit",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "39 starts · 494.0 pts · 12.67/start"
+         ],
+         [
+          "2022",
+          "40 starts · 640.8 pts · 16.02/start"
+         ],
+         [
+          "2023",
+          "35 starts · 509.6 pts · 14.56/start"
+         ],
+         [
+          "2024",
+          "41 starts · 591.5 pts · 14.43/start"
+         ],
+         [
+          "2025",
+          "45 starts · 914.6 pts · 20.32/start"
+         ],
+         [
+          "2026",
+          "38 starts · 744.1 pts · 19.58/start"
+         ],
+         [
+          "Career",
+          "238 starts · 3,894.6 pts · 16.36/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "15.49/start (116 starts, 1,797 pts)",
+     "holder": "Christian",
+     "when": "2024–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Christian · Running Back starts",
+      "blocks": [
+       {
+        "head": "Christian",
+        "chip": null,
+        "rows": [
+         [
+          "2024",
+          "38 starts · 489.5 pts · 12.88/start"
+         ],
+         [
+          "2025",
+          "37 starts · 646.0 pts · 17.46/start"
+         ],
+         [
+          "2026",
+          "41 starts · 661.3 pts · 16.13/start"
+         ],
+         [
+          "Career",
+          "116 starts · 1,796.8 pts · 15.49/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "15.13/start (246 starts, 3,723 pts)",
+     "holder": "Ben",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Ben · Running Back starts",
+      "blocks": [
+       {
+        "head": "Ben",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "47 starts · 557.5 pts · 11.86/start"
+         ],
+         [
+          "2022",
+          "49 starts · 826.8 pts · 16.87/start"
+         ],
+         [
+          "2023",
+          "35 starts · 451.7 pts · 12.91/start"
+         ],
+         [
+          "2024",
+          "47 starts · 887.0 pts · 18.87/start"
+         ],
+         [
+          "2025",
+          "39 starts · 536.9 pts · 13.77/start"
+         ],
+         [
+          "2026",
+          "29 starts · 463.3 pts · 15.97/start"
+         ],
+         [
+          "Career",
+          "246 starts · 3,723.2 pts · 15.13/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "14.67/start (265 starts, 3,886 pts)",
+     "holder": "Aidan",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Aidan · Running Back starts",
+      "blocks": [
+       {
+        "head": "Aidan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "53 starts · 663.6 pts · 12.52/start"
+         ],
+         [
+          "2022",
+          "49 starts · 674.3 pts · 13.76/start"
+         ],
+         [
+          "2023",
+          "38 starts · 554.7 pts · 14.60/start"
+         ],
+         [
+          "2024",
+          "46 starts · 844.4 pts · 18.36/start"
+         ],
+         [
+          "2025",
+          "43 starts · 762.1 pts · 17.72/start"
+         ],
+         [
+          "2026",
+          "36 starts · 387.2 pts · 10.76/start"
+         ],
+         [
+          "Career",
+          "265 starts · 3,886.3 pts · 14.67/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "14.55/start (255 starts, 3,711 pts)",
+     "holder": "Joe",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Joe · Running Back starts",
+      "blocks": [
+       {
+        "head": "Joe",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "53 starts · 586.2 pts · 11.06/start"
+         ],
+         [
+          "2022",
+          "36 starts · 443.9 pts · 12.33/start"
+         ],
+         [
+          "2023",
+          "37 starts · 551.5 pts · 14.91/start"
+         ],
+         [
+          "2024",
+          "41 starts · 602.5 pts · 14.70/start"
+         ],
+         [
+          "2025",
+          "49 starts · 958.9 pts · 19.57/start"
+         ],
+         [
+          "2026",
+          "39 starts · 568.0 pts · 14.56/start"
+         ],
+         [
+          "Career",
+          "255 starts · 3,710.9 pts · 14.55/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "14.50/start (201 starts, 2,915 pts)",
+     "holder": "Alex",
+     "when": "2022–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Alex · Running Back starts",
+      "blocks": [
+       {
+        "head": "Alex",
+        "chip": null,
+        "rows": [
+         [
+          "2022",
+          "43 starts · 560.8 pts · 13.04/start"
+         ],
+         [
+          "2023",
+          "42 starts · 439.4 pts · 10.46/start"
+         ],
+         [
+          "2024",
+          "38 starts · 667.3 pts · 17.56/start"
+         ],
+         [
+          "2025",
+          "42 starts · 556.8 pts · 13.26/start"
+         ],
+         [
+          "2026",
+          "36 starts · 691.1 pts · 19.20/start"
+         ],
+         [
+          "Career",
+          "201 starts · 2,915.4 pts · 14.50/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "14.42/start (226 starts, 3,259 pts)",
+     "holder": "Haan",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Haan · Running Back starts",
+      "blocks": [
+       {
+        "head": "Haan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "35 starts · 378.2 pts · 10.80/start"
+         ],
+         [
+          "2022",
+          "37 starts · 504.9 pts · 13.65/start"
+         ],
+         [
+          "2023",
+          "36 starts · 447.5 pts · 12.43/start"
+         ],
+         [
+          "2024",
+          "39 starts · 498.9 pts · 12.79/start"
+         ],
+         [
+          "2025",
+          "46 starts · 748.4 pts · 16.27/start"
+         ],
+         [
+          "2026",
+          "33 starts · 681.1 pts · 20.64/start"
+         ],
+         [
+          "Career",
+          "226 starts · 3,258.9 pts · 14.42/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "14.23/start (228 starts, 3,245 pts)",
+     "holder": "Ryan",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Ryan · Running Back starts",
+      "blocks": [
+       {
+        "head": "Ryan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "36 starts · 575.4 pts · 15.98/start"
+         ],
+         [
+          "2022",
+          "38 starts · 450.8 pts · 11.86/start"
+         ],
+         [
+          "2023",
+          "53 starts · 763.1 pts · 14.40/start"
+         ],
+         [
+          "2024",
+          "36 starts · 508.8 pts · 14.13/start"
+         ],
+         [
+          "2025",
+          "34 starts · 549.2 pts · 16.15/start"
+         ],
+         [
+          "2026",
+          "31 starts · 397.7 pts · 12.83/start"
+         ],
+         [
+          "Career",
+          "228 starts · 3,245.0 pts · 14.23/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "13.06/start (217 starts, 2,834 pts)",
+     "holder": "Jake",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Jake · Running Back starts",
+      "blocks": [
+       {
+        "head": "Jake",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "36 starts · 355.8 pts · 9.88/start"
+         ],
+         [
+          "2022",
+          "41 starts · 552.0 pts · 13.46/start"
+         ],
+         [
+          "2023",
+          "41 starts · 567.9 pts · 13.85/start"
+         ],
+         [
+          "2024",
+          "35 starts · 362.4 pts · 10.35/start"
+         ],
+         [
+          "2025",
+          "34 starts · 465.2 pts · 13.68/start"
+         ],
+         [
+          "2026",
+          "30 starts · 530.9 pts · 17.70/start"
+         ],
+         [
+          "Career",
+          "217 starts · 2,834.2 pts · 13.06/start"
+         ]
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "by_season": [],
+   "detail": {
+    "kind": "facts",
+    "title": "Steven · Running Back starts",
+    "blocks": [
+     {
+      "head": "Steven",
+      "chip": null,
+      "rows": [
+       [
+        "2021",
+        "56 starts · 693.0 pts · 12.38/start"
+       ],
+       [
+        "2022",
+        "45 starts · 699.0 pts · 15.53/start"
+       ],
+       [
+        "2023",
+        "45 starts · 787.3 pts · 17.50/start"
+       ],
+       [
+        "2024",
+        "38 starts · 541.7 pts · 14.26/start"
+       ],
+       [
+        "2025",
+        "37 starts · 813.0 pts · 21.97/start"
+       ],
+       [
+        "2026",
+        "35 starts · 662.9 pts · 18.94/start"
+       ],
+       [
+        "Career",
+        "256 starts · 4,196.9 pts · 16.39/start"
+       ]
+      ]
+     }
+    ]
+   },
+   "links": null,
+   "verified": true
+  },
+  {
+   "id": "best-points-per-start-at-wr-career",
+   "name": "Best Points per Start at WR (Career)",
+   "category": "Sit / Start",
+   "source": "computed",
+   "metric": "ppst_wr",
+   "direction": "max",
+   "value": "15.75/start (291 starts, 4,583 pts)",
+   "value_num": 15.747,
+   "when": "2021–2026",
+   "holder": "Ben",
+   "holders": [
+    "Ben"
+   ],
+   "league_level": false,
+   "team": "",
+   "notes": [],
+   "evidence": [],
+   "replay": null,
+   "previous": null,
+   "ties": [],
+   "locked": false,
+   "status": "active",
+   "era_pair": null,
+   "size_sensitive": false,
+   "needs_definition": null,
+   "engine_gap": null,
+   "definition": "The highest career points per start at wide receiver by one manager: every wide receiver he has started, since 2021 (the first Sleeper season). Needs at least 50 starts at the position. Shows the starts and total points; the details view lists each season.",
+   "updated": "2026-12-28",
+   "leaderboard": [
+    {
+     "value": "15.75/start (291 starts, 4,583 pts)",
+     "holder": "Ben",
+     "when": "2021–2026",
+     "replay": null
+    },
+    {
+     "value": "15.14/start (234 starts, 3,544 pts)",
+     "holder": "Alex",
+     "when": "2022–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Alex · Wide Receiver starts",
+      "blocks": [
+       {
+        "head": "Alex",
+        "chip": null,
+        "rows": [
+         [
+          "2022",
+          "59 starts · 871.2 pts · 14.77/start"
+         ],
+         [
+          "2023",
+          "46 starts · 657.0 pts · 14.28/start"
+         ],
+         [
+          "2024",
+          "50 starts · 837.9 pts · 16.76/start"
+         ],
+         [
+          "2025",
+          "42 starts · 573.5 pts · 13.65/start"
+         ],
+         [
+          "2026",
+          "37 starts · 604.1 pts · 16.33/start"
+         ],
+         [
+          "Career",
+          "234 starts · 3,543.7 pts · 15.14/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "14.47/start (301 starts, 4,357 pts)",
+     "holder": "Ankit",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Ankit · Wide Receiver starts",
+      "blocks": [
+       {
+        "head": "Ankit",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "63 starts · 835.3 pts · 13.26/start"
+         ],
+         [
+          "2022",
+          "62 starts · 810.0 pts · 13.06/start"
+         ],
+         [
+          "2023",
+          "53 starts · 893.5 pts · 16.86/start"
+         ],
+         [
+          "2024",
+          "46 starts · 667.6 pts · 14.51/start"
+         ],
+         [
+          "2025",
+          "45 starts · 610.5 pts · 13.57/start"
+         ],
+         [
+          "2026",
+          "32 starts · 539.9 pts · 16.87/start"
+         ],
+         [
+          "Career",
+          "301 starts · 4,356.7 pts · 14.47/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "14.13/start (315 starts, 4,452 pts)",
+     "holder": "Jake",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Jake · Wide Receiver starts",
+      "blocks": [
+       {
+        "head": "Jake",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "66 starts · 762.7 pts · 11.56/start"
+         ],
+         [
+          "2022",
+          "61 starts · 834.1 pts · 13.67/start"
+         ],
+         [
+          "2023",
+          "44 starts · 736.9 pts · 16.75/start"
+         ],
+         [
+          "2024",
+          "50 starts · 761.4 pts · 15.23/start"
+         ],
+         [
+          "2025",
+          "51 starts · 801.7 pts · 15.72/start"
+         ],
+         [
+          "2026",
+          "43 starts · 554.9 pts · 12.91/start"
+         ],
+         [
+          "Career",
+          "315 starts · 4,451.6 pts · 14.13/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "14.12/start (300 starts, 4,237 pts)",
+     "holder": "Haan",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Haan · Wide Receiver starts",
+      "blocks": [
+       {
+        "head": "Haan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "66 starts · 753.9 pts · 11.42/start"
+         ],
+         [
+          "2022",
+          "62 starts · 918.9 pts · 14.82/start"
+         ],
+         [
+          "2023",
+          "48 starts · 751.6 pts · 15.66/start"
+         ],
+         [
+          "2024",
+          "47 starts · 736.3 pts · 15.67/start"
+         ],
+         [
+          "2025",
+          "39 starts · 538.3 pts · 13.80/start"
+         ],
+         [
+          "2026",
+          "38 starts · 537.9 pts · 14.15/start"
+         ],
+         [
+          "Career",
+          "300 starts · 4,236.9 pts · 14.12/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "14.08/start (312 starts, 4,392 pts)",
+     "holder": "Ryan",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Ryan · Wide Receiver starts",
+      "blocks": [
+       {
+        "head": "Ryan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "66 starts · 802.6 pts · 12.16/start"
+         ],
+         [
+          "2022",
+          "64 starts · 945.9 pts · 14.78/start"
+         ],
+         [
+          "2023",
+          "37 starts · 597.0 pts · 16.14/start"
+         ],
+         [
+          "2024",
+          "39 starts · 469.3 pts · 12.03/start"
+         ],
+         [
+          "2025",
+          "61 starts · 871.0 pts · 14.28/start"
+         ],
+         [
+          "2026",
+          "45 starts · 706.1 pts · 15.69/start"
+         ],
+         [
+          "Career",
+          "312 starts · 4,392.0 pts · 14.08/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "13.99/start (285 starts, 3,987 pts)",
+     "holder": "Steven",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Steven · Wide Receiver starts",
+      "blocks": [
+       {
+        "head": "Steven",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "44 starts · 356.8 pts · 8.11/start"
+         ],
+         [
+          "2022",
+          "56 starts · 689.8 pts · 12.32/start"
+         ],
+         [
+          "2023",
+          "46 starts · 630.6 pts · 13.71/start"
+         ],
+         [
+          "2024",
+          "47 starts · 620.0 pts · 13.19/start"
+         ],
+         [
+          "2025",
+          "49 starts · 960.3 pts · 19.60/start"
+         ],
+         [
+          "2026",
+          "43 starts · 729.0 pts · 16.95/start"
+         ],
+         [
+          "Career",
+          "285 starts · 3,986.5 pts · 13.99/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "13.48/start (274 starts, 3,693 pts)",
+     "holder": "Aidan",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Aidan · Wide Receiver starts",
+      "blocks": [
+       {
+        "head": "Aidan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "49 starts · 420.3 pts · 8.58/start"
+         ],
+         [
+          "2022",
+          "53 starts · 867.0 pts · 16.36/start"
+         ],
+         [
+          "2023",
+          "49 starts · 666.0 pts · 13.59/start"
+         ],
+         [
+          "2024",
+          "46 starts · 655.4 pts · 14.25/start"
+         ],
+         [
+          "2025",
+          "42 starts · 632.3 pts · 15.06/start"
+         ],
+         [
+          "2026",
+          "35 starts · 452.4 pts · 12.93/start"
+         ],
+         [
+          "Career",
+          "274 starts · 3,693.4 pts · 13.48/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "13.38/start (279 starts, 3,734 pts)",
+     "holder": "Joe",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Joe · Wide Receiver starts",
+      "blocks": [
+       {
+        "head": "Joe",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "49 starts · 590.0 pts · 12.04/start"
+         ],
+         [
+          "2022",
+          "66 starts · 842.6 pts · 12.77/start"
+         ],
+         [
+          "2023",
+          "48 starts · 751.5 pts · 15.66/start"
+         ],
+         [
+          "2024",
+          "43 starts · 501.8 pts · 11.67/start"
+         ],
+         [
+          "2025",
+          "36 starts · 602.0 pts · 16.72/start"
+         ],
+         [
+          "2026",
+          "37 starts · 446.0 pts · 12.05/start"
+         ],
+         [
+          "Career",
+          "279 starts · 3,733.9 pts · 13.38/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "13.26/start (138 starts, 1,830 pts)",
+     "holder": "Christian",
+     "when": "2024–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Christian · Wide Receiver starts",
+      "blocks": [
+       {
+        "head": "Christian",
+        "chip": null,
+        "rows": [
+         [
+          "2024",
+          "48 starts · 579.8 pts · 12.08/start"
+         ],
+         [
+          "2025",
+          "50 starts · 670.9 pts · 13.42/start"
+         ],
+         [
+          "2026",
+          "40 starts · 579.3 pts · 14.48/start"
+         ],
+         [
+          "Career",
+          "138 starts · 1,830.0 pts · 13.26/start"
+         ]
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "by_season": [],
+   "detail": {
+    "kind": "facts",
+    "title": "Ben · Wide Receiver starts",
+    "blocks": [
+     {
+      "head": "Ben",
+      "chip": null,
+      "rows": [
+       [
+        "2021",
+        "46 starts · 614.4 pts · 13.36/start"
+       ],
+       [
+        "2022",
+        "53 starts · 645.0 pts · 12.17/start"
+       ],
+       [
+        "2023",
+        "57 starts · 739.1 pts · 12.97/start"
+       ],
+       [
+        "2024",
+        "47 starts · 896.4 pts · 19.07/start"
+       ],
+       [
+        "2025",
+        "46 starts · 841.8 pts · 18.30/start"
+       ],
+       [
+        "2026",
+        "42 starts · 845.9 pts · 20.14/start"
+       ],
+       [
+        "Career",
+        "291 starts · 4,582.5 pts · 15.75/start"
+       ]
+      ]
+     }
+    ]
+   },
+   "links": null,
+   "verified": true
+  },
+  {
+   "id": "best-points-per-start-at-te-career",
+   "name": "Best Points per Start at TE (Career)",
+   "category": "Sit / Start",
+   "source": "computed",
+   "metric": "ppst_te",
+   "direction": "max",
+   "value": "13.30/start (100 starts, 1,330 pts)",
+   "value_num": 13.3,
+   "when": "2021–2026",
+   "holder": "Joe",
+   "holders": [
+    "Joe"
+   ],
+   "league_level": false,
+   "team": "",
+   "notes": [],
+   "evidence": [],
+   "replay": null,
+   "previous": null,
+   "ties": [],
+   "locked": false,
+   "status": "active",
+   "era_pair": null,
+   "size_sensitive": false,
+   "needs_definition": null,
+   "engine_gap": null,
+   "definition": "The highest career points per start at tight end by one manager: every tight end he has started, since 2021 (the first Sleeper season). Needs at least 50 starts at the position. Shows the starts and total points; the details view lists each season.",
+   "updated": "2026-12-28",
+   "leaderboard": [
+    {
+     "value": "13.30/start (100 starts, 1,330 pts)",
+     "holder": "Joe",
+     "when": "2021–2026",
+     "replay": null
+    },
+    {
+     "value": "12.99/start (103 starts, 1,338 pts)",
+     "holder": "Steven",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Steven · Tight End starts",
+      "blocks": [
+       {
+        "head": "Steven",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "19 starts · 167.6 pts · 8.82/start"
+         ],
+         [
+          "2022",
+          "18 starts · 240.7 pts · 13.37/start"
+         ],
+         [
+          "2023",
+          "17 starts · 205.0 pts · 12.06/start"
+         ],
+         [
+          "2024",
+          "18 starts · 163.4 pts · 9.08/start"
+         ],
+         [
+          "2025",
+          "17 starts · 334.3 pts · 19.66/start"
+         ],
+         [
+          "2026",
+          "14 starts · 227.4 pts · 16.24/start"
+         ],
+         [
+          "Career",
+          "103 starts · 1,338.3 pts · 12.99/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "12.48/start (110 starts, 1,373 pts)",
+     "holder": "Ryan",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Ryan · Tight End starts",
+      "blocks": [
+       {
+        "head": "Ryan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 222.8 pts · 13.11/start"
+         ],
+         [
+          "2022",
+          "17 starts · 139.0 pts · 8.18/start"
+         ],
+         [
+          "2023",
+          "17 starts · 232.7 pts · 13.69/start"
+         ],
+         [
+          "2024",
+          "27 starts · 362.2 pts · 13.41/start"
+         ],
+         [
+          "2025",
+          "17 starts · 202.1 pts · 11.89/start"
+         ],
+         [
+          "2026",
+          "15 starts · 213.7 pts · 14.25/start"
+         ],
+         [
+          "Career",
+          "110 starts · 1,372.5 pts · 12.48/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "11.35/start (108 starts, 1,225 pts)",
+     "holder": "Ben",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Ben · Tight End starts",
+      "blocks": [
+       {
+        "head": "Ben",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "26 starts · 319.3 pts · 12.28/start"
+         ],
+         [
+          "2022",
+          "17 starts · 209.7 pts · 12.34/start"
+         ],
+         [
+          "2023",
+          "17 starts · 217.2 pts · 12.78/start"
+         ],
+         [
+          "2024",
+          "17 starts · 135.6 pts · 7.98/start"
+         ],
+         [
+          "2025",
+          "17 starts · 208.2 pts · 12.25/start"
+         ],
+         [
+          "2026",
+          "14 starts · 135.3 pts · 9.66/start"
+         ],
+         [
+          "Career",
+          "108 starts · 1,225.3 pts · 11.35/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "11.33/start (106 starts, 1,201 pts)",
+     "holder": "Aidan",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Aidan · Tight End starts",
+      "blocks": [
+       {
+        "head": "Aidan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 141.8 pts · 8.34/start"
+         ],
+         [
+          "2022",
+          "17 starts · 175.4 pts · 10.32/start"
+         ],
+         [
+          "2023",
+          "17 starts · 201.9 pts · 11.88/start"
+         ],
+         [
+          "2024",
+          "17 starts · 152.7 pts · 8.98/start"
+         ],
+         [
+          "2025",
+          "18 starts · 219.6 pts · 12.20/start"
+         ],
+         [
+          "2026",
+          "20 starts · 309.4 pts · 15.47/start"
+         ],
+         [
+          "Career",
+          "106 starts · 1,200.8 pts · 11.33/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "11.10/start (111 starts, 1,232 pts)",
+     "holder": "Haan",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Haan · Tight End starts",
+      "blocks": [
+       {
+        "head": "Haan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "18 starts · 109.8 pts · 6.10/start"
+         ],
+         [
+          "2022",
+          "20 starts · 199.0 pts · 9.95/start"
+         ],
+         [
+          "2023",
+          "19 starts · 258.2 pts · 13.59/start"
+         ],
+         [
+          "2024",
+          "17 starts · 257.5 pts · 15.15/start"
+         ],
+         [
+          "2025",
+          "18 starts · 242.9 pts · 13.49/start"
+         ],
+         [
+          "2026",
+          "19 starts · 164.8 pts · 8.67/start"
+         ],
+         [
+          "Career",
+          "111 starts · 1,232.2 pts · 11.10/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "10.53/start (103 starts, 1,085 pts)",
+     "holder": "Jake",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Jake · Tight End starts",
+      "blocks": [
+       {
+        "head": "Jake",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 134.7 pts · 7.92/start"
+         ],
+         [
+          "2022",
+          "17 starts · 170.0 pts · 10.00/start"
+         ],
+         [
+          "2023",
+          "17 starts · 219.0 pts · 12.88/start"
+         ],
+         [
+          "2024",
+          "17 starts · 184.8 pts · 10.87/start"
+         ],
+         [
+          "2025",
+          "17 starts · 221.7 pts · 13.04/start"
+         ],
+         [
+          "2026",
+          "18 starts · 154.7 pts · 8.59/start"
+         ],
+         [
+          "Career",
+          "103 starts · 1,084.9 pts · 10.53/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "10.26/start (103 starts, 1,057 pts)",
+     "holder": "Ankit",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Ankit · Tight End starts",
+      "blocks": [
+       {
+        "head": "Ankit",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "18 starts · 133.2 pts · 7.40/start"
+         ],
+         [
+          "2022",
+          "17 starts · 206.2 pts · 12.13/start"
+         ],
+         [
+          "2023",
+          "17 starts · 181.9 pts · 10.70/start"
+         ],
+         [
+          "2024",
+          "17 starts · 185.1 pts · 10.89/start"
+         ],
+         [
+          "2025",
+          "17 starts · 208.0 pts · 12.24/start"
+         ],
+         [
+          "2026",
+          "17 starts · 142.9 pts · 8.41/start"
+         ],
+         [
+          "Career",
+          "103 starts · 1,057.3 pts · 10.26/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "9.89/start (83 starts, 821 pts)",
+     "holder": "Alex",
+     "when": "2022–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Alex · Tight End starts",
+      "blocks": [
+       {
+        "head": "Alex",
+        "chip": null,
+        "rows": [
+         [
+          "2022",
+          "17 starts · 80.3 pts · 4.72/start"
+         ],
+         [
+          "2023",
+          "17 starts · 143.9 pts · 8.46/start"
+         ],
+         [
+          "2024",
+          "17 starts · 254.7 pts · 14.98/start"
+         ],
+         [
+          "2025",
+          "18 starts · 192.6 pts · 10.70/start"
+         ],
+         [
+          "2026",
+          "14 starts · 149.4 pts · 10.67/start"
+         ],
+         [
+          "Career",
+          "83 starts · 820.9 pts · 9.89/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "8.38/start (51 starts, 428 pts)",
+     "holder": "Tommy",
+     "when": "2021–2023",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Tommy · Tight End starts",
+      "blocks": [
+       {
+        "head": "Tommy",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 144.8 pts · 8.52/start"
+         ],
+         [
+          "2022",
+          "17 starts · 127.7 pts · 7.51/start"
+         ],
+         [
+          "2023",
+          "17 starts · 155.1 pts · 9.12/start"
+         ],
+         [
+          "Career",
+          "51 starts · 427.6 pts · 8.38/start"
+         ]
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "by_season": [],
+   "detail": {
+    "kind": "facts",
+    "title": "Joe · Tight End starts",
+    "blocks": [
+     {
+      "head": "Joe",
+      "chip": null,
+      "rows": [
+       [
+        "2021",
+        "17 starts · 146.2 pts · 8.60/start"
+       ],
+       [
+        "2022",
+        "17 starts · 315.5 pts · 18.56/start"
+       ],
+       [
+        "2023",
+        "17 starts · 226.7 pts · 13.34/start"
+       ],
+       [
+        "2024",
+        "18 starts · 199.3 pts · 11.07/start"
+       ],
+       [
+        "2025",
+        "16 starts · 189.1 pts · 11.82/start"
+       ],
+       [
+        "2026",
+        "15 starts · 253.2 pts · 16.88/start"
+       ],
+       [
+        "Career",
+        "100 starts · 1,330.0 pts · 13.30/start"
+       ]
+      ]
+     }
+    ]
+   },
+   "links": null,
+   "verified": true
+  },
+  {
+   "id": "best-points-per-start-at-k-career",
+   "name": "Best Points per Start at K (Career)",
+   "category": "Sit / Start",
+   "source": "computed",
+   "metric": "ppst_k",
+   "direction": "max",
+   "value": "9.45/start (100 starts, 945 pts)",
+   "value_num": 9.446,
+   "when": "2021–2026",
+   "holder": "Jake",
+   "holders": [
+    "Jake"
+   ],
+   "league_level": false,
+   "team": "",
+   "notes": [],
+   "evidence": [],
+   "replay": null,
+   "previous": null,
+   "ties": [],
+   "locked": false,
+   "status": "active",
+   "era_pair": null,
+   "size_sensitive": false,
+   "needs_definition": null,
+   "engine_gap": null,
+   "definition": "The highest career points per start at kicker by one manager: every kicker he has started, since 2021 (the first Sleeper season). Needs at least 50 starts at the position. Shows the starts and total points; the details view lists each season.",
+   "updated": "2026-12-28",
+   "leaderboard": [
+    {
+     "value": "9.45/start (100 starts, 945 pts)",
+     "holder": "Jake",
+     "when": "2021–2026",
+     "replay": null
+    },
+    {
+     "value": "9.22/start (99 starts, 913 pts)",
+     "holder": "Ankit",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Ankit · Kicker starts",
+      "blocks": [
+       {
+        "head": "Ankit",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 190.6 pts · 11.21/start"
+         ],
+         [
+          "2022",
+          "17 starts · 113.1 pts · 6.65/start"
+         ],
+         [
+          "2023",
+          "17 starts · 148.9 pts · 8.76/start"
+         ],
+         [
+          "2024",
+          "17 starts · 150.3 pts · 8.84/start"
+         ],
+         [
+          "2025",
+          "17 starts · 203.0 pts · 11.94/start"
+         ],
+         [
+          "2026",
+          "14 starts · 107.1 pts · 7.65/start"
+         ],
+         [
+          "Career",
+          "99 starts · 913.0 pts · 9.22/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "9.14/start (100 starts, 914 pts)",
+     "holder": "Ryan",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Ryan · Kicker starts",
+      "blocks": [
+       {
+        "head": "Ryan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 142.8 pts · 8.40/start"
+         ],
+         [
+          "2022",
+          "17 starts · 165.3 pts · 9.72/start"
+         ],
+         [
+          "2023",
+          "17 starts · 166.1 pts · 9.77/start"
+         ],
+         [
+          "2024",
+          "17 starts · 124.8 pts · 7.34/start"
+         ],
+         [
+          "2025",
+          "17 starts · 139.5 pts · 8.21/start"
+         ],
+         [
+          "2026",
+          "15 starts · 175.0 pts · 11.67/start"
+         ],
+         [
+          "Career",
+          "100 starts · 913.5 pts · 9.14/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "8.88/start (82 starts, 729 pts)",
+     "holder": "Alex",
+     "when": "2022–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Alex · Kicker starts",
+      "blocks": [
+       {
+        "head": "Alex",
+        "chip": null,
+        "rows": [
+         [
+          "2022",
+          "17 starts · 130.0 pts · 7.65/start"
+         ],
+         [
+          "2023",
+          "17 starts · 181.8 pts · 10.69/start"
+         ],
+         [
+          "2024",
+          "17 starts · 156.4 pts · 9.20/start"
+         ],
+         [
+          "2025",
+          "17 starts · 153.0 pts · 9.00/start"
+         ],
+         [
+          "2026",
+          "14 starts · 107.3 pts · 7.66/start"
+         ],
+         [
+          "Career",
+          "82 starts · 728.6 pts · 8.88/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "8.77/start (100 starts, 877 pts)",
+     "holder": "Joe",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Joe · Kicker starts",
+      "blocks": [
+       {
+        "head": "Joe",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 119.4 pts · 7.02/start"
+         ],
+         [
+          "2022",
+          "17 starts · 138.0 pts · 8.12/start"
+         ],
+         [
+          "2023",
+          "17 starts · 192.0 pts · 11.29/start"
+         ],
+         [
+          "2024",
+          "17 starts · 101.6 pts · 5.98/start"
+         ],
+         [
+          "2025",
+          "17 starts · 156.6 pts · 9.21/start"
+         ],
+         [
+          "2026",
+          "15 starts · 169.2 pts · 11.28/start"
+         ],
+         [
+          "Career",
+          "100 starts · 876.8 pts · 8.77/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "8.76/start (51 starts, 447 pts)",
+     "holder": "Tommy",
+     "when": "2021–2023",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Tommy · Kicker starts",
+      "blocks": [
+       {
+        "head": "Tommy",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 157.4 pts · 9.26/start"
+         ],
+         [
+          "2022",
+          "17 starts · 157.5 pts · 9.26/start"
+         ],
+         [
+          "2023",
+          "17 starts · 132.1 pts · 7.77/start"
+         ],
+         [
+          "Career",
+          "51 starts · 447.0 pts · 8.76/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "8.71/start (100 starts, 871 pts)",
+     "holder": "Aidan",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Aidan · Kicker starts",
+      "blocks": [
+       {
+        "head": "Aidan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 160.6 pts · 9.45/start"
+         ],
+         [
+          "2022",
+          "17 starts · 134.8 pts · 7.93/start"
+         ],
+         [
+          "2023",
+          "17 starts · 115.7 pts · 6.81/start"
+         ],
+         [
+          "2024",
+          "17 starts · 177.7 pts · 10.45/start"
+         ],
+         [
+          "2025",
+          "17 starts · 158.6 pts · 9.33/start"
+         ],
+         [
+          "2026",
+          "15 starts · 123.4 pts · 8.23/start"
+         ],
+         [
+          "Career",
+          "100 starts · 870.8 pts · 8.71/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "8.45/start (99 starts, 837 pts)",
+     "holder": "Steven",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Steven · Kicker starts",
+      "blocks": [
+       {
+        "head": "Steven",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 106.5 pts · 6.26/start"
+         ],
+         [
+          "2022",
+          "17 starts · 131.2 pts · 7.72/start"
+         ],
+         [
+          "2023",
+          "17 starts · 145.2 pts · 8.54/start"
+         ],
+         [
+          "2024",
+          "17 starts · 167.6 pts · 9.86/start"
+         ],
+         [
+          "2025",
+          "17 starts · 155.8 pts · 9.17/start"
+         ],
+         [
+          "2026",
+          "14 starts · 130.3 pts · 9.31/start"
+         ],
+         [
+          "Career",
+          "99 starts · 836.6 pts · 8.45/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "8.43/start (100 starts, 843 pts)",
+     "holder": "Haan",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Haan · Kicker starts",
+      "blocks": [
+       {
+        "head": "Haan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 177.2 pts · 10.42/start"
+         ],
+         [
+          "2022",
+          "17 starts · 126.2 pts · 7.42/start"
+         ],
+         [
+          "2023",
+          "17 starts · 79.5 pts · 4.68/start"
+         ],
+         [
+          "2024",
+          "17 starts · 144.3 pts · 8.49/start"
+         ],
+         [
+          "2025",
+          "17 starts · 169.5 pts · 9.97/start"
+         ],
+         [
+          "2026",
+          "15 starts · 146.6 pts · 9.77/start"
+         ],
+         [
+          "Career",
+          "100 starts · 843.2 pts · 8.43/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "8.01/start (99 starts, 793 pts)",
+     "holder": "Ben",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Ben · Kicker starts",
+      "blocks": [
+       {
+        "head": "Ben",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 129.0 pts · 7.59/start"
+         ],
+         [
+          "2022",
+          "17 starts · 125.6 pts · 7.39/start"
+         ],
+         [
+          "2023",
+          "17 starts · 114.8 pts · 6.75/start"
+         ],
+         [
+          "2024",
+          "17 starts · 190.1 pts · 11.18/start"
+         ],
+         [
+          "2025",
+          "17 starts · 115.3 pts · 6.78/start"
+         ],
+         [
+          "2026",
+          "14 starts · 117.7 pts · 8.41/start"
+         ],
+         [
+          "Career",
+          "99 starts · 792.6 pts · 8.01/start"
+         ]
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "by_season": [],
+   "detail": {
+    "kind": "facts",
+    "title": "Jake · Kicker starts",
+    "blocks": [
+     {
+      "head": "Jake",
+      "chip": null,
+      "rows": [
+       [
+        "2021",
+        "17 starts · 145.0 pts · 8.53/start"
+       ],
+       [
+        "2022",
+        "17 starts · 132.0 pts · 7.76/start"
+       ],
+       [
+        "2023",
+        "17 starts · 125.4 pts · 7.38/start"
+       ],
+       [
+        "2024",
+        "17 starts · 182.6 pts · 10.74/start"
+       ],
+       [
+        "2025",
+        "17 starts · 187.4 pts · 11.02/start"
+       ],
+       [
+        "2026",
+        "15 starts · 172.3 pts · 11.48/start"
+       ],
+       [
+        "Career",
+        "100 starts · 944.6 pts · 9.45/start"
+       ]
+      ]
+     }
+    ]
+   },
+   "links": null,
+   "verified": true
+  },
+  {
+   "id": "best-points-per-start-at-def-career",
+   "name": "Best Points per Start at DEF (Career)",
+   "category": "Sit / Start",
+   "source": "computed",
+   "metric": "ppst_def",
+   "direction": "max",
+   "value": "9.86/start (99 starts, 976 pts)",
+   "value_num": 9.863,
+   "when": "2021–2026",
+   "holder": "Aidan",
+   "holders": [
+    "Aidan"
+   ],
+   "league_level": false,
+   "team": "",
+   "notes": [],
+   "evidence": [],
+   "replay": null,
+   "previous": null,
+   "ties": [],
+   "locked": false,
+   "status": "active",
+   "era_pair": null,
+   "size_sensitive": false,
+   "needs_definition": null,
+   "engine_gap": null,
+   "definition": "The highest career points per start at defense by one manager: every defense he has started, since 2021 (the first Sleeper season). Needs at least 50 starts at the position. Shows the starts and total points; the details view lists each season.",
+   "updated": "2026-12-28",
+   "leaderboard": [
+    {
+     "value": "9.86/start (99 starts, 976 pts)",
+     "holder": "Aidan",
+     "when": "2021–2026",
+     "replay": null
+    },
+    {
+     "value": "9.62/start (82 starts, 789 pts)",
+     "holder": "Alex",
+     "when": "2022–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Alex · Defense starts",
+      "blocks": [
+       {
+        "head": "Alex",
+        "chip": null,
+        "rows": [
+         [
+          "2022",
+          "17 starts · 185.0 pts · 10.88/start"
+         ],
+         [
+          "2023",
+          "17 starts · 137.0 pts · 8.06/start"
+         ],
+         [
+          "2024",
+          "17 starts · 189.3 pts · 11.14/start"
+         ],
+         [
+          "2025",
+          "17 starts · 143.8 pts · 8.46/start"
+         ],
+         [
+          "2026",
+          "14 starts · 133.5 pts · 9.54/start"
+         ],
+         [
+          "Career",
+          "82 starts · 788.7 pts · 9.62/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "8.72/start (99 starts, 863 pts)",
+     "holder": "Ryan",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Ryan · Defense starts",
+      "blocks": [
+       {
+        "head": "Ryan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 159.0 pts · 9.35/start"
+         ],
+         [
+          "2022",
+          "17 starts · 106.0 pts · 6.24/start"
+         ],
+         [
+          "2023",
+          "16 starts · 178.9 pts · 11.18/start"
+         ],
+         [
+          "2024",
+          "17 starts · 141.2 pts · 8.31/start"
+         ],
+         [
+          "2025",
+          "17 starts · 142.6 pts · 8.39/start"
+         ],
+         [
+          "2026",
+          "15 starts · 135.4 pts · 9.03/start"
+         ],
+         [
+          "Career",
+          "99 starts · 863.1 pts · 8.72/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "8.63/start (100 starts, 863 pts)",
+     "holder": "Joe",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Joe · Defense starts",
+      "blocks": [
+       {
+        "head": "Joe",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 185.0 pts · 10.88/start"
+         ],
+         [
+          "2022",
+          "17 starts · 141.0 pts · 8.29/start"
+         ],
+         [
+          "2023",
+          "17 starts · 94.4 pts · 5.55/start"
+         ],
+         [
+          "2024",
+          "17 starts · 148.0 pts · 8.70/start"
+         ],
+         [
+          "2025",
+          "17 starts · 152.4 pts · 8.96/start"
+         ],
+         [
+          "2026",
+          "15 starts · 142.0 pts · 9.47/start"
+         ],
+         [
+          "Career",
+          "100 starts · 862.8 pts · 8.63/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "8.50/start (100 starts, 850 pts)",
+     "holder": "Haan",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Haan · Defense starts",
+      "blocks": [
+       {
+        "head": "Haan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 114.0 pts · 6.71/start"
+         ],
+         [
+          "2022",
+          "17 starts · 150.0 pts · 8.82/start"
+         ],
+         [
+          "2023",
+          "17 starts · 139.0 pts · 8.18/start"
+         ],
+         [
+          "2024",
+          "17 starts · 146.0 pts · 8.59/start"
+         ],
+         [
+          "2025",
+          "17 starts · 167.8 pts · 9.87/start"
+         ],
+         [
+          "2026",
+          "15 starts · 133.0 pts · 8.86/start"
+         ],
+         [
+          "Career",
+          "100 starts · 849.7 pts · 8.50/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "8.34/start (100 starts, 834 pts)",
+     "holder": "Jake",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Jake · Defense starts",
+      "blocks": [
+       {
+        "head": "Jake",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 116.0 pts · 6.82/start"
+         ],
+         [
+          "2022",
+          "17 starts · 150.0 pts · 8.82/start"
+         ],
+         [
+          "2023",
+          "17 starts · 120.1 pts · 7.06/start"
+         ],
+         [
+          "2024",
+          "17 starts · 189.1 pts · 11.12/start"
+         ],
+         [
+          "2025",
+          "17 starts · 114.8 pts · 6.75/start"
+         ],
+         [
+          "2026",
+          "15 starts · 143.7 pts · 9.58/start"
+         ],
+         [
+          "Career",
+          "100 starts · 833.7 pts · 8.34/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "8.21/start (99 starts, 812 pts)",
+     "holder": "Ankit",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Ankit · Defense starts",
+      "blocks": [
+       {
+        "head": "Ankit",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 158.0 pts · 9.29/start"
+         ],
+         [
+          "2022",
+          "17 starts · 101.0 pts · 5.94/start"
+         ],
+         [
+          "2023",
+          "17 starts · 148.4 pts · 8.73/start"
+         ],
+         [
+          "2024",
+          "17 starts · 113.1 pts · 6.65/start"
+         ],
+         [
+          "2025",
+          "17 starts · 125.7 pts · 7.39/start"
+         ],
+         [
+          "2026",
+          "14 starts · 166.2 pts · 11.87/start"
+         ],
+         [
+          "Career",
+          "99 starts · 812.4 pts · 8.21/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "7.93/start (99 starts, 785 pts)",
+     "holder": "Ben",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Ben · Defense starts",
+      "blocks": [
+       {
+        "head": "Ben",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 114.0 pts · 6.71/start"
+         ],
+         [
+          "2022",
+          "17 starts · 102.0 pts · 6.00/start"
+         ],
+         [
+          "2023",
+          "17 starts · 155.0 pts · 9.12/start"
+         ],
+         [
+          "2024",
+          "17 starts · 161.1 pts · 9.48/start"
+         ],
+         [
+          "2025",
+          "17 starts · 125.7 pts · 7.39/start"
+         ],
+         [
+          "2026",
+          "14 starts · 127.3 pts · 9.09/start"
+         ],
+         [
+          "Career",
+          "99 starts · 785.0 pts · 7.93/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "7.52/start (98 starts, 737 pts)",
+     "holder": "Steven",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Steven · Defense starts",
+      "blocks": [
+       {
+        "head": "Steven",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 105.0 pts · 6.18/start"
+         ],
+         [
+          "2022",
+          "17 starts · 100.0 pts · 5.88/start"
+         ],
+         [
+          "2023",
+          "16 starts · 123.8 pts · 7.74/start"
+         ],
+         [
+          "2024",
+          "17 starts · 167.1 pts · 9.83/start"
+         ],
+         [
+          "2025",
+          "17 starts · 126.5 pts · 7.44/start"
+         ],
+         [
+          "2026",
+          "14 starts · 114.3 pts · 8.16/start"
+         ],
+         [
+          "Career",
+          "98 starts · 736.7 pts · 7.52/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "7.01/start (51 starts, 358 pts)",
+     "holder": "Tommy",
+     "when": "2021–2023",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Tommy · Defense starts",
+      "blocks": [
+       {
+        "head": "Tommy",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 140.0 pts · 8.24/start"
+         ],
+         [
+          "2022",
+          "17 starts · 137.0 pts · 8.06/start"
+         ],
+         [
+          "2023",
+          "17 starts · 80.6 pts · 4.74/start"
+         ],
+         [
+          "Career",
+          "51 starts · 357.6 pts · 7.01/start"
          ]
         ]
        }

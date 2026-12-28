@@ -136,7 +136,7 @@ def main():
         cands.sort(key=lambda c: (c["value"], -c["season"], -(c["week"] or 0)), reverse=rev)
         best = cands[0]; sn = stored_num(r); tol = TOL.get(m, 0.006 if r["value_num"] and r["value_num"] > 500 else 0.0051)
         r["leaderboard"] = []
-        for i, c in enumerate(cands[:10 if m.startswith("startpts_") else 11]):   # the record and up to ten runners-up (a position's points leaders: a plain top ten)
+        for i, c in enumerate(cands[:10 if m.startswith(("startpts_", "ppst_")) else 11]):   # the record and up to ten runners-up (a position's points leaders: a plain top ten)
             e = {"value": fmt(m, c, d), "holder": holder_text(m, c), "when": when(m, c), "replay": replay(m, c, d.cur)}
             if c.get("links"): e["links"] = c["links"]
             if i:       # the runners-up can be expanded in the page; the record itself already shows its own detail
