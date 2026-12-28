@@ -84,10 +84,23 @@ def make(d):
             out.append({"value": round(t["pts"], 1), "holders": [m], "season": ys[-1], "week": None, "rid": None, "opp_rid": None, "detail": "", "when": f"{ys[0]}\u2013{ys[-1]}" if k > 1 else str(ys[0]),
                         "holder_text": m, "card": card, "display": f'{t["pts"]:,.0f} pts ({t["n"]} starts, {per:.2f}/start)'})
         return out
+    def ppst_cands(pos):
+        """Career points per start at one position (every player he started there), for a manager with at least 50 starts there."""
+        out = []
+        for (m, p), t in tot.items():
+            if p != pos or t["n"] < 50:
+                continue
+            ys = sorted(t["by"]); k = len(ys); per = t["pts"] / t["n"]
+            card = {"kind": "facts", "title": f'{m} \u00b7 {POS[p]} starts', "blocks": [{"head": m, "chip": None, "rows": [[str(y), f'{t["by"][y][0]} starts \u00b7 {t["by"][y][1]:,.1f} pts \u00b7 {t["by"][y][1] / t["by"][y][0]:.2f}/start'] for y in ys] + [["Career", f'{t["n"]} starts \u00b7 {t["pts"]:,.1f} pts \u00b7 {per:.2f}/start']]}]}
+            out.append({"value": round(per, 3), "holders": [m], "season": ys[-1], "week": None, "rid": None, "opp_rid": None, "detail": "", "when": f"{ys[0]}\u2013{ys[-1]}" if k > 1 else str(ys[0]),
+                        "holder_text": m, "card": card, "display": f'{per:.2f}/start ({t["n"]} starts, {t["pts"]:,.0f} pts)'})
+        return out
     res = {f"starts_{p.lower()}": (lambda pp: (lambda: cands(pp)))(p) for p in POS}
+    res.update({f"ppst_{p.lower()}": (lambda pp: (lambda: ppst_cands(pp)))(p) for p in POS})
     res.update({f"startpts_{p.lower()}": (lambda pp: (lambda: pts_cands(pp)))(p) for p in POS})
     return res
 
 
 FORMAT = {f"starts_{p.lower()}": (lambda v: f"{v:.0f} starts") for p in POS}
 FORMAT.update({f"startpts_{p.lower()}": (lambda v: f"{v:,.0f} pts") for p in POS})
+FORMAT.update({f"ppst_{p.lower()}": (lambda v: f"{v:.2f}/start") for p in POS})
