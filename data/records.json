@@ -699,13 +699,13 @@
     },
     {
      "value": "1",
-     "holder": "Ryan",
+     "holder": "Alex",
      "when": "2011",
      "replay": null
     },
     {
      "value": "1",
-     "holder": "Alex",
+     "holder": "Ryan",
      "when": "2011",
      "replay": null
     },
@@ -717,20 +717,14 @@
     },
     {
      "value": "1",
-     "holder": "Ryan",
-     "when": "2014",
-     "replay": null
-    },
-    {
-     "value": "1",
      "holder": "Ben",
      "when": "2014",
      "replay": null
     },
     {
      "value": "1",
-     "holder": "Eli",
-     "when": "2015",
+     "holder": "Ryan",
+     "when": "2014",
      "replay": null
     },
     {
@@ -741,7 +735,13 @@
     },
     {
      "value": "1",
-     "holder": "Jake",
+     "holder": "Eli",
+     "when": "2015",
+     "replay": null
+    },
+    {
+     "value": "1",
+     "holder": "Ben",
      "when": "2016",
      "replay": null
     }
@@ -1916,13 +1916,13 @@
     },
     {
      "value": "3",
-     "holder": "Aidan",
+     "holder": "Haan",
      "when": "2016-2018",
      "replay": null
     },
     {
      "value": "3",
-     "holder": "Haan",
+     "holder": "Aidan",
      "when": "2016-2018",
      "replay": null
     },
@@ -1940,13 +1940,13 @@
     },
     {
      "value": "2",
-     "holder": "Jake",
+     "holder": "Haan",
      "when": "2013-2014",
      "replay": null
     },
     {
      "value": "2",
-     "holder": "Haan",
+     "holder": "Jake",
      "when": "2013-2014",
      "replay": null
     },
@@ -3618,13 +3618,13 @@
     },
     {
      "value": "3",
-     "holder": "Ankit",
+     "holder": "Ryan",
      "when": "2019-2021",
      "replay": null
     },
     {
      "value": "3",
-     "holder": "Ryan",
+     "holder": "Ankit",
      "when": "2019-2021",
      "replay": null
     },
@@ -3642,13 +3642,13 @@
     },
     {
      "value": "2",
-     "holder": "Ryan",
+     "holder": "Alex",
      "when": "2013-2014",
      "replay": null
     },
     {
      "value": "2",
-     "holder": "Alex",
+     "holder": "Ryan",
      "when": "2013-2014",
      "replay": null
     }
@@ -4121,13 +4121,13 @@
     },
     {
      "value": "3",
-     "holder": "Aidan",
+     "holder": "Haan",
      "when": "2016-2018",
      "replay": null
     },
     {
      "value": "3",
-     "holder": "Haan",
+     "holder": "Aidan",
      "when": "2016-2018",
      "replay": null
     },
@@ -41238,85 +41238,85 @@
    "by_season": [
     {
      "s": 2026,
-     "n": 105.58,
-     "value": "105.58",
-     "holder": "Ankit over Christian",
+     "n": 101.23,
+     "value": "101.23",
+     "holder": "Aidan over Christian",
      "holders": [
-      "Ankit"
+      "Aidan"
      ],
-     "when": "Week 6 - 2026",
+     "when": "Week 16 - 2026",
      "replay": {
       "season": 2026,
-      "week": 6,
-      "rid": 8,
+      "week": 16,
+      "rid": 1,
       "opp_rid": 9,
-      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=6.8.9"
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=16.1.9"
      },
      "cards": {
       "season": 2026,
-      "week": 6,
+      "week": 16,
       "teams": [
        {
-        "rid": 8,
-        "name": "Ankit",
-        "team": "diviNg to pYl on",
+        "rid": 1,
+        "name": "Aidan",
+        "team": "Hot Ones Time Machine",
         "won": true,
-        "act": 105.58,
+        "act": 101.23,
         "rumbles": 11,
         "vs_field": 2,
-        "season_rumbles": 67,
-        "w": 4,
-        "l": 2,
+        "season_rumbles": 69,
+        "w": 3,
+        "l": 11,
         "players": [
          {
           "pos": "RB",
-          "name": "Tyler Allgeier",
-          "pts": 7.3
+          "name": "Breece Hall",
+          "pts": 11.0
          },
          {
           "pos": "RB",
-          "name": "J.K. Dobbins",
-          "pts": 14.1
+          "name": "Jordan Mason",
+          "pts": 11.0
          },
          {
           "pos": "TE",
-          "name": "Dallas Goedert",
-          "pts": 13.6
+          "name": "Isaiah Likely",
+          "pts": 23.6
+         },
+         {
+          "pos": "RB",
+          "name": "Cam Skattebo",
+          "pts": 4.3
          },
          {
           "pos": "WR",
-          "name": "Davante Adams",
-          "pts": 8.4
+          "name": "Nico Collins",
+          "pts": 4.8
          },
          {
           "pos": "WR",
-          "name": "Chris Olave",
-          "pts": 15.3
-         },
-         {
-          "pos": "WR",
-          "name": "Parker Washington",
-          "pts": 12.18
+          "name": "Ladd McConkey",
+          "pts": 12.2
          },
          {
           "pos": "QB",
-          "name": "Jameis Winston",
-          "pts": 7.28
+          "name": "J.J. McCarthy",
+          "pts": 12.48
          },
          {
           "pos": "QB",
-          "name": "Tyler Huntley",
-          "pts": 13.75
+          "name": "Tommy DeVito",
+          "pts": 1.41
          },
          {
           "pos": "K",
-          "name": "Eddy Pineiro",
-          "pts": 4.97
+          "name": "Tyler Bass",
+          "pts": 6.3
          },
          {
           "pos": "DEF",
-          "name": "Seattle Seahawks",
-          "pts": 8.7
+          "name": "Houston Texans",
+          "pts": 14.14
          }
         ]
        },
@@ -41325,62 +41325,57 @@
         "name": "Christian",
         "team": "Spider 3 Y Banana",
         "won": false,
-        "act": 103.21,
+        "act": 99.87,
         "rumbles": 1,
         "vs_field": 1,
-        "season_rumbles": 41,
-        "w": 2,
-        "l": 4,
+        "season_rumbles": 106,
+        "w": 5,
+        "l": 9,
         "players": [
          {
           "pos": "RB",
-          "name": "Tony Pollard",
-          "pts": 9.6
-         },
-         {
-          "pos": "RB",
           "name": "Kyren Williams",
-          "pts": 12.2
-         },
-         {
-          "pos": "TE",
-          "name": "Tucker Kraft",
-          "pts": 9.7
+          "pts": 10.6
          },
          {
           "pos": "RB",
-          "name": "Quinshon Judkins",
+          "name": "Tony Pollard",
+          "pts": 22.5
+         },
+         {
+          "pos": "WR",
+          "name": "Adonai Mitchell",
           "pts": 0.0
          },
          {
           "pos": "WR",
-          "name": "DK Metcalf",
-          "pts": 22.8
+          "name": "Tee Higgins",
+          "pts": 7.3
          },
          {
           "pos": "WR",
-          "name": "Keon Coleman",
-          "pts": 17.4
-         },
-         {
-          "pos": "QB",
-          "name": "Sam Darnold",
-          "pts": 12.77
+          "name": "DJ Moore",
+          "pts": 14.5
          },
          {
           "pos": "QB",
           "name": "Justin Herbert",
-          "pts": 9.76
+          "pts": 20.27
+         },
+         {
+          "pos": "QB",
+          "name": "Sam Darnold",
+          "pts": 12.57
          },
          {
           "pos": "K",
-          "name": "Brandon Aubrey",
-          "pts": 1.0
+          "name": "Matt Gay",
+          "pts": 10.8
          },
          {
           "pos": "DEF",
-          "name": "San Francisco 49ers",
-          "pts": 7.98
+          "name": "Buffalo Bills",
+          "pts": 1.33
          }
         ]
        }
@@ -73251,6 +73246,42 @@
      }
     },
     {
+     "value": "36.62 (CIN 13.82 + Tyler Warren 22.80)",
+     "holder": "Ben",
+     "when": "Week 16 - 2026",
+     "replay": {
+      "season": 2026,
+      "week": 16,
+      "rid": 2,
+      "opp_rid": 12,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=16.2.12"
+     },
+     "detail": {
+      "kind": "facts",
+      "title": "Defense + the offense it faced · Week 16, 2026",
+      "blocks": [
+       {
+        "head": "Ben",
+        "chip": null,
+        "rows": [
+         [
+          "CIN defense",
+          "13.82 pts"
+         ],
+         [
+          "Tyler Warren (TE, IND)",
+          "22.80 pts"
+         ],
+         [
+          "Total",
+          "36.62 pts"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
      "value": "36.31 (PHI 14.31 + Cameron Dicker 22.00)",
      "holder": "Haan",
      "when": "Week 14 - 2025",
@@ -73280,42 +73311,6 @@
          [
           "Total",
           "36.31 pts"
-         ]
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "35.60 (LAR 11.00 + Drake London 24.60)",
-     "holder": "Steven",
-     "when": "Week 2 - 2022",
-     "replay": {
-      "season": 2022,
-      "week": 2,
-      "rid": 7,
-      "opp_rid": 10,
-      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=2.7.10&season=2022"
-     },
-     "detail": {
-      "kind": "facts",
-      "title": "Defense + the offense it faced · Week 2, 2022",
-      "blocks": [
-       {
-        "head": "Steven",
-        "chip": null,
-        "rows": [
-         [
-          "LAR defense",
-          "11.00 pts"
-         ],
-         [
-          "Drake London (WR, ATL)",
-          "24.60 pts"
-         ],
-         [
-          "Total",
-          "35.60 pts"
          ]
         ]
        }
@@ -83782,6 +83777,12 @@
      "replay": null
     },
     {
+     "value": "31.5",
+     "holder": "DTFClub",
+     "when": "Week 16 - 2026 HOU at PHI",
+     "replay": null
+    },
+    {
      "value": "34.5",
      "holder": "DTFClub",
      "when": "Week 6 - 2022 WAS at CHI",
@@ -83821,12 +83822,6 @@
      "value": "47.5",
      "holder": "DTFClub",
      "when": "Week 3 - 2021 CAR at HOU",
-     "replay": null
-    },
-    {
-     "value": "53.6",
-     "holder": "DTFClub",
-     "when": "Week 12 - 2024 PIT at CLE",
      "replay": null
     }
    ],
@@ -84603,6 +84598,147 @@
      }
     },
     {
+     "value": "39.02",
+     "holder": "Aidan over Christian",
+     "when": "Week 16 - 2026",
+     "replay": {
+      "season": 2026,
+      "week": 16,
+      "rid": 1,
+      "opp_rid": 9,
+      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=16.1.9"
+     },
+     "cards": {
+      "season": 2026,
+      "week": 16,
+      "teams": [
+       {
+        "rid": 1,
+        "name": "Aidan",
+        "team": "Hot Ones Time Machine",
+        "won": true,
+        "act": 101.23,
+        "rumbles": 11,
+        "vs_field": 2,
+        "season_rumbles": 69,
+        "w": 3,
+        "l": 11,
+        "players": [
+         {
+          "pos": "RB",
+          "name": "Breece Hall",
+          "pts": 11.0
+         },
+         {
+          "pos": "RB",
+          "name": "Jordan Mason",
+          "pts": 11.0
+         },
+         {
+          "pos": "TE",
+          "name": "Isaiah Likely",
+          "pts": 23.6
+         },
+         {
+          "pos": "RB",
+          "name": "Cam Skattebo",
+          "pts": 4.3
+         },
+         {
+          "pos": "WR",
+          "name": "Nico Collins",
+          "pts": 4.8
+         },
+         {
+          "pos": "WR",
+          "name": "Ladd McConkey",
+          "pts": 12.2
+         },
+         {
+          "pos": "QB",
+          "name": "J.J. McCarthy",
+          "pts": 12.48
+         },
+         {
+          "pos": "QB",
+          "name": "Tommy DeVito",
+          "pts": 1.41
+         },
+         {
+          "pos": "K",
+          "name": "Tyler Bass",
+          "pts": 6.3
+         },
+         {
+          "pos": "DEF",
+          "name": "Houston Texans",
+          "pts": 14.14
+         }
+        ]
+       },
+       {
+        "rid": 9,
+        "name": "Christian",
+        "team": "Spider 3 Y Banana",
+        "won": false,
+        "act": 99.87,
+        "rumbles": 1,
+        "vs_field": 1,
+        "season_rumbles": 106,
+        "w": 5,
+        "l": 9,
+        "players": [
+         {
+          "pos": "RB",
+          "name": "Kyren Williams",
+          "pts": 10.6
+         },
+         {
+          "pos": "RB",
+          "name": "Tony Pollard",
+          "pts": 22.5
+         },
+         {
+          "pos": "WR",
+          "name": "Adonai Mitchell",
+          "pts": 0.0
+         },
+         {
+          "pos": "WR",
+          "name": "Tee Higgins",
+          "pts": 7.3
+         },
+         {
+          "pos": "WR",
+          "name": "DJ Moore",
+          "pts": 14.5
+         },
+         {
+          "pos": "QB",
+          "name": "Justin Herbert",
+          "pts": 20.27
+         },
+         {
+          "pos": "QB",
+          "name": "Sam Darnold",
+          "pts": 12.57
+         },
+         {
+          "pos": "K",
+          "name": "Matt Gay",
+          "pts": 10.8
+         },
+         {
+          "pos": "DEF",
+          "name": "Buffalo Bills",
+          "pts": 1.33
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
      "value": "29.63",
      "holder": "Joe over Haan",
      "when": "Week 14 - 2023",
@@ -85326,152 +85462,6 @@
           "pos": "DEF",
           "name": "Los Angeles Chargers",
           "pts": 8.54
-         }
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "23.48",
-     "holder": "Alex over Ryan",
-     "when": "Week 3 - 2026",
-     "replay": {
-      "season": 2026,
-      "week": 3,
-      "rid": 6,
-      "opp_rid": 10,
-      "url": "https://namkurd.github.io/SleeperLiveRumbles/rumbles.html?wp=3.6.10"
-     },
-     "cards": {
-      "season": 2026,
-      "week": 3,
-      "teams": [
-       {
-        "rid": 6,
-        "name": "Alex",
-        "team": "Songs in the Key of Ball",
-        "won": true,
-        "act": 146.14,
-        "rumbles": 15,
-        "vs_field": 6,
-        "season_rumbles": 37,
-        "w": 2,
-        "l": 1,
-        "players": [
-         {
-          "pos": "RB",
-          "name": "Kenneth Walker III",
-          "pts": 21.8
-         },
-         {
-          "pos": "RB",
-          "name": "James Cook III",
-          "pts": 22.9
-         },
-         {
-          "pos": "TE",
-          "name": "Sam LaPorta",
-          "pts": 7.9
-         },
-         {
-          "pos": "RB",
-          "name": "Bhayshul Tuten",
-          "pts": 19.5
-         },
-         {
-          "pos": "WR",
-          "name": "DeVonta Smith",
-          "pts": 13.5
-         },
-         {
-          "pos": "WR",
-          "name": "Luther Burden III",
-          "pts": 19.8
-         },
-         {
-          "pos": "QB",
-          "name": "Aaron Rodgers",
-          "pts": 24.38
-         },
-         {
-          "pos": "QB",
-          "name": "Kyler Murray",
-          "pts": 10.67
-         },
-         {
-          "pos": "K",
-          "name": "Harrison Butker",
-          "pts": 5.4
-         },
-         {
-          "pos": "DEF",
-          "name": "Cincinnati Bengals",
-          "pts": 0.29
-         }
-        ]
-       },
-       {
-        "rid": 10,
-        "name": "Ryan",
-        "team": "Covet Thy Nabers Flowers",
-        "won": false,
-        "act": 136.32,
-        "rumbles": 4,
-        "vs_field": 4,
-        "season_rumbles": 21,
-        "w": 1,
-        "l": 2,
-        "players": [
-         {
-          "pos": "RB",
-          "name": "David Montgomery",
-          "pts": 7.8
-         },
-         {
-          "pos": "RB",
-          "name": "De'Von Achane",
-          "pts": 2.2
-         },
-         {
-          "pos": "TE",
-          "name": "Travis Kelce",
-          "pts": 14.4
-         },
-         {
-          "pos": "WR",
-          "name": "Malik Nabers",
-          "pts": 7.6
-         },
-         {
-          "pos": "WR",
-          "name": "Drake London",
-          "pts": 30.9
-         },
-         {
-          "pos": "WR",
-          "name": "Garrett Wilson",
-          "pts": 29.2
-         },
-         {
-          "pos": "QB",
-          "name": "Kirk Cousins",
-          "pts": 23.57
-         },
-         {
-          "pos": "QB",
-          "name": "Daniel Jones",
-          "pts": 9.0
-         },
-         {
-          "pos": "K",
-          "name": "Ka'imi Fairbairn",
-          "pts": 5.0
-         },
-         {
-          "pos": "DEF",
-          "name": "Los Angeles Rams",
-          "pts": 6.65
          }
         ]
        }
@@ -88557,7 +88547,7 @@
      }
     },
     {
-     "value": "+201.0 PAR",
+     "value": "+211.8 PAR",
      "holder": "Alex over Ben",
      "when": "Week 4 - 2026",
      "replay": null,
@@ -88597,7 +88587,7 @@
          ],
          [
           "PAR since",
-          "-120.3"
+          "-125.8"
          ]
         ]
        },
@@ -88619,7 +88609,7 @@
          ],
          [
           "PAR since",
-          "+80.7"
+          "+86.0"
          ]
         ]
        }
@@ -88697,7 +88687,7 @@
      }
     },
     {
-     "value": "+176.0 PAR",
+     "value": "+176.7 PAR",
      "holder": "Jake over Steven",
      "when": "Week 10 - 2026",
      "replay": null,
@@ -88759,7 +88749,7 @@
          ],
          [
           "PAR since",
-          "-77.9"
+          "-78.6"
          ]
         ]
        }
@@ -89185,8 +89175,8 @@
    "by_season": [
     {
      "s": 2026,
-     "n": 201.0,
-     "value": "+201.0 PAR",
+     "n": 211.8,
+     "value": "+211.8 PAR",
      "holder": "Alex over Ben",
      "holders": [
       "Alex"
@@ -89228,7 +89218,7 @@
          ],
          [
           "PAR since",
-          "-120.3"
+          "-125.8"
          ]
         ]
        },
@@ -89250,7 +89240,7 @@
          ],
          [
           "PAR since",
-          "+80.7"
+          "+86.0"
          ]
         ]
        }
@@ -90022,7 +90012,7 @@
          ],
          [
           "PAR since",
-          "-77.9"
+          "-78.6"
          ]
         ]
        }
@@ -90100,6 +90090,76 @@
      }
     },
     {
+     "value": "+86.0 PAR",
+     "holder": "Alex over Ben",
+     "when": "Week 4 - 2026",
+     "replay": null,
+     "links": {
+      "page": {
+       "label": "This trade in Trade Network",
+       "url": "https://namkurd.github.io/SleeperTradeNodes/?season=2026&trade=1412110322529034240"
+      },
+      "row": {
+       "label": "This trade in Trade Network",
+       "url": "https://namkurd.github.io/SleeperTradeNodes/?season=2026&trade=1412110322529034240"
+      },
+      "sheet": {
+       "label": "All 2026 trades · Trade Network",
+       "url": "https://namkurd.github.io/SleeperTradeNodes/?season=2026"
+      }
+     },
+     "detail": {
+      "kind": "trade",
+      "title": "Trade · Week 4, 2026",
+      "blocks": [
+       {
+        "head": "Ben",
+        "chip": null,
+        "rows": [
+         [
+          "Got",
+          "RB Bhayshul Tuten (19.9)"
+         ],
+         [
+          "Gave",
+          "WR Matthew Golden (12.8), RB Rhamondre Stevenson (6.5)"
+         ],
+         [
+          "Value in / out",
+          "19.9 / 19.3"
+         ],
+         [
+          "PAR since",
+          "-125.8"
+         ]
+        ]
+       },
+       {
+        "head": "Alex",
+        "chip": "WON",
+        "rows": [
+         [
+          "Got",
+          "WR Matthew Golden (12.8), RB Rhamondre Stevenson (6.5)"
+         ],
+         [
+          "Gave",
+          "RB Bhayshul Tuten (19.9)"
+         ],
+         [
+          "Value in / out",
+          "19.3 / 19.9"
+         ],
+         [
+          "PAR since",
+          "+86.0"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
      "value": "+82.0 PAR",
      "holder": "Steven over Alex",
      "when": "Week 3 - 2023",
@@ -90163,76 +90223,6 @@
          [
           "PAR since",
           "+82.0"
-         ]
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "+80.7 PAR",
-     "holder": "Alex over Ben",
-     "when": "Week 4 - 2026",
-     "replay": null,
-     "links": {
-      "page": {
-       "label": "This trade in Trade Network",
-       "url": "https://namkurd.github.io/SleeperTradeNodes/?season=2026&trade=1412110322529034240"
-      },
-      "row": {
-       "label": "This trade in Trade Network",
-       "url": "https://namkurd.github.io/SleeperTradeNodes/?season=2026&trade=1412110322529034240"
-      },
-      "sheet": {
-       "label": "All 2026 trades · Trade Network",
-       "url": "https://namkurd.github.io/SleeperTradeNodes/?season=2026"
-      }
-     },
-     "detail": {
-      "kind": "trade",
-      "title": "Trade · Week 4, 2026",
-      "blocks": [
-       {
-        "head": "Ben",
-        "chip": null,
-        "rows": [
-         [
-          "Got",
-          "RB Bhayshul Tuten (19.9)"
-         ],
-         [
-          "Gave",
-          "WR Matthew Golden (12.8), RB Rhamondre Stevenson (6.5)"
-         ],
-         [
-          "Value in / out",
-          "19.9 / 19.3"
-         ],
-         [
-          "PAR since",
-          "-120.3"
-         ]
-        ]
-       },
-       {
-        "head": "Alex",
-        "chip": "WON",
-        "rows": [
-         [
-          "Got",
-          "WR Matthew Golden (12.8), RB Rhamondre Stevenson (6.5)"
-         ],
-         [
-          "Gave",
-          "RB Bhayshul Tuten (19.9)"
-         ],
-         [
-          "Value in / out",
-          "19.3 / 19.9"
-         ],
-         [
-          "PAR since",
-          "+80.7"
          ]
         ]
        }
@@ -90943,7 +90933,7 @@
      }
     },
     {
-     "value": "-120.3 PAR",
+     "value": "-125.8 PAR",
      "holder": "Ben (vs Alex)",
      "when": "Week 4 - 2026",
      "replay": null,
@@ -90983,7 +90973,7 @@
          ],
          [
           "PAR since",
-          "-120.3"
+          "-125.8"
          ]
         ]
        },
@@ -91005,7 +90995,7 @@
          ],
          [
           "PAR since",
-          "+80.7"
+          "+86.0"
          ]
         ]
        }
@@ -91153,7 +91143,7 @@
      }
     },
     {
-     "value": "-77.9 PAR",
+     "value": "-78.6 PAR",
      "holder": "Steven (vs Jake)",
      "when": "Week 10 - 2026",
      "replay": null,
@@ -91215,7 +91205,7 @@
          ],
          [
           "PAR since",
-          "-77.9"
+          "-78.6"
          ]
         ]
        }
@@ -91573,69 +91563,69 @@
      }
     },
     {
-     "value": "-56.3 PAR",
-     "holder": "Haan (vs Ben)",
-     "when": "Week 8 - 2025",
+     "value": "-56.5 PAR",
+     "holder": "Ankit (vs Alex)",
+     "when": "Week 8 - 2026",
      "replay": null,
      "links": {
       "page": {
        "label": "This trade in Trade Network",
-       "url": "https://namkurd.github.io/SleeperTradeNodes/?season=2025&trade=1287076608443682816"
+       "url": "https://namkurd.github.io/SleeperTradeNodes/?season=2026&trade=1422256513308708864"
       },
       "row": {
        "label": "This trade in Trade Network",
-       "url": "https://namkurd.github.io/SleeperTradeNodes/?season=2025&trade=1287076608443682816"
+       "url": "https://namkurd.github.io/SleeperTradeNodes/?season=2026&trade=1422256513308708864"
       },
       "sheet": {
-       "label": "All 2025 trades · Trade Network",
-       "url": "https://namkurd.github.io/SleeperTradeNodes/?season=2025"
+       "label": "All 2026 trades · Trade Network",
+       "url": "https://namkurd.github.io/SleeperTradeNodes/?season=2026"
       }
      },
      "detail": {
       "kind": "trade",
-      "title": "Trade · Week 8, 2025",
+      "title": "Trade · Week 8, 2026",
       "blocks": [
        {
-        "head": "Ben",
+        "head": "Alex",
         "chip": "WON",
         "rows": [
          [
           "Got",
-          "WR Courtland Sutton (39.3), QB Bo Nix (25.0)"
+          "WR Carnell Tate (11.2), TE Dallas Goedert (7.3)"
          ],
          [
           "Gave",
-          "WR Justin Jefferson (50.0), QB Spencer Rattler (12.5)"
+          "WR Malik Washington (2.8), QB Malik Willis (6.3)"
          ],
          [
           "Value in / out",
-          "64.3 / 62.5"
+          "18.5 / 9.1"
          ],
          [
           "PAR since",
-          "+50.0"
+          "+40.7"
          ]
         ]
        },
        {
-        "head": "Haan",
+        "head": "Ankit",
         "chip": null,
         "rows": [
          [
           "Got",
-          "WR Justin Jefferson (50.0), QB Spencer Rattler (12.5)"
+          "WR Malik Washington (2.8), QB Malik Willis (6.3)"
          ],
          [
           "Gave",
-          "WR Courtland Sutton (39.3), QB Bo Nix (25.0)"
+          "WR Carnell Tate (11.2), TE Dallas Goedert (7.3)"
          ],
          [
           "Value in / out",
-          "62.5 / 64.3"
+          "9.1 / 18.5"
          ],
          [
           "PAR since",
-          "-56.3"
+          "-56.5"
          ]
         ]
        }
@@ -91711,8 +91701,8 @@
    "by_season": [
     {
      "s": 2026,
-     "n": -120.3,
-     "value": "-120.3 PAR",
+     "n": -125.8,
+     "value": "-125.8 PAR",
      "holder": "Ben (vs Alex)",
      "holders": [
       "Ben"
@@ -91754,7 +91744,7 @@
          ],
          [
           "PAR since",
-          "-120.3"
+          "-125.8"
          ]
         ]
        },
@@ -91776,7 +91766,7 @@
          ],
          [
           "PAR since",
-          "+80.7"
+          "+86.0"
          ]
         ]
        }
@@ -93039,7 +93029,7 @@
          ],
          [
           "PAR since",
-          "+42.0"
+          "+41.3"
          ]
         ]
        }
@@ -94162,7 +94152,7 @@
          ],
          [
           "PAR since",
-          "-77.9"
+          "-78.6"
          ]
         ]
        }
@@ -94304,7 +94294,7 @@
          ],
          [
           "PAR since",
-          "-77.9"
+          "-78.6"
          ]
         ]
        }
@@ -97303,7 +97293,7 @@
      }
     },
     {
-     "value": "+209.4 PAR",
+     "value": "+206.3 PAR",
      "holder": "Steven",
      "when": "15 trades, 2021-",
      "replay": null,
@@ -97367,23 +97357,7 @@
      }
     },
     {
-     "value": "-33.0 PAR",
-     "holder": "Ankit",
-     "when": "21 trades, 2021-",
-     "replay": null,
-     "links": {
-      "page": {
-       "label": "Ankit's trades · Trade Network",
-       "url": "https://namkurd.github.io/SleeperTradeNodes/?manager=Ankit"
-      },
-      "row": {
-       "label": "Ankit's trades · Trade Network",
-       "url": "https://namkurd.github.io/SleeperTradeNodes/?manager=Ankit"
-      }
-     }
-    },
-    {
-     "value": "-43.0 PAR",
+     "value": "-26.6 PAR",
      "holder": "Alex",
      "when": "23 trades, 2021-",
      "replay": null,
@@ -97399,7 +97373,23 @@
      }
     },
     {
-     "value": "-191.1 PAR",
+     "value": "-27.8 PAR",
+     "holder": "Ankit",
+     "when": "21 trades, 2021-",
+     "replay": null,
+     "links": {
+      "page": {
+       "label": "Ankit's trades · Trade Network",
+       "url": "https://namkurd.github.io/SleeperTradeNodes/?manager=Ankit"
+      },
+      "row": {
+       "label": "Ankit's trades · Trade Network",
+       "url": "https://namkurd.github.io/SleeperTradeNodes/?manager=Ankit"
+      }
+     }
+    },
+    {
+     "value": "-196.6 PAR",
      "holder": "Ben",
      "when": "17 trades, 2021-",
      "replay": null,
@@ -98229,13 +98219,13 @@
      [
       2026,
       "Ben",
-      -120.3,
+      -125.8,
       1
      ],
      [
       2026,
       "Alex",
-      80.7,
+      86.0,
       1
      ],
      [
@@ -98295,7 +98285,7 @@
      [
       2026,
       "Ankit",
-      -53.9,
+      -56.5,
       1
      ],
      [
@@ -98307,7 +98297,7 @@
      [
       2026,
       "Steven",
-      -77.9,
+      -78.6,
       1
      ],
      [
@@ -98319,7 +98309,7 @@
      [
       2026,
       "Ankit",
-      55.9,
+      64.4,
       1
      ],
      [
@@ -98331,7 +98321,7 @@
      [
       2026,
       "Ankit",
-      42.0,
+      41.3,
       1
      ],
      [
@@ -98343,19 +98333,19 @@
      [
       2026,
       "Steven",
-      30.2,
+      27.8,
       1
      ],
      [
       2026,
       "Alex",
-      -10.6,
+      0.5,
       1
      ],
      [
       2026,
       "Stephanie",
-      9.0,
+      2.1,
       1
      ]
     ]
@@ -98368,8 +98358,8 @@
    "source": "computed",
    "metric": "trader_worst",
    "direction": "min",
-   "value": "-191.1 PAR",
-   "value_num": -191.1,
+   "value": "-196.6 PAR",
+   "value_num": -196.6,
    "when": "17 trades, 2021-",
    "holder": "Ben",
    "holders": [
@@ -98381,12 +98371,12 @@
    "evidence": [],
    "replay": null,
    "previous": {
-    "value": "-186.1 PAR",
+    "value": "-191.1 PAR",
     "holder": "Ben",
     "when": "17 trades, 2021-",
     "team": "No Endz No Winz",
     "evidence": [],
-    "replaced_on": "2026-12-23",
+    "replaced_on": "2026-12-29",
     "replaced_by": "Ben"
    },
    "ties": [],
@@ -98397,10 +98387,10 @@
    "needs_definition": null,
    "engine_gap": null,
    "definition": "Total PAR lost across every trade a manager has made (at least 3 trades). Counts trades since 2021 (the first Sleeper season).",
-   "updated": "2026-12-23",
+   "updated": "2026-12-29",
    "leaderboard": [
     {
-     "value": "-191.1 PAR",
+     "value": "-196.6 PAR",
      "holder": "Ben",
      "when": "17 trades, 2021-",
      "replay": null,
@@ -98416,23 +98406,7 @@
      }
     },
     {
-     "value": "-43.0 PAR",
-     "holder": "Alex",
-     "when": "23 trades, 2021-",
-     "replay": null,
-     "links": {
-      "page": {
-       "label": "Alex's trades · Trade Network",
-       "url": "https://namkurd.github.io/SleeperTradeNodes/?manager=Alex"
-      },
-      "row": {
-       "label": "Alex's trades · Trade Network",
-       "url": "https://namkurd.github.io/SleeperTradeNodes/?manager=Alex"
-      }
-     }
-    },
-    {
-     "value": "-33.0 PAR",
+     "value": "-27.8 PAR",
      "holder": "Ankit",
      "when": "21 trades, 2021-",
      "replay": null,
@@ -98444,6 +98418,22 @@
       "row": {
        "label": "Ankit's trades · Trade Network",
        "url": "https://namkurd.github.io/SleeperTradeNodes/?manager=Ankit"
+      }
+     }
+    },
+    {
+     "value": "-26.6 PAR",
+     "holder": "Alex",
+     "when": "23 trades, 2021-",
+     "replay": null,
+     "links": {
+      "page": {
+       "label": "Alex's trades · Trade Network",
+       "url": "https://namkurd.github.io/SleeperTradeNodes/?manager=Alex"
+      },
+      "row": {
+       "label": "Alex's trades · Trade Network",
+       "url": "https://namkurd.github.io/SleeperTradeNodes/?manager=Alex"
       }
      }
     },
@@ -98496,7 +98486,7 @@
      }
     },
     {
-     "value": "+209.4 PAR",
+     "value": "+206.3 PAR",
      "holder": "Steven",
      "when": "15 trades, 2021-",
      "replay": null,
@@ -99358,13 +99348,13 @@
      [
       2026,
       "Ben",
-      -120.3,
+      -125.8,
       1
      ],
      [
       2026,
       "Alex",
-      80.7,
+      86.0,
       1
      ],
      [
@@ -99424,7 +99414,7 @@
      [
       2026,
       "Ankit",
-      -53.9,
+      -56.5,
       1
      ],
      [
@@ -99436,7 +99426,7 @@
      [
       2026,
       "Steven",
-      -77.9,
+      -78.6,
       1
      ],
      [
@@ -99448,7 +99438,7 @@
      [
       2026,
       "Ankit",
-      55.9,
+      64.4,
       1
      ],
      [
@@ -99460,7 +99450,7 @@
      [
       2026,
       "Ankit",
-      42.0,
+      41.3,
       1
      ],
      [
@@ -99472,19 +99462,19 @@
      [
       2026,
       "Steven",
-      30.2,
+      27.8,
       1
      ],
      [
       2026,
       "Alex",
-      -10.6,
+      0.5,
       1
      ],
      [
       2026,
       "Stephanie",
-      9.0,
+      2.1,
       1
      ]
     ]
@@ -104598,7 +104588,7 @@
      }
     },
     {
-     "value": "+101.1 PAR",
+     "value": "+107.5 PAR",
      "holder": "Ryan — Kirk Cousins",
      "when": "Week 2 - 2026",
      "replay": null,
@@ -104634,11 +104624,11 @@
          ],
          [
           "Points above replacement",
-          "+101.1 started · +118.2 rostered"
+          "+107.5 started · +124.5 rostered"
          ],
          [
           "Weeks started / benched",
-          "12 / 1"
+          "13 / 1"
          ],
          [
           "Outcome",
@@ -104650,7 +104640,7 @@
      }
     },
     {
-     "value": "+89.4 PAR",
+     "value": "+90.9 PAR",
      "holder": "Ben — Jonah Coleman",
      "when": "Week 2 - 2026",
      "replay": null,
@@ -104686,11 +104676,63 @@
          ],
          [
           "Points above replacement",
-          "+89.4 started · +60.3 rostered"
+          "+90.9 started · +61.8 rostered"
          ],
          [
           "Weeks started / benched",
-          "7 / 6"
+          "8 / 6"
+         ],
+         [
+          "Outcome",
+          "Kept"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "+85.0 PAR",
+     "holder": "Jake — Braelon Allen",
+     "when": "Week 3 - 2026",
+     "replay": null,
+     "links": {
+      "page": {
+       "label": "This pickup in FAB Management",
+       "url": "https://namkurd.github.io/FAB-Management/?season=2026&pickup=2026.3.11576"
+      },
+      "row": {
+       "label": "This pickup in FAB Management",
+       "url": "https://namkurd.github.io/FAB-Management/?season=2026&pickup=2026.3.11576"
+      },
+      "sheet": {
+       "label": "All 2026 FAB pickups · FAB Management",
+       "url": "https://namkurd.github.io/FAB-Management/?season=2026"
+      }
+     },
+     "detail": {
+      "kind": "pickup",
+      "title": "Pickup · Week 3, 2026",
+      "blocks": [
+       {
+        "head": "Jake",
+        "chip": null,
+        "rows": [
+         [
+          "Pickup",
+          "Braelon Allen (RB)"
+         ],
+         [
+          "Winning bid",
+          "$150"
+         ],
+         [
+          "Points above replacement",
+          "+85.0 started · +88.8 rostered"
+         ],
+         [
+          "Weeks started / benched",
+          "9 / 4"
          ],
          [
           "Outcome",
@@ -104847,58 +104889,6 @@
          [
           "Weeks started / benched",
           "8 / 3"
-         ],
-         [
-          "Outcome",
-          "Kept"
-         ]
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "+70.2 PAR",
-     "holder": "Jake — Braelon Allen",
-     "when": "Week 3 - 2026",
-     "replay": null,
-     "links": {
-      "page": {
-       "label": "This pickup in FAB Management",
-       "url": "https://namkurd.github.io/FAB-Management/?season=2026&pickup=2026.3.11576"
-      },
-      "row": {
-       "label": "This pickup in FAB Management",
-       "url": "https://namkurd.github.io/FAB-Management/?season=2026&pickup=2026.3.11576"
-      },
-      "sheet": {
-       "label": "All 2026 FAB pickups · FAB Management",
-       "url": "https://namkurd.github.io/FAB-Management/?season=2026"
-      }
-     },
-     "detail": {
-      "kind": "pickup",
-      "title": "Pickup · Week 3, 2026",
-      "blocks": [
-       {
-        "head": "Jake",
-        "chip": null,
-        "rows": [
-         [
-          "Pickup",
-          "Braelon Allen (RB)"
-         ],
-         [
-          "Winning bid",
-          "$150"
-         ],
-         [
-          "Points above replacement",
-          "+70.2 started · +74.0 rostered"
-         ],
-         [
-          "Weeks started / benched",
-          "8 / 4"
          ],
          [
           "Outcome",
@@ -105116,8 +105106,8 @@
    "by_season": [
     {
      "s": 2026,
-     "n": 101.1,
-     "value": "+101.1 PAR",
+     "n": 107.5,
+     "value": "+107.5 PAR",
      "holder": "Ryan — Kirk Cousins",
      "holders": [
       "Ryan"
@@ -105155,11 +105145,11 @@
          ],
          [
           "Points above replacement",
-          "+101.1 started · +118.2 rostered"
+          "+107.5 started · +124.5 rostered"
          ],
          [
           "Weeks started / benched",
-          "12 / 1"
+          "13 / 1"
          ],
          [
           "Outcome",
@@ -105539,11 +105529,11 @@
          ],
          [
           "Points above replacement",
-          "+62.1 started · +75.7 rostered"
+          "+62.1 started · +75.9 rostered"
          ],
          [
           "Weeks started / benched",
-          "4 / 11"
+          "4 / 12"
          ],
          [
           "Outcome",
@@ -106112,11 +106102,11 @@
          ],
          [
           "Points above replacement",
-          "+62.1 started · +75.7 rostered"
+          "+62.1 started · +75.9 rostered"
          ],
          [
           "Weeks started / benched",
-          "4 / 11"
+          "4 / 12"
          ],
          [
           "Outcome",
@@ -106600,11 +106590,11 @@
          ],
          [
           "Points above replacement",
-          "+70.2 started · +74.0 rostered"
+          "+85.0 started · +88.8 rostered"
          ],
          [
           "Weeks started / benched",
-          "8 / 4"
+          "9 / 4"
          ],
          [
           "Outcome",
@@ -107069,11 +107059,11 @@
          ],
          [
           "Points above replacement",
-          "+70.2 started · +74.0 rostered"
+          "+85.0 started · +88.8 rostered"
          ],
          [
           "Weeks started / benched",
-          "8 / 4"
+          "9 / 4"
          ],
          [
           "Outcome",
@@ -108374,6 +108364,58 @@
      }
     },
     {
+     "value": "5.12 PAR per $",
+     "holder": "Ryan — Kirk Cousins",
+     "when": "Week 2 - 2026",
+     "replay": null,
+     "links": {
+      "page": {
+       "label": "This pickup in FAB Management",
+       "url": "https://namkurd.github.io/FAB-Management/?season=2026&pickup=2026.2.1166"
+      },
+      "row": {
+       "label": "This pickup in FAB Management",
+       "url": "https://namkurd.github.io/FAB-Management/?season=2026&pickup=2026.2.1166"
+      },
+      "sheet": {
+       "label": "All 2026 FAB pickups · FAB Management",
+       "url": "https://namkurd.github.io/FAB-Management/?season=2026"
+      }
+     },
+     "detail": {
+      "kind": "pickup",
+      "title": "Pickup · Week 2, 2026",
+      "blocks": [
+       {
+        "head": "Ryan",
+        "chip": null,
+        "rows": [
+         [
+          "Pickup",
+          "Kirk Cousins (QB)"
+         ],
+         [
+          "Winning bid",
+          "$21"
+         ],
+         [
+          "Points above replacement",
+          "+107.5 started · +124.5 rostered"
+         ],
+         [
+          "Weeks started / benched",
+          "13 / 1"
+         ],
+         [
+          "Outcome",
+          "Kept"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
      "value": "4.93 PAR per $",
      "holder": "Aidan — Seattle Seahawks",
      "when": "Week 6 - 2025",
@@ -108415,58 +108457,6 @@
          [
           "Weeks started / benched",
           "8 / 3"
-         ],
-         [
-          "Outcome",
-          "Kept"
-         ]
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "4.81 PAR per $",
-     "holder": "Ryan — Kirk Cousins",
-     "when": "Week 2 - 2026",
-     "replay": null,
-     "links": {
-      "page": {
-       "label": "This pickup in FAB Management",
-       "url": "https://namkurd.github.io/FAB-Management/?season=2026&pickup=2026.2.1166"
-      },
-      "row": {
-       "label": "This pickup in FAB Management",
-       "url": "https://namkurd.github.io/FAB-Management/?season=2026&pickup=2026.2.1166"
-      },
-      "sheet": {
-       "label": "All 2026 FAB pickups · FAB Management",
-       "url": "https://namkurd.github.io/FAB-Management/?season=2026"
-      }
-     },
-     "detail": {
-      "kind": "pickup",
-      "title": "Pickup · Week 2, 2026",
-      "blocks": [
-       {
-        "head": "Ryan",
-        "chip": null,
-        "rows": [
-         [
-          "Pickup",
-          "Kirk Cousins (QB)"
-         ],
-         [
-          "Winning bid",
-          "$21"
-         ],
-         [
-          "Points above replacement",
-          "+101.1 started · +118.2 rostered"
-         ],
-         [
-          "Weeks started / benched",
-          "12 / 1"
          ],
          [
           "Outcome",
@@ -108944,8 +108934,8 @@
    "by_season": [
     {
      "s": 2026,
-     "n": 4.81,
-     "value": "4.81 PAR per $",
+     "n": 5.12,
+     "value": "5.12 PAR per $",
      "holder": "Ryan — Kirk Cousins",
      "holders": [
       "Ryan"
@@ -108983,11 +108973,11 @@
          ],
          [
           "Points above replacement",
-          "+101.1 started · +118.2 rostered"
+          "+107.5 started · +124.5 rostered"
          ],
          [
           "Weeks started / benched",
-          "12 / 1"
+          "13 / 1"
          ],
          [
           "Outcome",
@@ -110849,19 +110839,27 @@
    "source": "computed",
    "metric": "fab_regret_drop",
    "direction": "max",
-   "value": "103.1 PAR",
-   "value_num": 103.1,
-   "when": "Week 4 - 2025",
-   "holder": "Alex — Matthew Stafford",
+   "value": "107.5 PAR",
+   "value_num": 107.5,
+   "when": "Week 1 - 2026",
+   "holder": "Jake — Kirk Cousins",
    "holders": [
-    "Alex"
+    "Jake"
    ],
    "league_level": false,
-   "team": "The Double Dippers",
+   "team": "12 Teams 1 Cup",
    "notes": [],
    "evidence": [],
    "replay": null,
-   "previous": null,
+   "previous": {
+    "value": "103.1 PAR",
+    "holder": "Alex — Matthew Stafford",
+    "when": "Week 4 - 2025",
+    "team": "The Double Dippers",
+    "evidence": [],
+    "replaced_on": "2026-12-29",
+    "replaced_by": "Jake — Kirk Cousins"
+   },
    "ties": [],
    "locked": false,
    "status": "active",
@@ -110870,8 +110868,28 @@
    "needs_definition": null,
    "engine_gap": null,
    "definition": "A dropped player who went on to produce the most PAR in another manager's lineup.",
-   "updated": "2026-11-02",
+   "updated": "2026-12-29",
    "leaderboard": [
+    {
+     "value": "107.5 PAR",
+     "holder": "Jake — Kirk Cousins",
+     "when": "Week 1 - 2026",
+     "replay": null,
+     "links": {
+      "page": {
+       "label": "Jake's FAB pickups in 2026 · FAB Management",
+       "url": "https://namkurd.github.io/FAB-Management/?season=2026&manager=Jake"
+      },
+      "row": {
+       "label": "Jake's FAB pickups in 2026 · FAB Management",
+       "url": "https://namkurd.github.io/FAB-Management/?season=2026&manager=Jake"
+      },
+      "sheet": {
+       "label": "All 2026 FAB pickups · FAB Management",
+       "url": "https://namkurd.github.io/FAB-Management/?season=2026"
+      }
+     }
+    },
     {
      "value": "103.1 PAR",
      "holder": "Alex — Matthew Stafford",
@@ -110890,46 +110908,26 @@
        "label": "All 2025 FAB pickups · FAB Management",
        "url": "https://namkurd.github.io/FAB-Management/?season=2025"
       }
-     }
-    },
-    {
-     "value": "101.1 PAR",
-     "holder": "Jake — Kirk Cousins",
-     "when": "Week 1 - 2026",
-     "replay": null,
-     "links": {
-      "page": {
-       "label": "Jake's FAB pickups in 2026 · FAB Management",
-       "url": "https://namkurd.github.io/FAB-Management/?season=2026&manager=Jake"
-      },
-      "row": {
-       "label": "Jake's FAB pickups in 2026 · FAB Management",
-       "url": "https://namkurd.github.io/FAB-Management/?season=2026&manager=Jake"
-      },
-      "sheet": {
-       "label": "All 2026 FAB pickups · FAB Management",
-       "url": "https://namkurd.github.io/FAB-Management/?season=2026"
-      }
      },
      "detail": {
       "kind": "drop",
-      "title": "Drop · Week 1, 2026",
+      "title": "Drop · Week 4, 2025",
       "blocks": [
        {
-        "head": "Jake",
+        "head": "Alex",
         "chip": null,
         "rows": [
          [
           "Dropped",
-          "Kirk Cousins (QB)"
+          "Matthew Stafford (QB)"
          ],
          [
           "Started PAR for others after the drop",
-          "+101.1"
+          "+103.1"
          ],
          [
           "Picked up by",
-          "Ryan"
+          "Steven"
          ]
         ]
        }
@@ -111335,23 +111333,23 @@
    ],
    "detail": {
     "kind": "drop",
-    "title": "Drop · Week 4, 2025",
+    "title": "Drop · Week 1, 2026",
     "blocks": [
      {
-      "head": "Alex",
+      "head": "Jake",
       "chip": null,
       "rows": [
        [
         "Dropped",
-        "Matthew Stafford (QB)"
+        "Kirk Cousins (QB)"
        ],
        [
         "Started PAR for others after the drop",
-        "+103.1"
+        "+107.5"
        ],
        [
         "Picked up by",
-        "Steven"
+        "Ryan"
        ]
       ]
      }
@@ -111360,23 +111358,23 @@
    "verified": true,
    "links": {
     "page": {
-     "label": "Alex's FAB pickups in 2025 · FAB Management",
-     "url": "https://namkurd.github.io/FAB-Management/?season=2025&manager=Alex"
+     "label": "Jake's FAB pickups in 2026 · FAB Management",
+     "url": "https://namkurd.github.io/FAB-Management/?season=2026&manager=Jake"
     },
     "row": {
-     "label": "Alex's FAB pickups in 2025 · FAB Management",
-     "url": "https://namkurd.github.io/FAB-Management/?season=2025&manager=Alex"
+     "label": "Jake's FAB pickups in 2026 · FAB Management",
+     "url": "https://namkurd.github.io/FAB-Management/?season=2026&manager=Jake"
     },
     "sheet": {
-     "label": "All 2025 FAB pickups · FAB Management",
-     "url": "https://namkurd.github.io/FAB-Management/?season=2025"
+     "label": "All 2026 FAB pickups · FAB Management",
+     "url": "https://namkurd.github.io/FAB-Management/?season=2026"
     }
    },
    "by_season": [
     {
      "s": 2026,
-     "n": 101.1,
-     "value": "101.1 PAR",
+     "n": 107.5,
+     "value": "107.5 PAR",
      "holder": "Jake — Kirk Cousins",
      "holders": [
       "Jake"
@@ -111410,7 +111408,7 @@
          ],
          [
           "Started PAR for others after the drop",
-          "+101.1"
+          "+107.5"
          ],
          [
           "Picked up by",
@@ -129845,8 +129843,8 @@
    "source": "computed",
    "metric": "starts_qb",
    "direction": "max",
-   "value": "52 (4 yrs)",
-   "value_num": 52,
+   "value": "53 (4 yrs)",
+   "value_num": 53,
    "when": "2023–2026",
    "holder": "Joe — Love",
    "holders": [
@@ -129858,12 +129856,12 @@
    "evidence": [],
    "replay": null,
    "previous": {
-    "value": "51 (4 yrs)",
+    "value": "52 (4 yrs)",
     "holder": "Joe — Love",
     "when": "2023–2026",
     "team": "",
     "evidence": [],
-    "replaced_on": "2026-12-23",
+    "replaced_on": "2026-12-29",
     "replaced_by": "Joe — Love"
    },
    "ties": [],
@@ -129874,10 +129872,10 @@
    "needs_definition": null,
    "engine_gap": null,
    "definition": "The most times one manager has started the same quarterback, counting the seasons those starts span (since 2021, the first Sleeper season).",
-   "updated": "2026-12-23",
+   "updated": "2026-12-29",
    "leaderboard": [
     {
-     "value": "52 (4 yrs)",
+     "value": "53 (4 yrs)",
      "holder": "Joe — Love",
      "when": "2023–2026",
      "replay": null
@@ -129947,6 +129945,40 @@
      }
     },
     {
+     "value": "31 (3 yrs)",
+     "holder": "Haan — Prescott",
+     "when": "2022–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Dak Prescott · started by Haan",
+      "blocks": [
+       {
+        "head": "Haan",
+        "chip": null,
+        "rows": [
+         [
+          "2022",
+          "11 starts"
+         ],
+         [
+          "2024",
+          "7 starts"
+         ],
+         [
+          "2026",
+          "13 starts"
+         ],
+         [
+          "Total",
+          "31 starts over 3 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
      "value": "30 (2 yrs)",
      "holder": "Alex — Hurts",
      "when": "2022–2023",
@@ -129970,40 +130002,6 @@
          [
           "Total",
           "30 starts over 2 seasons"
-         ]
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "30 (3 yrs)",
-     "holder": "Haan — Prescott",
-     "when": "2022–2026",
-     "replay": null,
-     "detail": {
-      "kind": "facts",
-      "title": "Dak Prescott · started by Haan",
-      "blocks": [
-       {
-        "head": "Haan",
-        "chip": null,
-        "rows": [
-         [
-          "2022",
-          "11 starts"
-         ],
-         [
-          "2024",
-          "7 starts"
-         ],
-         [
-          "2026",
-          "12 starts"
-         ],
-         [
-          "Total",
-          "30 starts over 3 seasons"
          ]
         ]
        }
@@ -130226,11 +130224,11 @@
        ],
        [
         "2026",
-        "14 starts"
+        "15 starts"
        ],
        [
         "Total",
-        "52 starts over 4 seasons"
+        "53 starts over 4 seasons"
        ]
       ]
      }
@@ -130367,6 +130365,40 @@
      }
     },
     {
+     "value": "30 (3 yrs)",
+     "holder": "Steven — Etienne",
+     "when": "2022–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Travis Etienne Jr. · started by Steven",
+      "blocks": [
+       {
+        "head": "Steven",
+        "chip": null,
+        "rows": [
+         [
+          "2022",
+          "11 starts"
+         ],
+         [
+          "2023",
+          "16 starts"
+         ],
+         [
+          "2026",
+          "3 starts"
+         ],
+         [
+          "Total",
+          "30 starts over 3 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
      "value": "29 (2 yrs)",
      "holder": "Joe — Barkley",
      "when": "2023–2025",
@@ -130390,40 +130422,6 @@
          [
           "Total",
           "29 starts over 2 seasons"
-         ]
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "29 (3 yrs)",
-     "holder": "Steven — Etienne",
-     "when": "2022–2026",
-     "replay": null,
-     "detail": {
-      "kind": "facts",
-      "title": "Travis Etienne Jr. · started by Steven",
-      "blocks": [
-       {
-        "head": "Steven",
-        "chip": null,
-        "rows": [
-         [
-          "2022",
-          "11 starts"
-         ],
-         [
-          "2023",
-          "16 starts"
-         ],
-         [
-          "2026",
-          "2 starts"
-         ],
-         [
-          "Total",
-          "29 starts over 3 seasons"
          ]
         ]
        }
@@ -130491,6 +130489,36 @@
      }
     },
     {
+     "value": "26 (2 yrs)",
+     "holder": "Haan — Taylor",
+     "when": "2022–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Jonathan Taylor · started by Haan",
+      "blocks": [
+       {
+        "head": "Haan",
+        "chip": null,
+        "rows": [
+         [
+          "2022",
+          "11 starts"
+         ],
+         [
+          "2026",
+          "15 starts"
+         ],
+         [
+          "Total",
+          "26 starts over 2 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
      "value": "25 (2 yrs)",
      "holder": "Ben — Jacobs",
      "when": "2022–2023",
@@ -130510,36 +130538,6 @@
          [
           "2023",
           "13 starts"
-         ],
-         [
-          "Total",
-          "25 starts over 2 seasons"
-         ]
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "25 (2 yrs)",
-     "holder": "Haan — Taylor",
-     "when": "2022–2026",
-     "replay": null,
-     "detail": {
-      "kind": "facts",
-      "title": "Jonathan Taylor · started by Haan",
-      "blocks": [
-       {
-        "head": "Haan",
-        "chip": null,
-        "rows": [
-         [
-          "2022",
-          "11 starts"
-         ],
-         [
-          "2026",
-          "14 starts"
          ],
          [
           "Total",
@@ -130651,7 +130649,7 @@
      "replay": null
     },
     {
-     "value": "39 (3 yrs)",
+     "value": "40 (3 yrs)",
      "holder": "Haan — Samuel",
      "when": "2021–2026",
      "replay": null,
@@ -130673,11 +130671,11 @@
          ],
          [
           "2026",
-          "10 starts"
+          "11 starts"
          ],
          [
           "Total",
-          "39 starts over 3 seasons"
+          "40 starts over 3 seasons"
          ]
         ]
        }
@@ -130753,7 +130751,7 @@
      }
     },
     {
-     "value": "32 (3 yrs)",
+     "value": "33 (3 yrs)",
      "holder": "Haan — Jefferson",
      "when": "2023–2026",
      "replay": null,
@@ -130775,11 +130773,11 @@
          ],
          [
           "2026",
-          "13 starts"
+          "14 starts"
          ],
          [
           "Total",
-          "32 starts over 3 seasons"
+          "33 starts over 3 seasons"
          ]
         ]
        }
@@ -130911,6 +130909,36 @@
      }
     },
     {
+     "value": "29 (2 yrs)",
+     "holder": "Steven — Pickens",
+     "when": "2025–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "George Pickens · started by Steven",
+      "blocks": [
+       {
+        "head": "Steven",
+        "chip": null,
+        "rows": [
+         [
+          "2025",
+          "16 starts"
+         ],
+         [
+          "2026",
+          "13 starts"
+         ],
+         [
+          "Total",
+          "29 starts over 2 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
      "value": "28 (2 yrs)",
      "holder": "Ankit — Kupp",
      "when": "2021–2024",
@@ -130929,36 +130957,6 @@
          ],
          [
           "2024",
-          "12 starts"
-         ],
-         [
-          "Total",
-          "28 starts over 2 seasons"
-         ]
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "28 (2 yrs)",
-     "holder": "Steven — Pickens",
-     "when": "2025–2026",
-     "replay": null,
-     "detail": {
-      "kind": "facts",
-      "title": "George Pickens · started by Steven",
-      "blocks": [
-       {
-        "head": "Steven",
-        "chip": null,
-        "rows": [
-         [
-          "2025",
-          "16 starts"
-         ],
-         [
-          "2026",
           "12 starts"
          ],
          [
@@ -131015,8 +131013,8 @@
    "source": "computed",
    "metric": "starts_te",
    "direction": "max",
-   "value": "45 (3 yrs)",
-   "value_num": 45,
+   "value": "46 (3 yrs)",
+   "value_num": 46,
    "when": "2023–2026",
    "holder": "Ryan — Kelce",
    "holders": [
@@ -131028,12 +131026,12 @@
    "evidence": [],
    "replay": null,
    "previous": {
-    "value": "44 (3 yrs)",
+    "value": "45 (3 yrs)",
     "holder": "Ryan — Kelce",
     "when": "2023–2026",
     "team": "",
     "evidence": [],
-    "replaced_on": "2026-12-23",
+    "replaced_on": "2026-12-29",
     "replaced_by": "Ryan — Kelce"
    },
    "ties": [],
@@ -131044,10 +131042,10 @@
    "needs_definition": null,
    "engine_gap": null,
    "definition": "The most times one manager has started the same tight end, counting the seasons those starts span (since 2021, the first Sleeper season).",
-   "updated": "2026-12-23",
+   "updated": "2026-12-29",
    "leaderboard": [
     {
-     "value": "45 (3 yrs)",
+     "value": "46 (3 yrs)",
      "holder": "Ryan — Kelce",
      "when": "2023–2026",
      "replay": null
@@ -131207,6 +131205,36 @@
      }
     },
     {
+     "value": "17 (2 yrs)",
+     "holder": "Alex — LaPorta",
+     "when": "2025–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Sam LaPorta · started by Alex",
+      "blocks": [
+       {
+        "head": "Alex",
+        "chip": null,
+        "rows": [
+         [
+          "2025",
+          "4 starts"
+         ],
+         [
+          "2026",
+          "13 starts"
+         ],
+         [
+          "Total",
+          "17 starts over 2 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
      "value": "16 (1 yr)",
      "holder": "Ryan — Andrews",
      "when": "2021",
@@ -131313,32 +131341,6 @@
        }
       ]
      }
-    },
-    {
-     "value": "16 (1 yr)",
-     "holder": "Joe — Kittle",
-     "when": "2023",
-     "replay": null,
-     "detail": {
-      "kind": "facts",
-      "title": "George Kittle · started by Joe",
-      "blocks": [
-       {
-        "head": "Joe",
-        "chip": null,
-        "rows": [
-         [
-          "2023",
-          "16 starts"
-         ],
-         [
-          "Total",
-          "16 starts over 1 season"
-         ]
-        ]
-       }
-      ]
-     }
     }
    ],
    "by_season": [],
@@ -131360,11 +131362,11 @@
        ],
        [
         "2026",
-        "14 starts"
+        "15 starts"
        ],
        [
         "Total",
-        "45 starts over 3 seasons"
+        "46 starts over 3 seasons"
        ]
       ]
      }
@@ -131505,6 +131507,40 @@
      }
     },
     {
+     "value": "18 (3 yrs)",
+     "holder": "Aidan — Texans",
+     "when": "2024–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Houston Texans · started by Aidan",
+      "blocks": [
+       {
+        "head": "Aidan",
+        "chip": null,
+        "rows": [
+         [
+          "2024",
+          "1 starts"
+         ],
+         [
+          "2025",
+          "4 starts"
+         ],
+         [
+          "2026",
+          "13 starts"
+         ],
+         [
+          "Total",
+          "18 starts over 3 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
      "value": "17 (3 yrs)",
      "holder": "Joe — Broncos",
      "when": "2022–2025",
@@ -131562,40 +131598,6 @@
          [
           "2025",
           "3 starts"
-         ],
-         [
-          "Total",
-          "17 starts over 3 seasons"
-         ]
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "17 (3 yrs)",
-     "holder": "Aidan — Texans",
-     "when": "2024–2026",
-     "replay": null,
-     "detail": {
-      "kind": "facts",
-      "title": "Houston Texans · started by Aidan",
-      "blocks": [
-       {
-        "head": "Aidan",
-        "chip": null,
-        "rows": [
-         [
-          "2024",
-          "1 starts"
-         ],
-         [
-          "2025",
-          "4 starts"
-         ],
-         [
-          "2026",
-          "12 starts"
          ],
          [
           "Total",
@@ -131693,7 +131695,7 @@
      }
     },
     {
-     "value": "14 (2 yrs)",
+     "value": "15 (2 yrs)",
      "holder": "Christian — Bills",
      "when": "2025–2026",
      "replay": null,
@@ -131711,11 +131713,11 @@
          ],
          [
           "2026",
-          "7 starts"
+          "8 starts"
          ],
          [
           "Total",
-          "14 starts over 2 seasons"
+          "15 starts over 2 seasons"
          ]
         ]
        }
@@ -131883,6 +131885,36 @@
      }
     },
     {
+     "value": "18 (2 yrs)",
+     "holder": "Haan — Reichard",
+     "when": "2024–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Will Reichard · started by Haan",
+      "blocks": [
+       {
+        "head": "Haan",
+        "chip": null,
+        "rows": [
+         [
+          "2024",
+          "3 starts"
+         ],
+         [
+          "2026",
+          "15 starts"
+         ],
+         [
+          "Total",
+          "18 starts over 2 seasons"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
      "value": "17 (2 yrs)",
      "holder": "Ryan — Carlson",
      "when": "2021–2022",
@@ -131902,36 +131934,6 @@
          [
           "2022",
           "16 starts"
-         ],
-         [
-          "Total",
-          "17 starts over 2 seasons"
-         ]
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "17 (2 yrs)",
-     "holder": "Haan — Reichard",
-     "when": "2024–2026",
-     "replay": null,
-     "detail": {
-      "kind": "facts",
-      "title": "Will Reichard · started by Haan",
-      "blocks": [
-       {
-        "head": "Haan",
-        "chip": null,
-        "rows": [
-         [
-          "2024",
-          "3 starts"
-         ],
-         [
-          "2026",
-          "14 starts"
          ],
          [
           "Total",
@@ -132109,8 +132111,8 @@
    "source": "computed",
    "metric": "startpts_qb",
    "direction": "max",
-   "value": "3,039 pts (163 starts, 18.65/start)",
-   "value_num": 3039.2,
+   "value": "3,083 pts (165 starts, 18.68/start)",
+   "value_num": 3082.8,
    "when": "2021–2026",
    "holder": "Haan",
    "holders": [
@@ -132121,7 +132123,15 @@
    "notes": [],
    "evidence": [],
    "replay": null,
-   "previous": null,
+   "previous": {
+    "value": "3,039 pts (163 starts, 18.65/start)",
+    "holder": "Haan",
+    "when": "2021–2026",
+    "team": "",
+    "evidence": [],
+    "replaced_on": "2026-12-29",
+    "replaced_by": "Haan"
+   },
    "ties": [],
    "locked": false,
    "status": "active",
@@ -132130,16 +132140,16 @@
    "needs_definition": null,
    "engine_gap": null,
    "definition": "Career points scored by one manager's starting quarterbacks: every quarterback he has started, since 2021 (the first Sleeper season). Shows starts and points per start; the details view lists each season. At least 10 starts.",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "leaderboard": [
     {
-     "value": "3,039 pts (163 starts, 18.65/start)",
+     "value": "3,083 pts (165 starts, 18.68/start)",
      "holder": "Haan",
      "when": "2021–2026",
      "replay": null
     },
     {
-     "value": "2,944 pts (166 starts, 17.74/start)",
+     "value": "2,968 pts (168 starts, 17.66/start)",
      "holder": "Jake",
      "when": "2021–2026",
      "replay": null,
@@ -132173,11 +132183,11 @@
          ],
          [
           "2026",
-          "30 starts · 588.3 pts · 19.61/start"
+          "32 starts · 611.7 pts · 19.12/start"
          ],
          [
           "Career",
-          "166 starts · 2,944.1 pts · 17.74/start"
+          "168 starts · 2,967.5 pts · 17.66/start"
          ]
         ]
        }
@@ -132185,7 +132195,7 @@
      }
     },
     {
-     "value": "2,931 pts (165 starts, 17.76/start)",
+     "value": "2,967 pts (167 starts, 17.77/start)",
      "holder": "Joe",
      "when": "2021–2026",
      "replay": null,
@@ -132219,11 +132229,11 @@
          ],
          [
           "2026",
-          "29 starts · 524.3 pts · 18.08/start"
+          "31 starts · 560.3 pts · 18.08/start"
          ],
          [
           "Career",
-          "165 starts · 2,930.8 pts · 17.76/start"
+          "167 starts · 2,966.9 pts · 17.77/start"
          ]
         ]
        }
@@ -132231,7 +132241,7 @@
      }
     },
     {
-     "value": "2,770 pts (147 starts, 18.85/start)",
+     "value": "2,788 pts (149 starts, 18.71/start)",
      "holder": "Ben",
      "when": "2021–2026",
      "replay": null,
@@ -132265,11 +132275,11 @@
          ],
          [
           "2026",
-          "27 starts · 599.4 pts · 22.20/start"
+          "29 starts · 616.7 pts · 21.27/start"
          ],
          [
           "Career",
-          "147 starts · 2,770.3 pts · 18.85/start"
+          "149 starts · 2,787.7 pts · 18.71/start"
          ]
         ]
        }
@@ -132277,7 +132287,7 @@
      }
     },
     {
-     "value": "2,632 pts (156 starts, 16.87/start)",
+     "value": "2,646 pts (158 starts, 16.75/start)",
      "holder": "Aidan",
      "when": "2021–2026",
      "replay": null,
@@ -132311,11 +132321,11 @@
          ],
          [
           "2026",
-          "30 starts · 412.9 pts · 13.76/start"
+          "32 starts · 426.8 pts · 13.34/start"
          ],
          [
           "Career",
-          "156 starts · 2,632.1 pts · 16.87/start"
+          "158 starts · 2,646.0 pts · 16.75/start"
          ]
         ]
        }
@@ -132323,7 +132333,7 @@
      }
     },
     {
-     "value": "2,594 pts (150 starts, 17.29/start)",
+     "value": "2,613 pts (152 starts, 17.19/start)",
      "holder": "Steven",
      "when": "2021–2026",
      "replay": null,
@@ -132357,11 +132367,11 @@
          ],
          [
           "2026",
-          "22 starts · 316.7 pts · 14.40/start"
+          "24 starts · 336.2 pts · 14.01/start"
          ],
          [
           "Career",
-          "150 starts · 2,593.6 pts · 17.29/start"
+          "152 starts · 2,613.1 pts · 17.19/start"
          ]
         ]
        }
@@ -132369,7 +132379,7 @@
      }
     },
     {
-     "value": "2,546 pts (140 starts, 18.19/start)",
+     "value": "2,575 pts (142 starts, 18.13/start)",
      "holder": "Alex",
      "when": "2022–2026",
      "replay": null,
@@ -132399,11 +132409,11 @@
          ],
          [
           "2026",
-          "27 starts · 443.1 pts · 16.41/start"
+          "29 starts · 472.2 pts · 16.28/start"
          ],
          [
           "Career",
-          "140 starts · 2,546.1 pts · 18.19/start"
+          "142 starts · 2,575.1 pts · 18.13/start"
          ]
         ]
        }
@@ -132411,7 +132421,7 @@
      }
     },
     {
-     "value": "2,479 pts (150 starts, 16.53/start)",
+     "value": "2,507 pts (152 starts, 16.49/start)",
      "holder": "Ankit",
      "when": "2021–2026",
      "replay": null,
@@ -132445,11 +132455,11 @@
          ],
          [
           "2026",
-          "25 starts · 360.7 pts · 14.43/start"
+          "27 starts · 388.3 pts · 14.38/start"
          ],
          [
           "Career",
-          "150 starts · 2,479.4 pts · 16.53/start"
+          "152 starts · 2,507.0 pts · 16.49/start"
          ]
         ]
        }
@@ -132457,7 +132467,7 @@
      }
     },
     {
-     "value": "2,440 pts (153 starts, 15.95/start)",
+     "value": "2,469 pts (155 starts, 15.93/start)",
      "holder": "Ryan",
      "when": "2021–2026",
      "replay": null,
@@ -132491,11 +132501,11 @@
          ],
          [
           "2026",
-          "32 starts · 501.9 pts · 15.69/start"
+          "34 starts · 531.4 pts · 15.63/start"
          ],
          [
           "Career",
-          "153 starts · 2,439.8 pts · 15.95/start"
+          "155 starts · 2,469.3 pts · 15.93/start"
          ]
         ]
        }
@@ -132503,7 +132513,7 @@
      }
     },
     {
-     "value": "1,655 pts (92 starts, 17.99/start)",
+     "value": "1,688 pts (94 starts, 17.96/start)",
      "holder": "Christian",
      "when": "2024–2026",
      "replay": null,
@@ -132525,11 +132535,11 @@
          ],
          [
           "2026",
-          "27 starts · 403.4 pts · 14.94/start"
+          "29 starts · 436.2 pts · 15.04/start"
          ],
          [
           "Career",
-          "92 starts · 1,655.1 pts · 17.99/start"
+          "94 starts · 1,687.9 pts · 17.96/start"
          ]
         ]
        }
@@ -132568,11 +132578,11 @@
        ],
        [
         "2026",
-        "30 starts · 698.2 pts · 23.27/start"
+        "32 starts · 741.8 pts · 23.18/start"
        ],
        [
         "Career",
-        "163 starts · 3,039.2 pts · 18.65/start"
+        "165 starts · 3,082.8 pts · 18.68/start"
        ]
       ]
      }
@@ -132589,8 +132599,8 @@
    "source": "computed",
    "metric": "startpts_rb",
    "direction": "max",
-   "value": "4,197 pts (256 starts, 16.39/start)",
-   "value_num": 4196.9,
+   "value": "4,214 pts (258 starts, 16.33/start)",
+   "value_num": 4214.0,
    "when": "2021–2026",
    "holder": "Steven",
    "holders": [
@@ -132601,7 +132611,15 @@
    "notes": [],
    "evidence": [],
    "replay": null,
-   "previous": null,
+   "previous": {
+    "value": "4,197 pts (256 starts, 16.39/start)",
+    "holder": "Steven",
+    "when": "2021–2026",
+    "team": "",
+    "evidence": [],
+    "replaced_on": "2026-12-29",
+    "replaced_by": "Steven"
+   },
    "ties": [],
    "locked": false,
    "status": "active",
@@ -132610,16 +132628,16 @@
    "needs_definition": null,
    "engine_gap": null,
    "definition": "Career points scored by one manager's starting running backs: every running back he has started, since 2021 (the first Sleeper season). Shows starts and points per start; the details view lists each season. At least 10 starts.",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "leaderboard": [
     {
-     "value": "4,197 pts (256 starts, 16.39/start)",
+     "value": "4,214 pts (258 starts, 16.33/start)",
      "holder": "Steven",
      "when": "2021–2026",
      "replay": null
     },
     {
-     "value": "3,895 pts (238 starts, 16.36/start)",
+     "value": "3,920 pts (240 starts, 16.33/start)",
      "holder": "Ankit",
      "when": "2021–2026",
      "replay": null,
@@ -132653,11 +132671,11 @@
          ],
          [
           "2026",
-          "38 starts · 744.1 pts · 19.58/start"
+          "40 starts · 769.5 pts · 19.24/start"
          ],
          [
           "Career",
-          "238 starts · 3,894.6 pts · 16.36/start"
+          "240 starts · 3,920.0 pts · 16.33/start"
          ]
         ]
        }
@@ -132665,7 +132683,7 @@
      }
     },
     {
-     "value": "3,886 pts (265 starts, 14.67/start)",
+     "value": "3,913 pts (268 starts, 14.60/start)",
      "holder": "Aidan",
      "when": "2021–2026",
      "replay": null,
@@ -132699,11 +132717,11 @@
          ],
          [
           "2026",
-          "36 starts · 387.2 pts · 10.76/start"
+          "39 starts · 413.5 pts · 10.60/start"
          ],
          [
           "Career",
-          "265 starts · 3,886.3 pts · 14.67/start"
+          "268 starts · 3,912.6 pts · 14.60/start"
          ]
         ]
        }
@@ -132711,7 +132729,7 @@
      }
     },
     {
-     "value": "3,723 pts (246 starts, 15.13/start)",
+     "value": "3,745 pts (248 starts, 15.10/start)",
      "holder": "Ben",
      "when": "2021–2026",
      "replay": null,
@@ -132745,11 +132763,11 @@
          ],
          [
           "2026",
-          "29 starts · 463.3 pts · 15.97/start"
+          "31 starts · 485.5 pts · 15.66/start"
          ],
          [
           "Career",
-          "246 starts · 3,723.2 pts · 15.13/start"
+          "248 starts · 3,745.4 pts · 15.10/start"
          ]
         ]
        }
@@ -132757,7 +132775,7 @@
      }
     },
     {
-     "value": "3,711 pts (255 starts, 14.55/start)",
+     "value": "3,741 pts (258 starts, 14.50/start)",
      "holder": "Joe",
      "when": "2021–2026",
      "replay": null,
@@ -132791,11 +132809,11 @@
          ],
          [
           "2026",
-          "39 starts · 568.0 pts · 14.56/start"
+          "42 starts · 598.2 pts · 14.24/start"
          ],
          [
           "Career",
-          "255 starts · 3,710.9 pts · 14.55/start"
+          "258 starts · 3,741.1 pts · 14.50/start"
          ]
         ]
        }
@@ -132803,7 +132821,7 @@
      }
     },
     {
-     "value": "3,259 pts (226 starts, 14.42/start)",
+     "value": "3,315 pts (229 starts, 14.47/start)",
      "holder": "Haan",
      "when": "2021–2026",
      "replay": null,
@@ -132837,11 +132855,11 @@
          ],
          [
           "2026",
-          "33 starts · 681.1 pts · 20.64/start"
+          "36 starts · 736.7 pts · 20.46/start"
          ],
          [
           "Career",
-          "226 starts · 3,258.9 pts · 14.42/start"
+          "229 starts · 3,314.5 pts · 14.47/start"
          ]
         ]
        }
@@ -132849,7 +132867,7 @@
      }
     },
     {
-     "value": "3,245 pts (228 starts, 14.23/start)",
+     "value": "3,256 pts (230 starts, 14.16/start)",
      "holder": "Ryan",
      "when": "2021–2026",
      "replay": null,
@@ -132883,11 +132901,11 @@
          ],
          [
           "2026",
-          "31 starts · 397.7 pts · 12.83/start"
+          "33 starts · 408.4 pts · 12.38/start"
          ],
          [
           "Career",
-          "228 starts · 3,245.0 pts · 14.23/start"
+          "230 starts · 3,255.7 pts · 14.16/start"
          ]
         ]
        }
@@ -132895,7 +132913,7 @@
      }
     },
     {
-     "value": "2,915 pts (201 starts, 14.50/start)",
+     "value": "2,952 pts (203 starts, 14.54/start)",
      "holder": "Alex",
      "when": "2022–2026",
      "replay": null,
@@ -132925,11 +132943,11 @@
          ],
          [
           "2026",
-          "36 starts · 691.1 pts · 19.20/start"
+          "38 starts · 727.3 pts · 19.14/start"
          ],
          [
           "Career",
-          "201 starts · 2,915.4 pts · 14.50/start"
+          "203 starts · 2,951.6 pts · 14.54/start"
          ]
         ]
        }
@@ -132937,7 +132955,7 @@
      }
     },
     {
-     "value": "2,834 pts (217 starts, 13.06/start)",
+     "value": "2,865 pts (219 starts, 13.08/start)",
      "holder": "Jake",
      "when": "2021–2026",
      "replay": null,
@@ -132971,11 +132989,11 @@
          ],
          [
           "2026",
-          "30 starts · 530.9 pts · 17.70/start"
+          "32 starts · 561.3 pts · 17.54/start"
          ],
          [
           "Career",
-          "217 starts · 2,834.2 pts · 13.06/start"
+          "219 starts · 2,864.6 pts · 13.08/start"
          ]
         ]
        }
@@ -133048,11 +133066,11 @@
        ],
        [
         "2026",
-        "35 starts · 662.9 pts · 18.94/start"
+        "37 starts · 680.0 pts · 18.38/start"
        ],
        [
         "Career",
-        "256 starts · 4,196.9 pts · 16.39/start"
+        "258 starts · 4,214.0 pts · 16.33/start"
        ]
       ]
      }
@@ -133069,8 +133087,8 @@
    "source": "computed",
    "metric": "startpts_wr",
    "direction": "max",
-   "value": "4,583 pts (291 starts, 15.75/start)",
-   "value_num": 4582.5,
+   "value": "4,638 pts (294 starts, 15.77/start)",
+   "value_num": 4637.8,
    "when": "2021–2026",
    "holder": "Ben",
    "holders": [
@@ -133081,7 +133099,15 @@
    "notes": [],
    "evidence": [],
    "replay": null,
-   "previous": null,
+   "previous": {
+    "value": "4,583 pts (291 starts, 15.75/start)",
+    "holder": "Ben",
+    "when": "2021–2026",
+    "team": "",
+    "evidence": [],
+    "replaced_on": "2026-12-29",
+    "replaced_by": "Ben"
+   },
    "ties": [],
    "locked": false,
    "status": "active",
@@ -133090,16 +133116,16 @@
    "needs_definition": null,
    "engine_gap": null,
    "definition": "Career points scored by one manager's starting wide receivers: every wide receiver he has started, since 2021 (the first Sleeper season). Shows starts and points per start; the details view lists each season. At least 10 starts.",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "leaderboard": [
     {
-     "value": "4,583 pts (291 starts, 15.75/start)",
+     "value": "4,638 pts (294 starts, 15.77/start)",
      "holder": "Ben",
      "when": "2021–2026",
      "replay": null
     },
     {
-     "value": "4,452 pts (315 starts, 14.13/start)",
+     "value": "4,482 pts (316 starts, 14.18/start)",
      "holder": "Jake",
      "when": "2021–2026",
      "replay": null,
@@ -133133,11 +133159,11 @@
          ],
          [
           "2026",
-          "43 starts · 554.9 pts · 12.91/start"
+          "44 starts · 585.0 pts · 13.30/start"
          ],
          [
           "Career",
-          "315 starts · 4,451.6 pts · 14.13/start"
+          "316 starts · 4,481.7 pts · 14.18/start"
          ]
         ]
        }
@@ -133145,7 +133171,7 @@
      }
     },
     {
-     "value": "4,392 pts (312 starts, 14.08/start)",
+     "value": "4,411 pts (315 starts, 14.00/start)",
      "holder": "Ryan",
      "when": "2021–2026",
      "replay": null,
@@ -133179,11 +133205,11 @@
          ],
          [
           "2026",
-          "45 starts · 706.1 pts · 15.69/start"
+          "48 starts · 725.6 pts · 15.12/start"
          ],
          [
           "Career",
-          "312 starts · 4,392.0 pts · 14.08/start"
+          "315 starts · 4,411.5 pts · 14.00/start"
          ]
         ]
        }
@@ -133191,7 +133217,7 @@
      }
     },
     {
-     "value": "4,357 pts (301 starts, 14.47/start)",
+     "value": "4,405 pts (304 starts, 14.49/start)",
      "holder": "Ankit",
      "when": "2021–2026",
      "replay": null,
@@ -133225,11 +133251,11 @@
          ],
          [
           "2026",
-          "32 starts · 539.9 pts · 16.87/start"
+          "35 starts · 588.2 pts · 16.81/start"
          ],
          [
           "Career",
-          "301 starts · 4,356.7 pts · 14.47/start"
+          "304 starts · 4,405.0 pts · 14.49/start"
          ]
         ]
        }
@@ -133237,7 +133263,7 @@
      }
     },
     {
-     "value": "4,237 pts (300 starts, 14.12/start)",
+     "value": "4,251 pts (302 starts, 14.08/start)",
      "holder": "Haan",
      "when": "2021–2026",
      "replay": null,
@@ -133271,11 +133297,11 @@
          ],
          [
           "2026",
-          "38 starts · 537.9 pts · 14.15/start"
+          "40 starts · 551.8 pts · 13.79/start"
          ],
          [
           "Career",
-          "300 starts · 4,236.9 pts · 14.12/start"
+          "302 starts · 4,250.8 pts · 14.08/start"
          ]
         ]
        }
@@ -133283,7 +133309,7 @@
      }
     },
     {
-     "value": "3,987 pts (285 starts, 13.99/start)",
+     "value": "4,056 pts (288 starts, 14.08/start)",
      "holder": "Steven",
      "when": "2021–2026",
      "replay": null,
@@ -133317,11 +133343,11 @@
          ],
          [
           "2026",
-          "43 starts · 729.0 pts · 16.95/start"
+          "46 starts · 798.6 pts · 17.36/start"
          ],
          [
           "Career",
-          "285 starts · 3,986.5 pts · 13.99/start"
+          "288 starts · 4,056.1 pts · 14.08/start"
          ]
         ]
        }
@@ -133329,7 +133355,7 @@
      }
     },
     {
-     "value": "3,734 pts (279 starts, 13.38/start)",
+     "value": "3,754 pts (281 starts, 13.36/start)",
      "holder": "Joe",
      "when": "2021–2026",
      "replay": null,
@@ -133363,11 +133389,11 @@
          ],
          [
           "2026",
-          "37 starts · 446.0 pts · 12.05/start"
+          "39 starts · 466.3 pts · 11.96/start"
          ],
          [
           "Career",
-          "279 starts · 3,733.9 pts · 13.38/start"
+          "281 starts · 3,754.2 pts · 13.36/start"
          ]
         ]
        }
@@ -133375,7 +133401,7 @@
      }
     },
     {
-     "value": "3,693 pts (274 starts, 13.48/start)",
+     "value": "3,710 pts (276 starts, 13.44/start)",
      "holder": "Aidan",
      "when": "2021–2026",
      "replay": null,
@@ -133409,11 +133435,11 @@
          ],
          [
           "2026",
-          "35 starts · 452.4 pts · 12.93/start"
+          "37 starts · 469.4 pts · 12.69/start"
          ],
          [
           "Career",
-          "274 starts · 3,693.4 pts · 13.48/start"
+          "276 starts · 3,710.4 pts · 13.44/start"
          ]
         ]
        }
@@ -133421,7 +133447,7 @@
      }
     },
     {
-     "value": "3,544 pts (234 starts, 15.14/start)",
+     "value": "3,570 pts (237 starts, 15.06/start)",
      "holder": "Alex",
      "when": "2022–2026",
      "replay": null,
@@ -133451,11 +133477,11 @@
          ],
          [
           "2026",
-          "37 starts · 604.1 pts · 16.33/start"
+          "40 starts · 630.5 pts · 15.76/start"
          ],
          [
           "Career",
-          "234 starts · 3,543.7 pts · 15.14/start"
+          "237 starts · 3,570.1 pts · 15.06/start"
          ]
         ]
        }
@@ -133463,7 +133489,7 @@
      }
     },
     {
-     "value": "1,830 pts (138 starts, 13.26/start)",
+     "value": "1,852 pts (141 starts, 13.13/start)",
      "holder": "Christian",
      "when": "2024–2026",
      "replay": null,
@@ -133485,11 +133511,11 @@
          ],
          [
           "2026",
-          "40 starts · 579.3 pts · 14.48/start"
+          "43 starts · 601.1 pts · 13.98/start"
          ],
          [
           "Career",
-          "138 starts · 1,830.0 pts · 13.26/start"
+          "141 starts · 1,851.8 pts · 13.13/start"
          ]
         ]
        }
@@ -133528,11 +133554,11 @@
        ],
        [
         "2026",
-        "42 starts · 845.9 pts · 20.14/start"
+        "45 starts · 901.2 pts · 20.03/start"
        ],
        [
         "Career",
-        "291 starts · 4,582.5 pts · 15.75/start"
+        "294 starts · 4,637.8 pts · 15.77/start"
        ]
       ]
      }
@@ -133549,8 +133575,8 @@
    "source": "computed",
    "metric": "startpts_te",
    "direction": "max",
-   "value": "1,373 pts (110 starts, 12.48/start)",
-   "value_num": 1372.5,
+   "value": "1,386 pts (111 starts, 12.49/start)",
+   "value_num": 1386.0,
    "when": "2021–2026",
    "holder": "Ryan",
    "holders": [
@@ -133561,7 +133587,15 @@
    "notes": [],
    "evidence": [],
    "replay": null,
-   "previous": null,
+   "previous": {
+    "value": "1,373 pts (110 starts, 12.48/start)",
+    "holder": "Ryan",
+    "when": "2021–2026",
+    "team": "",
+    "evidence": [],
+    "replaced_on": "2026-12-29",
+    "replaced_by": "Ryan"
+   },
    "ties": [],
    "locked": false,
    "status": "active",
@@ -133570,16 +133604,16 @@
    "needs_definition": null,
    "engine_gap": null,
    "definition": "Career points scored by one manager's starting tight ends: every tight end he has started, since 2021 (the first Sleeper season). Shows starts and points per start; the details view lists each season. At least 10 starts.",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "leaderboard": [
     {
-     "value": "1,373 pts (110 starts, 12.48/start)",
+     "value": "1,386 pts (111 starts, 12.49/start)",
      "holder": "Ryan",
      "when": "2021–2026",
      "replay": null
     },
     {
-     "value": "1,338 pts (103 starts, 12.99/start)",
+     "value": "1,360 pts (104 starts, 13.08/start)",
      "holder": "Steven",
      "when": "2021–2026",
      "replay": null,
@@ -133613,11 +133647,11 @@
          ],
          [
           "2026",
-          "14 starts · 227.4 pts · 16.24/start"
+          "15 starts · 248.9 pts · 16.59/start"
          ],
          [
           "Career",
-          "103 starts · 1,338.3 pts · 12.99/start"
+          "104 starts · 1,359.8 pts · 13.08/start"
          ]
         ]
        }
@@ -133625,7 +133659,7 @@
      }
     },
     {
-     "value": "1,330 pts (100 starts, 13.30/start)",
+     "value": "1,335 pts (101 starts, 13.22/start)",
      "holder": "Joe",
      "when": "2021–2026",
      "replay": null,
@@ -133659,11 +133693,11 @@
          ],
          [
           "2026",
-          "15 starts · 253.2 pts · 16.88/start"
+          "16 starts · 258.4 pts · 16.15/start"
          ],
          [
           "Career",
-          "100 starts · 1,330.0 pts · 13.30/start"
+          "101 starts · 1,335.2 pts · 13.22/start"
          ]
         ]
        }
@@ -133671,7 +133705,7 @@
      }
     },
     {
-     "value": "1,232 pts (111 starts, 11.10/start)",
+     "value": "1,252 pts (112 starts, 11.18/start)",
      "holder": "Haan",
      "when": "2021–2026",
      "replay": null,
@@ -133705,11 +133739,11 @@
          ],
          [
           "2026",
-          "19 starts · 164.8 pts · 8.67/start"
+          "20 starts · 184.4 pts · 9.22/start"
          ],
          [
           "Career",
-          "111 starts · 1,232.2 pts · 11.10/start"
+          "112 starts · 1,251.8 pts · 11.18/start"
          ]
         ]
        }
@@ -133717,7 +133751,7 @@
      }
     },
     {
-     "value": "1,225 pts (108 starts, 11.35/start)",
+     "value": "1,248 pts (109 starts, 11.45/start)",
      "holder": "Ben",
      "when": "2021–2026",
      "replay": null,
@@ -133751,11 +133785,11 @@
          ],
          [
           "2026",
-          "14 starts · 135.3 pts · 9.66/start"
+          "15 starts · 158.1 pts · 10.54/start"
          ],
          [
           "Career",
-          "108 starts · 1,225.3 pts · 11.35/start"
+          "109 starts · 1,248.1 pts · 11.45/start"
          ]
         ]
        }
@@ -133763,7 +133797,7 @@
      }
     },
     {
-     "value": "1,201 pts (106 starts, 11.33/start)",
+     "value": "1,224 pts (107 starts, 11.44/start)",
      "holder": "Aidan",
      "when": "2021–2026",
      "replay": null,
@@ -133797,11 +133831,11 @@
          ],
          [
           "2026",
-          "20 starts · 309.4 pts · 15.47/start"
+          "21 starts · 333.0 pts · 15.86/start"
          ],
          [
           "Career",
-          "106 starts · 1,200.8 pts · 11.33/start"
+          "107 starts · 1,224.4 pts · 11.44/start"
          ]
         ]
        }
@@ -133809,7 +133843,7 @@
      }
     },
     {
-     "value": "1,085 pts (103 starts, 10.53/start)",
+     "value": "1,094 pts (106 starts, 10.32/start)",
      "holder": "Jake",
      "when": "2021–2026",
      "replay": null,
@@ -133843,11 +133877,11 @@
          ],
          [
           "2026",
-          "18 starts · 154.7 pts · 8.59/start"
+          "21 starts · 163.9 pts · 7.80/start"
          ],
          [
           "Career",
-          "103 starts · 1,084.9 pts · 10.53/start"
+          "106 starts · 1,094.1 pts · 10.32/start"
          ]
         ]
        }
@@ -133855,7 +133889,7 @@
      }
     },
     {
-     "value": "1,057 pts (103 starts, 10.26/start)",
+     "value": "1,062 pts (104 starts, 10.22/start)",
      "holder": "Ankit",
      "when": "2021–2026",
      "replay": null,
@@ -133889,11 +133923,11 @@
          ],
          [
           "2026",
-          "17 starts · 142.9 pts · 8.41/start"
+          "18 starts · 148.1 pts · 8.23/start"
          ],
          [
           "Career",
-          "103 starts · 1,057.3 pts · 10.26/start"
+          "104 starts · 1,062.5 pts · 10.22/start"
          ]
         ]
        }
@@ -133901,7 +133935,7 @@
      }
     },
     {
-     "value": "821 pts (83 starts, 9.89/start)",
+     "value": "827 pts (84 starts, 9.85/start)",
      "holder": "Alex",
      "when": "2022–2026",
      "replay": null,
@@ -133931,11 +133965,11 @@
          ],
          [
           "2026",
-          "14 starts · 149.4 pts · 10.67/start"
+          "15 starts · 155.9 pts · 10.39/start"
          ],
          [
           "Career",
-          "83 starts · 820.9 pts · 9.89/start"
+          "84 starts · 827.4 pts · 9.85/start"
          ]
         ]
        }
@@ -134008,11 +134042,11 @@
        ],
        [
         "2026",
-        "15 starts · 213.7 pts · 14.25/start"
+        "16 starts · 227.2 pts · 14.20/start"
        ],
        [
         "Career",
-        "110 starts · 1,372.5 pts · 12.48/start"
+        "111 starts · 1,386.0 pts · 12.49/start"
        ]
       ]
      }
@@ -134029,8 +134063,8 @@
    "source": "computed",
    "metric": "startpts_k",
    "direction": "max",
-   "value": "945 pts (100 starts, 9.45/start)",
-   "value_num": 944.6,
+   "value": "959 pts (101 starts, 9.49/start)",
+   "value_num": 958.7,
    "when": "2021–2026",
    "holder": "Jake",
    "holders": [
@@ -134041,7 +134075,15 @@
    "notes": [],
    "evidence": [],
    "replay": null,
-   "previous": null,
+   "previous": {
+    "value": "945 pts (100 starts, 9.45/start)",
+    "holder": "Jake",
+    "when": "2021–2026",
+    "team": "",
+    "evidence": [],
+    "replaced_on": "2026-12-29",
+    "replaced_by": "Jake"
+   },
    "ties": [],
    "locked": false,
    "status": "active",
@@ -134050,62 +134092,16 @@
    "needs_definition": null,
    "engine_gap": null,
    "definition": "Career points scored by one manager's starting kickers: every kicker he has started, since 2021 (the first Sleeper season). Shows starts and points per start; the details view lists each season. At least 10 starts.",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "leaderboard": [
     {
-     "value": "945 pts (100 starts, 9.45/start)",
+     "value": "959 pts (101 starts, 9.49/start)",
      "holder": "Jake",
      "when": "2021–2026",
      "replay": null
     },
     {
-     "value": "914 pts (100 starts, 9.14/start)",
-     "holder": "Ryan",
-     "when": "2021–2026",
-     "replay": null,
-     "detail": {
-      "kind": "facts",
-      "title": "Ryan · Kicker starts",
-      "blocks": [
-       {
-        "head": "Ryan",
-        "chip": null,
-        "rows": [
-         [
-          "2021",
-          "17 starts · 142.8 pts · 8.40/start"
-         ],
-         [
-          "2022",
-          "17 starts · 165.3 pts · 9.72/start"
-         ],
-         [
-          "2023",
-          "17 starts · 166.1 pts · 9.77/start"
-         ],
-         [
-          "2024",
-          "17 starts · 124.8 pts · 7.34/start"
-         ],
-         [
-          "2025",
-          "17 starts · 139.5 pts · 8.21/start"
-         ],
-         [
-          "2026",
-          "15 starts · 175.0 pts · 11.67/start"
-         ],
-         [
-          "Career",
-          "100 starts · 913.5 pts · 9.14/start"
-         ]
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "913 pts (99 starts, 9.22/start)",
+     "value": "925 pts (100 starts, 9.25/start)",
      "holder": "Ankit",
      "when": "2021–2026",
      "replay": null,
@@ -134139,11 +134135,11 @@
          ],
          [
           "2026",
-          "14 starts · 107.1 pts · 7.65/start"
+          "15 starts · 119.5 pts · 7.97/start"
          ],
          [
           "Career",
-          "99 starts · 913.0 pts · 9.22/start"
+          "100 starts · 925.4 pts · 9.25/start"
          ]
         ]
        }
@@ -134151,7 +134147,53 @@
      }
     },
     {
-     "value": "877 pts (100 starts, 8.77/start)",
+     "value": "918 pts (101 starts, 9.09/start)",
+     "holder": "Ryan",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Ryan · Kicker starts",
+      "blocks": [
+       {
+        "head": "Ryan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 142.8 pts · 8.40/start"
+         ],
+         [
+          "2022",
+          "17 starts · 165.3 pts · 9.72/start"
+         ],
+         [
+          "2023",
+          "17 starts · 166.1 pts · 9.77/start"
+         ],
+         [
+          "2024",
+          "17 starts · 124.8 pts · 7.34/start"
+         ],
+         [
+          "2025",
+          "17 starts · 139.5 pts · 8.21/start"
+         ],
+         [
+          "2026",
+          "16 starts · 179.2 pts · 11.20/start"
+         ],
+         [
+          "Career",
+          "101 starts · 917.7 pts · 9.09/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "896 pts (101 starts, 8.87/start)",
      "holder": "Joe",
      "when": "2021–2026",
      "replay": null,
@@ -134185,11 +134227,11 @@
          ],
          [
           "2026",
-          "15 starts · 169.2 pts · 11.28/start"
+          "16 starts · 188.1 pts · 11.76/start"
          ],
          [
           "Career",
-          "100 starts · 876.8 pts · 8.77/start"
+          "101 starts · 895.7 pts · 8.87/start"
          ]
         ]
        }
@@ -134197,7 +134239,7 @@
      }
     },
     {
-     "value": "871 pts (100 starts, 8.71/start)",
+     "value": "877 pts (101 starts, 8.68/start)",
      "holder": "Aidan",
      "when": "2021–2026",
      "replay": null,
@@ -134231,11 +134273,11 @@
          ],
          [
           "2026",
-          "15 starts · 123.4 pts · 8.23/start"
+          "16 starts · 129.7 pts · 8.11/start"
          ],
          [
           "Career",
-          "100 starts · 870.8 pts · 8.71/start"
+          "101 starts · 877.1 pts · 8.68/start"
          ]
         ]
        }
@@ -134243,7 +134285,7 @@
      }
     },
     {
-     "value": "843 pts (100 starts, 8.43/start)",
+     "value": "850 pts (101 starts, 8.41/start)",
      "holder": "Haan",
      "when": "2021–2026",
      "replay": null,
@@ -134277,11 +134319,11 @@
          ],
          [
           "2026",
-          "15 starts · 146.6 pts · 9.77/start"
+          "16 starts · 153.1 pts · 9.57/start"
          ],
          [
           "Career",
-          "100 starts · 843.2 pts · 8.43/start"
+          "101 starts · 849.7 pts · 8.41/start"
          ]
         ]
        }
@@ -134289,7 +134331,7 @@
      }
     },
     {
-     "value": "837 pts (99 starts, 8.45/start)",
+     "value": "841 pts (100 starts, 8.41/start)",
      "holder": "Steven",
      "when": "2021–2026",
      "replay": null,
@@ -134323,11 +134365,11 @@
          ],
          [
           "2026",
-          "14 starts · 130.3 pts · 9.31/start"
+          "15 starts · 135.0 pts · 9.00/start"
          ],
          [
           "Career",
-          "99 starts · 836.6 pts · 8.45/start"
+          "100 starts · 841.3 pts · 8.41/start"
          ]
         ]
        }
@@ -134335,7 +134377,7 @@
      }
     },
     {
-     "value": "793 pts (99 starts, 8.01/start)",
+     "value": "803 pts (100 starts, 8.03/start)",
      "holder": "Ben",
      "when": "2021–2026",
      "replay": null,
@@ -134369,11 +134411,11 @@
          ],
          [
           "2026",
-          "14 starts · 117.7 pts · 8.41/start"
+          "15 starts · 128.5 pts · 8.57/start"
          ],
          [
           "Career",
-          "99 starts · 792.6 pts · 8.01/start"
+          "100 starts · 803.4 pts · 8.03/start"
          ]
         ]
        }
@@ -134381,7 +134423,7 @@
      }
     },
     {
-     "value": "729 pts (82 starts, 8.88/start)",
+     "value": "733 pts (83 starts, 8.84/start)",
      "holder": "Alex",
      "when": "2022–2026",
      "replay": null,
@@ -134411,11 +134453,11 @@
          ],
          [
           "2026",
-          "14 starts · 107.3 pts · 7.66/start"
+          "15 starts · 112.1 pts · 7.47/start"
          ],
          [
           "Career",
-          "82 starts · 728.6 pts · 8.88/start"
+          "83 starts · 733.3 pts · 8.84/start"
          ]
         ]
        }
@@ -134423,7 +134465,7 @@
      }
     },
     {
-     "value": "511 pts (49 starts, 10.42/start)",
+     "value": "522 pts (50 starts, 10.43/start)",
      "holder": "Christian",
      "when": "2024–2026",
      "replay": null,
@@ -134445,11 +134487,11 @@
          ],
          [
           "2026",
-          "15 starts · 150.0 pts · 10.00/start"
+          "16 starts · 160.8 pts · 10.05/start"
          ],
          [
           "Career",
-          "49 starts · 510.8 pts · 10.42/start"
+          "50 starts · 521.5 pts · 10.43/start"
          ]
         ]
        }
@@ -134488,11 +134530,11 @@
        ],
        [
         "2026",
-        "15 starts · 172.3 pts · 11.48/start"
+        "16 starts · 186.4 pts · 11.65/start"
        ],
        [
         "Career",
-        "100 starts · 944.6 pts · 9.45/start"
+        "101 starts · 958.7 pts · 9.49/start"
        ]
       ]
      }
@@ -134509,8 +134551,8 @@
    "source": "computed",
    "metric": "startpts_def",
    "direction": "max",
-   "value": "976 pts (99 starts, 9.86/start)",
-   "value_num": 976.4,
+   "value": "991 pts (100 starts, 9.91/start)",
+   "value_num": 990.6,
    "when": "2021–2026",
    "holder": "Aidan",
    "holders": [
@@ -134521,7 +134563,15 @@
    "notes": [],
    "evidence": [],
    "replay": null,
-   "previous": null,
+   "previous": {
+    "value": "976 pts (99 starts, 9.86/start)",
+    "holder": "Aidan",
+    "when": "2021–2026",
+    "team": "",
+    "evidence": [],
+    "replaced_on": "2026-12-29",
+    "replaced_by": "Aidan"
+   },
    "ties": [],
    "locked": false,
    "status": "active",
@@ -134530,16 +134580,16 @@
    "needs_definition": null,
    "engine_gap": null,
    "definition": "Career points scored by one manager's starting defenses: every defense he has started, since 2021 (the first Sleeper season). Shows starts and points per start; the details view lists each season. At least 10 starts.",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "leaderboard": [
     {
-     "value": "976 pts (99 starts, 9.86/start)",
+     "value": "991 pts (100 starts, 9.91/start)",
      "holder": "Aidan",
      "when": "2021–2026",
      "replay": null
     },
     {
-     "value": "863 pts (99 starts, 8.72/start)",
+     "value": "880 pts (100 starts, 8.80/start)",
      "holder": "Ryan",
      "when": "2021–2026",
      "replay": null,
@@ -134573,11 +134623,11 @@
          ],
          [
           "2026",
-          "15 starts · 135.4 pts · 9.03/start"
+          "16 starts · 151.9 pts · 9.50/start"
          ],
          [
           "Career",
-          "99 starts · 863.1 pts · 8.72/start"
+          "100 starts · 879.6 pts · 8.80/start"
          ]
         ]
        }
@@ -134585,7 +134635,7 @@
      }
     },
     {
-     "value": "863 pts (100 starts, 8.63/start)",
+     "value": "872 pts (101 starts, 8.63/start)",
      "holder": "Joe",
      "when": "2021–2026",
      "replay": null,
@@ -134619,11 +134669,11 @@
          ],
          [
           "2026",
-          "15 starts · 142.0 pts · 9.47/start"
+          "16 starts · 150.9 pts · 9.43/start"
          ],
          [
           "Career",
-          "100 starts · 862.8 pts · 8.63/start"
+          "101 starts · 871.6 pts · 8.63/start"
          ]
         ]
        }
@@ -134631,7 +134681,7 @@
      }
     },
     {
-     "value": "850 pts (100 starts, 8.50/start)",
+     "value": "858 pts (101 starts, 8.49/start)",
      "holder": "Haan",
      "when": "2021–2026",
      "replay": null,
@@ -134665,11 +134715,11 @@
          ],
          [
           "2026",
-          "15 starts · 133.0 pts · 8.86/start"
+          "16 starts · 141.2 pts · 8.83/start"
          ],
          [
           "Career",
-          "100 starts · 849.7 pts · 8.50/start"
+          "101 starts · 858.0 pts · 8.49/start"
          ]
         ]
        }
@@ -134677,7 +134727,7 @@
      }
     },
     {
-     "value": "834 pts (100 starts, 8.34/start)",
+     "value": "839 pts (101 starts, 8.31/start)",
      "holder": "Jake",
      "when": "2021–2026",
      "replay": null,
@@ -134711,11 +134761,11 @@
          ],
          [
           "2026",
-          "15 starts · 143.7 pts · 9.58/start"
+          "16 starts · 149.3 pts · 9.33/start"
          ],
          [
           "Career",
-          "100 starts · 833.7 pts · 8.34/start"
+          "101 starts · 839.3 pts · 8.31/start"
          ]
         ]
        }
@@ -134723,7 +134773,7 @@
      }
     },
     {
-     "value": "812 pts (99 starts, 8.21/start)",
+     "value": "821 pts (100 starts, 8.21/start)",
      "holder": "Ankit",
      "when": "2021–2026",
      "replay": null,
@@ -134757,11 +134807,11 @@
          ],
          [
           "2026",
-          "14 starts · 166.2 pts · 11.87/start"
+          "15 starts · 175.2 pts · 11.68/start"
          ],
          [
           "Career",
-          "99 starts · 812.4 pts · 8.21/start"
+          "100 starts · 821.4 pts · 8.21/start"
          ]
         ]
        }
@@ -134769,49 +134819,7 @@
      }
     },
     {
-     "value": "789 pts (82 starts, 9.62/start)",
-     "holder": "Alex",
-     "when": "2022–2026",
-     "replay": null,
-     "detail": {
-      "kind": "facts",
-      "title": "Alex · Defense starts",
-      "blocks": [
-       {
-        "head": "Alex",
-        "chip": null,
-        "rows": [
-         [
-          "2022",
-          "17 starts · 185.0 pts · 10.88/start"
-         ],
-         [
-          "2023",
-          "17 starts · 137.0 pts · 8.06/start"
-         ],
-         [
-          "2024",
-          "17 starts · 189.3 pts · 11.14/start"
-         ],
-         [
-          "2025",
-          "17 starts · 143.8 pts · 8.46/start"
-         ],
-         [
-          "2026",
-          "14 starts · 133.5 pts · 9.54/start"
-         ],
-         [
-          "Career",
-          "82 starts · 788.7 pts · 9.62/start"
-         ]
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "785 pts (99 starts, 7.93/start)",
+     "value": "799 pts (100 starts, 7.99/start)",
      "holder": "Ben",
      "when": "2021–2026",
      "replay": null,
@@ -134845,11 +134853,11 @@
          ],
          [
           "2026",
-          "14 starts · 127.3 pts · 9.09/start"
+          "15 starts · 141.1 pts · 9.40/start"
          ],
          [
           "Career",
-          "99 starts · 785.0 pts · 7.93/start"
+          "100 starts · 798.9 pts · 7.99/start"
          ]
         ]
        }
@@ -134857,7 +134865,49 @@
      }
     },
     {
-     "value": "737 pts (98 starts, 7.52/start)",
+     "value": "797 pts (83 starts, 9.60/start)",
+     "holder": "Alex",
+     "when": "2022–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Alex · Defense starts",
+      "blocks": [
+       {
+        "head": "Alex",
+        "chip": null,
+        "rows": [
+         [
+          "2022",
+          "17 starts · 185.0 pts · 10.88/start"
+         ],
+         [
+          "2023",
+          "17 starts · 137.0 pts · 8.06/start"
+         ],
+         [
+          "2024",
+          "17 starts · 189.3 pts · 11.14/start"
+         ],
+         [
+          "2025",
+          "17 starts · 143.8 pts · 8.46/start"
+         ],
+         [
+          "2026",
+          "15 starts · 141.5 pts · 9.44/start"
+         ],
+         [
+          "Career",
+          "83 starts · 796.7 pts · 9.60/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "748 pts (99 starts, 7.56/start)",
      "holder": "Steven",
      "when": "2021–2026",
      "replay": null,
@@ -134891,11 +134941,11 @@
          ],
          [
           "2026",
-          "14 starts · 114.3 pts · 8.16/start"
+          "15 starts · 125.7 pts · 8.38/start"
          ],
          [
           "Career",
-          "98 starts · 736.7 pts · 7.52/start"
+          "99 starts · 748.1 pts · 7.56/start"
          ]
         ]
        }
@@ -134903,7 +134953,7 @@
      }
     },
     {
-     "value": "376 pts (46 starts, 8.18/start)",
+     "value": "378 pts (47 starts, 8.04/start)",
      "holder": "Christian",
      "when": "2024–2026",
      "replay": null,
@@ -134925,11 +134975,11 @@
          ],
          [
           "2026",
-          "15 starts · 104.4 pts · 6.96/start"
+          "16 starts · 105.8 pts · 6.61/start"
          ],
          [
           "Career",
-          "46 starts · 376.4 pts · 8.18/start"
+          "47 starts · 377.7 pts · 8.04/start"
          ]
         ]
        }
@@ -134968,11 +135018,11 @@
        ],
        [
         "2026",
-        "15 starts · 125.5 pts · 8.36/start"
+        "16 starts · 139.6 pts · 8.72/start"
        ],
        [
         "Career",
-        "99 starts · 976.4 pts · 9.86/start"
+        "100 starts · 990.6 pts · 9.91/start"
        ]
       ]
      }
@@ -134989,8 +135039,8 @@
    "source": "computed",
    "metric": "ppst_qb",
    "direction": "max",
-   "value": "18.85/start (147 starts, 2,770 pts)",
-   "value_num": 18.846,
+   "value": "18.71/start (149 starts, 2,788 pts)",
+   "value_num": 18.709,
    "when": "2021–2026",
    "holder": "Ben",
    "holders": [
@@ -135010,16 +135060,16 @@
    "needs_definition": null,
    "engine_gap": null,
    "definition": "The highest career points per start at quarterback by one manager: every quarterback he has started, since 2021 (the first Sleeper season). Needs at least 50 starts at the position. Shows the starts and total points; the details view lists each season.",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "leaderboard": [
     {
-     "value": "18.85/start (147 starts, 2,770 pts)",
+     "value": "18.71/start (149 starts, 2,788 pts)",
      "holder": "Ben",
      "when": "2021–2026",
      "replay": null
     },
     {
-     "value": "18.65/start (163 starts, 3,039 pts)",
+     "value": "18.68/start (165 starts, 3,083 pts)",
      "holder": "Haan",
      "when": "2021–2026",
      "replay": null,
@@ -135053,11 +135103,11 @@
          ],
          [
           "2026",
-          "30 starts · 698.2 pts · 23.27/start"
+          "32 starts · 741.8 pts · 23.18/start"
          ],
          [
           "Career",
-          "163 starts · 3,039.2 pts · 18.65/start"
+          "165 starts · 3,082.8 pts · 18.68/start"
          ]
         ]
        }
@@ -135065,7 +135115,7 @@
      }
     },
     {
-     "value": "18.19/start (140 starts, 2,546 pts)",
+     "value": "18.13/start (142 starts, 2,575 pts)",
      "holder": "Alex",
      "when": "2022–2026",
      "replay": null,
@@ -135095,11 +135145,11 @@
          ],
          [
           "2026",
-          "27 starts · 443.1 pts · 16.41/start"
+          "29 starts · 472.2 pts · 16.28/start"
          ],
          [
           "Career",
-          "140 starts · 2,546.1 pts · 18.19/start"
+          "142 starts · 2,575.1 pts · 18.13/start"
          ]
         ]
        }
@@ -135107,7 +135157,7 @@
      }
     },
     {
-     "value": "17.99/start (92 starts, 1,655 pts)",
+     "value": "17.96/start (94 starts, 1,688 pts)",
      "holder": "Christian",
      "when": "2024–2026",
      "replay": null,
@@ -135129,11 +135179,11 @@
          ],
          [
           "2026",
-          "27 starts · 403.4 pts · 14.94/start"
+          "29 starts · 436.2 pts · 15.04/start"
          ],
          [
           "Career",
-          "92 starts · 1,655.1 pts · 17.99/start"
+          "94 starts · 1,687.9 pts · 17.96/start"
          ]
         ]
        }
@@ -135141,7 +135191,7 @@
      }
     },
     {
-     "value": "17.76/start (165 starts, 2,931 pts)",
+     "value": "17.77/start (167 starts, 2,967 pts)",
      "holder": "Joe",
      "when": "2021–2026",
      "replay": null,
@@ -135175,11 +135225,11 @@
          ],
          [
           "2026",
-          "29 starts · 524.3 pts · 18.08/start"
+          "31 starts · 560.3 pts · 18.08/start"
          ],
          [
           "Career",
-          "165 starts · 2,930.8 pts · 17.76/start"
+          "167 starts · 2,966.9 pts · 17.77/start"
          ]
         ]
        }
@@ -135187,7 +135237,7 @@
      }
     },
     {
-     "value": "17.74/start (166 starts, 2,944 pts)",
+     "value": "17.66/start (168 starts, 2,968 pts)",
      "holder": "Jake",
      "when": "2021–2026",
      "replay": null,
@@ -135221,11 +135271,11 @@
          ],
          [
           "2026",
-          "30 starts · 588.3 pts · 19.61/start"
+          "32 starts · 611.7 pts · 19.12/start"
          ],
          [
           "Career",
-          "166 starts · 2,944.1 pts · 17.74/start"
+          "168 starts · 2,967.5 pts · 17.66/start"
          ]
         ]
        }
@@ -135233,7 +135283,7 @@
      }
     },
     {
-     "value": "17.29/start (150 starts, 2,594 pts)",
+     "value": "17.19/start (152 starts, 2,613 pts)",
      "holder": "Steven",
      "when": "2021–2026",
      "replay": null,
@@ -135267,11 +135317,11 @@
          ],
          [
           "2026",
-          "22 starts · 316.7 pts · 14.40/start"
+          "24 starts · 336.2 pts · 14.01/start"
          ],
          [
           "Career",
-          "150 starts · 2,593.6 pts · 17.29/start"
+          "152 starts · 2,613.1 pts · 17.19/start"
          ]
         ]
        }
@@ -135279,7 +135329,7 @@
      }
     },
     {
-     "value": "16.87/start (156 starts, 2,632 pts)",
+     "value": "16.75/start (158 starts, 2,646 pts)",
      "holder": "Aidan",
      "when": "2021–2026",
      "replay": null,
@@ -135313,11 +135363,11 @@
          ],
          [
           "2026",
-          "30 starts · 412.9 pts · 13.76/start"
+          "32 starts · 426.8 pts · 13.34/start"
          ],
          [
           "Career",
-          "156 starts · 2,632.1 pts · 16.87/start"
+          "158 starts · 2,646.0 pts · 16.75/start"
          ]
         ]
        }
@@ -135359,7 +135409,7 @@
      }
     },
     {
-     "value": "16.53/start (150 starts, 2,479 pts)",
+     "value": "16.49/start (152 starts, 2,507 pts)",
      "holder": "Ankit",
      "when": "2021–2026",
      "replay": null,
@@ -135393,11 +135443,11 @@
          ],
          [
           "2026",
-          "25 starts · 360.7 pts · 14.43/start"
+          "27 starts · 388.3 pts · 14.38/start"
          ],
          [
           "Career",
-          "150 starts · 2,479.4 pts · 16.53/start"
+          "152 starts · 2,507.0 pts · 16.49/start"
          ]
         ]
        }
@@ -135436,11 +135486,11 @@
        ],
        [
         "2026",
-        "27 starts · 599.4 pts · 22.20/start"
+        "29 starts · 616.7 pts · 21.27/start"
        ],
        [
         "Career",
-        "147 starts · 2,770.3 pts · 18.85/start"
+        "149 starts · 2,787.7 pts · 18.71/start"
        ]
       ]
      }
@@ -135456,8 +135506,8 @@
    "source": "computed",
    "metric": "ppst_rb",
    "direction": "max",
-   "value": "16.39/start (256 starts, 4,197 pts)",
-   "value_num": 16.394,
+   "value": "16.33/start (258 starts, 4,214 pts)",
+   "value_num": 16.334,
    "when": "2021–2026",
    "holder": "Steven",
    "holders": [
@@ -135477,16 +135527,16 @@
    "needs_definition": null,
    "engine_gap": null,
    "definition": "The highest career points per start at running back by one manager: every running back he has started, since 2021 (the first Sleeper season). Needs at least 50 starts at the position. Shows the starts and total points; the details view lists each season.",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "leaderboard": [
     {
-     "value": "16.39/start (256 starts, 4,197 pts)",
+     "value": "16.33/start (258 starts, 4,214 pts)",
      "holder": "Steven",
      "when": "2021–2026",
      "replay": null
     },
     {
-     "value": "16.36/start (238 starts, 3,895 pts)",
+     "value": "16.33/start (240 starts, 3,920 pts)",
      "holder": "Ankit",
      "when": "2021–2026",
      "replay": null,
@@ -135520,11 +135570,11 @@
          ],
          [
           "2026",
-          "38 starts · 744.1 pts · 19.58/start"
+          "40 starts · 769.5 pts · 19.24/start"
          ],
          [
           "Career",
-          "238 starts · 3,894.6 pts · 16.36/start"
+          "240 starts · 3,920.0 pts · 16.33/start"
          ]
         ]
        }
@@ -135532,7 +135582,7 @@
      }
     },
     {
-     "value": "15.49/start (116 starts, 1,797 pts)",
+     "value": "15.51/start (118 starts, 1,830 pts)",
      "holder": "Christian",
      "when": "2024–2026",
      "replay": null,
@@ -135554,11 +135604,11 @@
          ],
          [
           "2026",
-          "41 starts · 661.3 pts · 16.13/start"
+          "43 starts · 694.4 pts · 16.15/start"
          ],
          [
           "Career",
-          "116 starts · 1,796.8 pts · 15.49/start"
+          "118 starts · 1,829.9 pts · 15.51/start"
          ]
         ]
        }
@@ -135566,7 +135616,7 @@
      }
     },
     {
-     "value": "15.13/start (246 starts, 3,723 pts)",
+     "value": "15.10/start (248 starts, 3,745 pts)",
      "holder": "Ben",
      "when": "2021–2026",
      "replay": null,
@@ -135600,11 +135650,11 @@
          ],
          [
           "2026",
-          "29 starts · 463.3 pts · 15.97/start"
+          "31 starts · 485.5 pts · 15.66/start"
          ],
          [
           "Career",
-          "246 starts · 3,723.2 pts · 15.13/start"
+          "248 starts · 3,745.4 pts · 15.10/start"
          ]
         ]
        }
@@ -135612,7 +135662,7 @@
      }
     },
     {
-     "value": "14.67/start (265 starts, 3,886 pts)",
+     "value": "14.60/start (268 starts, 3,913 pts)",
      "holder": "Aidan",
      "when": "2021–2026",
      "replay": null,
@@ -135646,11 +135696,11 @@
          ],
          [
           "2026",
-          "36 starts · 387.2 pts · 10.76/start"
+          "39 starts · 413.5 pts · 10.60/start"
          ],
          [
           "Career",
-          "265 starts · 3,886.3 pts · 14.67/start"
+          "268 starts · 3,912.6 pts · 14.60/start"
          ]
         ]
        }
@@ -135658,7 +135708,49 @@
      }
     },
     {
-     "value": "14.55/start (255 starts, 3,711 pts)",
+     "value": "14.54/start (203 starts, 2,952 pts)",
+     "holder": "Alex",
+     "when": "2022–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Alex · Running Back starts",
+      "blocks": [
+       {
+        "head": "Alex",
+        "chip": null,
+        "rows": [
+         [
+          "2022",
+          "43 starts · 560.8 pts · 13.04/start"
+         ],
+         [
+          "2023",
+          "42 starts · 439.4 pts · 10.46/start"
+         ],
+         [
+          "2024",
+          "38 starts · 667.3 pts · 17.56/start"
+         ],
+         [
+          "2025",
+          "42 starts · 556.8 pts · 13.26/start"
+         ],
+         [
+          "2026",
+          "38 starts · 727.3 pts · 19.14/start"
+         ],
+         [
+          "Career",
+          "203 starts · 2,951.6 pts · 14.54/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "14.50/start (258 starts, 3,741 pts)",
      "holder": "Joe",
      "when": "2021–2026",
      "replay": null,
@@ -135692,11 +135784,11 @@
          ],
          [
           "2026",
-          "39 starts · 568.0 pts · 14.56/start"
+          "42 starts · 598.2 pts · 14.24/start"
          ],
          [
           "Career",
-          "255 starts · 3,710.9 pts · 14.55/start"
+          "258 starts · 3,741.1 pts · 14.50/start"
          ]
         ]
        }
@@ -135704,49 +135796,7 @@
      }
     },
     {
-     "value": "14.50/start (201 starts, 2,915 pts)",
-     "holder": "Alex",
-     "when": "2022–2026",
-     "replay": null,
-     "detail": {
-      "kind": "facts",
-      "title": "Alex · Running Back starts",
-      "blocks": [
-       {
-        "head": "Alex",
-        "chip": null,
-        "rows": [
-         [
-          "2022",
-          "43 starts · 560.8 pts · 13.04/start"
-         ],
-         [
-          "2023",
-          "42 starts · 439.4 pts · 10.46/start"
-         ],
-         [
-          "2024",
-          "38 starts · 667.3 pts · 17.56/start"
-         ],
-         [
-          "2025",
-          "42 starts · 556.8 pts · 13.26/start"
-         ],
-         [
-          "2026",
-          "36 starts · 691.1 pts · 19.20/start"
-         ],
-         [
-          "Career",
-          "201 starts · 2,915.4 pts · 14.50/start"
-         ]
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "14.42/start (226 starts, 3,259 pts)",
+     "value": "14.47/start (229 starts, 3,315 pts)",
      "holder": "Haan",
      "when": "2021–2026",
      "replay": null,
@@ -135780,11 +135830,11 @@
          ],
          [
           "2026",
-          "33 starts · 681.1 pts · 20.64/start"
+          "36 starts · 736.7 pts · 20.46/start"
          ],
          [
           "Career",
-          "226 starts · 3,258.9 pts · 14.42/start"
+          "229 starts · 3,314.5 pts · 14.47/start"
          ]
         ]
        }
@@ -135792,7 +135842,7 @@
      }
     },
     {
-     "value": "14.23/start (228 starts, 3,245 pts)",
+     "value": "14.16/start (230 starts, 3,256 pts)",
      "holder": "Ryan",
      "when": "2021–2026",
      "replay": null,
@@ -135826,11 +135876,11 @@
          ],
          [
           "2026",
-          "31 starts · 397.7 pts · 12.83/start"
+          "33 starts · 408.4 pts · 12.38/start"
          ],
          [
           "Career",
-          "228 starts · 3,245.0 pts · 14.23/start"
+          "230 starts · 3,255.7 pts · 14.16/start"
          ]
         ]
        }
@@ -135838,7 +135888,7 @@
      }
     },
     {
-     "value": "13.06/start (217 starts, 2,834 pts)",
+     "value": "13.08/start (219 starts, 2,865 pts)",
      "holder": "Jake",
      "when": "2021–2026",
      "replay": null,
@@ -135872,11 +135922,11 @@
          ],
          [
           "2026",
-          "30 starts · 530.9 pts · 17.70/start"
+          "32 starts · 561.3 pts · 17.54/start"
          ],
          [
           "Career",
-          "217 starts · 2,834.2 pts · 13.06/start"
+          "219 starts · 2,864.6 pts · 13.08/start"
          ]
         ]
        }
@@ -135915,11 +135965,11 @@
        ],
        [
         "2026",
-        "35 starts · 662.9 pts · 18.94/start"
+        "37 starts · 680.0 pts · 18.38/start"
        ],
        [
         "Career",
-        "256 starts · 4,196.9 pts · 16.39/start"
+        "258 starts · 4,214.0 pts · 16.33/start"
        ]
       ]
      }
@@ -135935,8 +135985,8 @@
    "source": "computed",
    "metric": "ppst_wr",
    "direction": "max",
-   "value": "15.75/start (291 starts, 4,583 pts)",
-   "value_num": 15.747,
+   "value": "15.77/start (294 starts, 4,638 pts)",
+   "value_num": 15.775,
    "when": "2021–2026",
    "holder": "Ben",
    "holders": [
@@ -135947,7 +135997,15 @@
    "notes": [],
    "evidence": [],
    "replay": null,
-   "previous": null,
+   "previous": {
+    "value": "15.75/start (291 starts, 4,583 pts)",
+    "holder": "Ben",
+    "when": "2021–2026",
+    "team": "",
+    "evidence": [],
+    "replaced_on": "2026-12-29",
+    "replaced_by": "Ben"
+   },
    "ties": [],
    "locked": false,
    "status": "active",
@@ -135956,16 +136014,16 @@
    "needs_definition": null,
    "engine_gap": null,
    "definition": "The highest career points per start at wide receiver by one manager: every wide receiver he has started, since 2021 (the first Sleeper season). Needs at least 50 starts at the position. Shows the starts and total points; the details view lists each season.",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "leaderboard": [
     {
-     "value": "15.75/start (291 starts, 4,583 pts)",
+     "value": "15.77/start (294 starts, 4,638 pts)",
      "holder": "Ben",
      "when": "2021–2026",
      "replay": null
     },
     {
-     "value": "15.14/start (234 starts, 3,544 pts)",
+     "value": "15.06/start (237 starts, 3,570 pts)",
      "holder": "Alex",
      "when": "2022–2026",
      "replay": null,
@@ -135995,11 +136053,11 @@
          ],
          [
           "2026",
-          "37 starts · 604.1 pts · 16.33/start"
+          "40 starts · 630.5 pts · 15.76/start"
          ],
          [
           "Career",
-          "234 starts · 3,543.7 pts · 15.14/start"
+          "237 starts · 3,570.1 pts · 15.06/start"
          ]
         ]
        }
@@ -136007,7 +136065,7 @@
      }
     },
     {
-     "value": "14.47/start (301 starts, 4,357 pts)",
+     "value": "14.49/start (304 starts, 4,405 pts)",
      "holder": "Ankit",
      "when": "2021–2026",
      "replay": null,
@@ -136041,11 +136099,11 @@
          ],
          [
           "2026",
-          "32 starts · 539.9 pts · 16.87/start"
+          "35 starts · 588.2 pts · 16.81/start"
          ],
          [
           "Career",
-          "301 starts · 4,356.7 pts · 14.47/start"
+          "304 starts · 4,405.0 pts · 14.49/start"
          ]
         ]
        }
@@ -136053,7 +136111,7 @@
      }
     },
     {
-     "value": "14.13/start (315 starts, 4,452 pts)",
+     "value": "14.18/start (316 starts, 4,482 pts)",
      "holder": "Jake",
      "when": "2021–2026",
      "replay": null,
@@ -136087,11 +136145,11 @@
          ],
          [
           "2026",
-          "43 starts · 554.9 pts · 12.91/start"
+          "44 starts · 585.0 pts · 13.30/start"
          ],
          [
           "Career",
-          "315 starts · 4,451.6 pts · 14.13/start"
+          "316 starts · 4,481.7 pts · 14.18/start"
          ]
         ]
        }
@@ -136099,99 +136157,7 @@
      }
     },
     {
-     "value": "14.12/start (300 starts, 4,237 pts)",
-     "holder": "Haan",
-     "when": "2021–2026",
-     "replay": null,
-     "detail": {
-      "kind": "facts",
-      "title": "Haan · Wide Receiver starts",
-      "blocks": [
-       {
-        "head": "Haan",
-        "chip": null,
-        "rows": [
-         [
-          "2021",
-          "66 starts · 753.9 pts · 11.42/start"
-         ],
-         [
-          "2022",
-          "62 starts · 918.9 pts · 14.82/start"
-         ],
-         [
-          "2023",
-          "48 starts · 751.6 pts · 15.66/start"
-         ],
-         [
-          "2024",
-          "47 starts · 736.3 pts · 15.67/start"
-         ],
-         [
-          "2025",
-          "39 starts · 538.3 pts · 13.80/start"
-         ],
-         [
-          "2026",
-          "38 starts · 537.9 pts · 14.15/start"
-         ],
-         [
-          "Career",
-          "300 starts · 4,236.9 pts · 14.12/start"
-         ]
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "14.08/start (312 starts, 4,392 pts)",
-     "holder": "Ryan",
-     "when": "2021–2026",
-     "replay": null,
-     "detail": {
-      "kind": "facts",
-      "title": "Ryan · Wide Receiver starts",
-      "blocks": [
-       {
-        "head": "Ryan",
-        "chip": null,
-        "rows": [
-         [
-          "2021",
-          "66 starts · 802.6 pts · 12.16/start"
-         ],
-         [
-          "2022",
-          "64 starts · 945.9 pts · 14.78/start"
-         ],
-         [
-          "2023",
-          "37 starts · 597.0 pts · 16.14/start"
-         ],
-         [
-          "2024",
-          "39 starts · 469.3 pts · 12.03/start"
-         ],
-         [
-          "2025",
-          "61 starts · 871.0 pts · 14.28/start"
-         ],
-         [
-          "2026",
-          "45 starts · 706.1 pts · 15.69/start"
-         ],
-         [
-          "Career",
-          "312 starts · 4,392.0 pts · 14.08/start"
-         ]
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "13.99/start (285 starts, 3,987 pts)",
+     "value": "14.08/start (288 starts, 4,056 pts)",
      "holder": "Steven",
      "when": "2021–2026",
      "replay": null,
@@ -136225,11 +136191,11 @@
          ],
          [
           "2026",
-          "43 starts · 729.0 pts · 16.95/start"
+          "46 starts · 798.6 pts · 17.36/start"
          ],
          [
           "Career",
-          "285 starts · 3,986.5 pts · 13.99/start"
+          "288 starts · 4,056.1 pts · 14.08/start"
          ]
         ]
        }
@@ -136237,7 +136203,99 @@
      }
     },
     {
-     "value": "13.48/start (274 starts, 3,693 pts)",
+     "value": "14.08/start (302 starts, 4,251 pts)",
+     "holder": "Haan",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Haan · Wide Receiver starts",
+      "blocks": [
+       {
+        "head": "Haan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "66 starts · 753.9 pts · 11.42/start"
+         ],
+         [
+          "2022",
+          "62 starts · 918.9 pts · 14.82/start"
+         ],
+         [
+          "2023",
+          "48 starts · 751.6 pts · 15.66/start"
+         ],
+         [
+          "2024",
+          "47 starts · 736.3 pts · 15.67/start"
+         ],
+         [
+          "2025",
+          "39 starts · 538.3 pts · 13.80/start"
+         ],
+         [
+          "2026",
+          "40 starts · 551.8 pts · 13.79/start"
+         ],
+         [
+          "Career",
+          "302 starts · 4,250.8 pts · 14.08/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "14.00/start (315 starts, 4,411 pts)",
+     "holder": "Ryan",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Ryan · Wide Receiver starts",
+      "blocks": [
+       {
+        "head": "Ryan",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "66 starts · 802.6 pts · 12.16/start"
+         ],
+         [
+          "2022",
+          "64 starts · 945.9 pts · 14.78/start"
+         ],
+         [
+          "2023",
+          "37 starts · 597.0 pts · 16.14/start"
+         ],
+         [
+          "2024",
+          "39 starts · 469.3 pts · 12.03/start"
+         ],
+         [
+          "2025",
+          "61 starts · 871.0 pts · 14.28/start"
+         ],
+         [
+          "2026",
+          "48 starts · 725.6 pts · 15.12/start"
+         ],
+         [
+          "Career",
+          "315 starts · 4,411.5 pts · 14.00/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "13.44/start (276 starts, 3,710 pts)",
      "holder": "Aidan",
      "when": "2021–2026",
      "replay": null,
@@ -136271,11 +136329,11 @@
          ],
          [
           "2026",
-          "35 starts · 452.4 pts · 12.93/start"
+          "37 starts · 469.4 pts · 12.69/start"
          ],
          [
           "Career",
-          "274 starts · 3,693.4 pts · 13.48/start"
+          "276 starts · 3,710.4 pts · 13.44/start"
          ]
         ]
        }
@@ -136283,7 +136341,7 @@
      }
     },
     {
-     "value": "13.38/start (279 starts, 3,734 pts)",
+     "value": "13.36/start (281 starts, 3,754 pts)",
      "holder": "Joe",
      "when": "2021–2026",
      "replay": null,
@@ -136317,11 +136375,11 @@
          ],
          [
           "2026",
-          "37 starts · 446.0 pts · 12.05/start"
+          "39 starts · 466.3 pts · 11.96/start"
          ],
          [
           "Career",
-          "279 starts · 3,733.9 pts · 13.38/start"
+          "281 starts · 3,754.2 pts · 13.36/start"
          ]
         ]
        }
@@ -136329,7 +136387,7 @@
      }
     },
     {
-     "value": "13.26/start (138 starts, 1,830 pts)",
+     "value": "13.13/start (141 starts, 1,852 pts)",
      "holder": "Christian",
      "when": "2024–2026",
      "replay": null,
@@ -136351,11 +136409,11 @@
          ],
          [
           "2026",
-          "40 starts · 579.3 pts · 14.48/start"
+          "43 starts · 601.1 pts · 13.98/start"
          ],
          [
           "Career",
-          "138 starts · 1,830.0 pts · 13.26/start"
+          "141 starts · 1,851.8 pts · 13.13/start"
          ]
         ]
        }
@@ -136394,11 +136452,11 @@
        ],
        [
         "2026",
-        "42 starts · 845.9 pts · 20.14/start"
+        "45 starts · 901.2 pts · 20.03/start"
        ],
        [
         "Career",
-        "291 starts · 4,582.5 pts · 15.75/start"
+        "294 starts · 4,637.8 pts · 15.77/start"
        ]
       ]
      }
@@ -136414,8 +136472,8 @@
    "source": "computed",
    "metric": "ppst_te",
    "direction": "max",
-   "value": "13.30/start (100 starts, 1,330 pts)",
-   "value_num": 13.3,
+   "value": "13.22/start (101 starts, 1,335 pts)",
+   "value_num": 13.22,
    "when": "2021–2026",
    "holder": "Joe",
    "holders": [
@@ -136435,16 +136493,16 @@
    "needs_definition": null,
    "engine_gap": null,
    "definition": "The highest career points per start at tight end by one manager: every tight end he has started, since 2021 (the first Sleeper season). Needs at least 50 starts at the position. Shows the starts and total points; the details view lists each season.",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "leaderboard": [
     {
-     "value": "13.30/start (100 starts, 1,330 pts)",
+     "value": "13.22/start (101 starts, 1,335 pts)",
      "holder": "Joe",
      "when": "2021–2026",
      "replay": null
     },
     {
-     "value": "12.99/start (103 starts, 1,338 pts)",
+     "value": "13.08/start (104 starts, 1,360 pts)",
      "holder": "Steven",
      "when": "2021–2026",
      "replay": null,
@@ -136478,11 +136536,11 @@
          ],
          [
           "2026",
-          "14 starts · 227.4 pts · 16.24/start"
+          "15 starts · 248.9 pts · 16.59/start"
          ],
          [
           "Career",
-          "103 starts · 1,338.3 pts · 12.99/start"
+          "104 starts · 1,359.8 pts · 13.08/start"
          ]
         ]
        }
@@ -136490,7 +136548,7 @@
      }
     },
     {
-     "value": "12.48/start (110 starts, 1,373 pts)",
+     "value": "12.49/start (111 starts, 1,386 pts)",
      "holder": "Ryan",
      "when": "2021–2026",
      "replay": null,
@@ -136524,11 +136582,11 @@
          ],
          [
           "2026",
-          "15 starts · 213.7 pts · 14.25/start"
+          "16 starts · 227.2 pts · 14.20/start"
          ],
          [
           "Career",
-          "110 starts · 1,372.5 pts · 12.48/start"
+          "111 starts · 1,386.0 pts · 12.49/start"
          ]
         ]
        }
@@ -136536,7 +136594,7 @@
      }
     },
     {
-     "value": "11.35/start (108 starts, 1,225 pts)",
+     "value": "11.45/start (109 starts, 1,248 pts)",
      "holder": "Ben",
      "when": "2021–2026",
      "replay": null,
@@ -136570,11 +136628,11 @@
          ],
          [
           "2026",
-          "14 starts · 135.3 pts · 9.66/start"
+          "15 starts · 158.1 pts · 10.54/start"
          ],
          [
           "Career",
-          "108 starts · 1,225.3 pts · 11.35/start"
+          "109 starts · 1,248.1 pts · 11.45/start"
          ]
         ]
        }
@@ -136582,7 +136640,7 @@
      }
     },
     {
-     "value": "11.33/start (106 starts, 1,201 pts)",
+     "value": "11.44/start (107 starts, 1,224 pts)",
      "holder": "Aidan",
      "when": "2021–2026",
      "replay": null,
@@ -136616,11 +136674,11 @@
          ],
          [
           "2026",
-          "20 starts · 309.4 pts · 15.47/start"
+          "21 starts · 333.0 pts · 15.86/start"
          ],
          [
           "Career",
-          "106 starts · 1,200.8 pts · 11.33/start"
+          "107 starts · 1,224.4 pts · 11.44/start"
          ]
         ]
        }
@@ -136628,7 +136686,7 @@
      }
     },
     {
-     "value": "11.10/start (111 starts, 1,232 pts)",
+     "value": "11.18/start (112 starts, 1,252 pts)",
      "holder": "Haan",
      "when": "2021–2026",
      "replay": null,
@@ -136662,11 +136720,11 @@
          ],
          [
           "2026",
-          "19 starts · 164.8 pts · 8.67/start"
+          "20 starts · 184.4 pts · 9.22/start"
          ],
          [
           "Career",
-          "111 starts · 1,232.2 pts · 11.10/start"
+          "112 starts · 1,251.8 pts · 11.18/start"
          ]
         ]
        }
@@ -136674,7 +136732,7 @@
      }
     },
     {
-     "value": "10.53/start (103 starts, 1,085 pts)",
+     "value": "10.32/start (106 starts, 1,094 pts)",
      "holder": "Jake",
      "when": "2021–2026",
      "replay": null,
@@ -136708,11 +136766,11 @@
          ],
          [
           "2026",
-          "18 starts · 154.7 pts · 8.59/start"
+          "21 starts · 163.9 pts · 7.80/start"
          ],
          [
           "Career",
-          "103 starts · 1,084.9 pts · 10.53/start"
+          "106 starts · 1,094.1 pts · 10.32/start"
          ]
         ]
        }
@@ -136720,7 +136778,7 @@
      }
     },
     {
-     "value": "10.26/start (103 starts, 1,057 pts)",
+     "value": "10.22/start (104 starts, 1,062 pts)",
      "holder": "Ankit",
      "when": "2021–2026",
      "replay": null,
@@ -136754,11 +136812,11 @@
          ],
          [
           "2026",
-          "17 starts · 142.9 pts · 8.41/start"
+          "18 starts · 148.1 pts · 8.23/start"
          ],
          [
           "Career",
-          "103 starts · 1,057.3 pts · 10.26/start"
+          "104 starts · 1,062.5 pts · 10.22/start"
          ]
         ]
        }
@@ -136766,7 +136824,7 @@
      }
     },
     {
-     "value": "9.89/start (83 starts, 821 pts)",
+     "value": "9.85/start (84 starts, 827 pts)",
      "holder": "Alex",
      "when": "2022–2026",
      "replay": null,
@@ -136796,11 +136854,11 @@
          ],
          [
           "2026",
-          "14 starts · 149.4 pts · 10.67/start"
+          "15 starts · 155.9 pts · 10.39/start"
          ],
          [
           "Career",
-          "83 starts · 820.9 pts · 9.89/start"
+          "84 starts · 827.4 pts · 9.85/start"
          ]
         ]
        }
@@ -136873,11 +136931,11 @@
        ],
        [
         "2026",
-        "15 starts · 253.2 pts · 16.88/start"
+        "16 starts · 258.4 pts · 16.15/start"
        ],
        [
         "Career",
-        "100 starts · 1,330.0 pts · 13.30/start"
+        "101 starts · 1,335.2 pts · 13.22/start"
        ]
       ]
      }
@@ -136893,19 +136951,27 @@
    "source": "computed",
    "metric": "ppst_k",
    "direction": "max",
-   "value": "9.45/start (100 starts, 945 pts)",
-   "value_num": 9.446,
-   "when": "2021–2026",
-   "holder": "Jake",
+   "value": "10.43/start (50 starts, 522 pts)",
+   "value_num": 10.431,
+   "when": "2024–2026",
+   "holder": "Christian",
    "holders": [
-    "Jake"
+    "Christian"
    ],
    "league_level": false,
    "team": "",
    "notes": [],
    "evidence": [],
    "replay": null,
-   "previous": null,
+   "previous": {
+    "value": "9.45/start (100 starts, 945 pts)",
+    "holder": "Jake",
+    "when": "2021–2026",
+    "team": "",
+    "evidence": [],
+    "replaced_on": "2026-12-29",
+    "replaced_by": "Christian"
+   },
    "ties": [],
    "locked": false,
    "status": "active",
@@ -136914,16 +136980,62 @@
    "needs_definition": null,
    "engine_gap": null,
    "definition": "The highest career points per start at kicker by one manager: every kicker he has started, since 2021 (the first Sleeper season). Needs at least 50 starts at the position. Shows the starts and total points; the details view lists each season.",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "leaderboard": [
     {
-     "value": "9.45/start (100 starts, 945 pts)",
-     "holder": "Jake",
-     "when": "2021–2026",
+     "value": "10.43/start (50 starts, 522 pts)",
+     "holder": "Christian",
+     "when": "2024–2026",
      "replay": null
     },
     {
-     "value": "9.22/start (99 starts, 913 pts)",
+     "value": "9.49/start (101 starts, 959 pts)",
+     "holder": "Jake",
+     "when": "2021–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Jake · Kicker starts",
+      "blocks": [
+       {
+        "head": "Jake",
+        "chip": null,
+        "rows": [
+         [
+          "2021",
+          "17 starts · 145.0 pts · 8.53/start"
+         ],
+         [
+          "2022",
+          "17 starts · 132.0 pts · 7.76/start"
+         ],
+         [
+          "2023",
+          "17 starts · 125.4 pts · 7.38/start"
+         ],
+         [
+          "2024",
+          "17 starts · 182.6 pts · 10.74/start"
+         ],
+         [
+          "2025",
+          "17 starts · 187.4 pts · 11.02/start"
+         ],
+         [
+          "2026",
+          "16 starts · 186.4 pts · 11.65/start"
+         ],
+         [
+          "Career",
+          "101 starts · 958.7 pts · 9.49/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "9.25/start (100 starts, 925 pts)",
      "holder": "Ankit",
      "when": "2021–2026",
      "replay": null,
@@ -136957,11 +137069,11 @@
          ],
          [
           "2026",
-          "14 starts · 107.1 pts · 7.65/start"
+          "15 starts · 119.5 pts · 7.97/start"
          ],
          [
           "Career",
-          "99 starts · 913.0 pts · 9.22/start"
+          "100 starts · 925.4 pts · 9.25/start"
          ]
         ]
        }
@@ -136969,7 +137081,7 @@
      }
     },
     {
-     "value": "9.14/start (100 starts, 914 pts)",
+     "value": "9.09/start (101 starts, 918 pts)",
      "holder": "Ryan",
      "when": "2021–2026",
      "replay": null,
@@ -137003,11 +137115,11 @@
          ],
          [
           "2026",
-          "15 starts · 175.0 pts · 11.67/start"
+          "16 starts · 179.2 pts · 11.20/start"
          ],
          [
           "Career",
-          "100 starts · 913.5 pts · 9.14/start"
+          "101 starts · 917.7 pts · 9.09/start"
          ]
         ]
        }
@@ -137015,49 +137127,7 @@
      }
     },
     {
-     "value": "8.88/start (82 starts, 729 pts)",
-     "holder": "Alex",
-     "when": "2022–2026",
-     "replay": null,
-     "detail": {
-      "kind": "facts",
-      "title": "Alex · Kicker starts",
-      "blocks": [
-       {
-        "head": "Alex",
-        "chip": null,
-        "rows": [
-         [
-          "2022",
-          "17 starts · 130.0 pts · 7.65/start"
-         ],
-         [
-          "2023",
-          "17 starts · 181.8 pts · 10.69/start"
-         ],
-         [
-          "2024",
-          "17 starts · 156.4 pts · 9.20/start"
-         ],
-         [
-          "2025",
-          "17 starts · 153.0 pts · 9.00/start"
-         ],
-         [
-          "2026",
-          "14 starts · 107.3 pts · 7.66/start"
-         ],
-         [
-          "Career",
-          "82 starts · 728.6 pts · 8.88/start"
-         ]
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "8.77/start (100 starts, 877 pts)",
+     "value": "8.87/start (101 starts, 896 pts)",
      "holder": "Joe",
      "when": "2021–2026",
      "replay": null,
@@ -137091,11 +137161,53 @@
          ],
          [
           "2026",
-          "15 starts · 169.2 pts · 11.28/start"
+          "16 starts · 188.1 pts · 11.76/start"
          ],
          [
           "Career",
-          "100 starts · 876.8 pts · 8.77/start"
+          "101 starts · 895.7 pts · 8.87/start"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "value": "8.84/start (83 starts, 733 pts)",
+     "holder": "Alex",
+     "when": "2022–2026",
+     "replay": null,
+     "detail": {
+      "kind": "facts",
+      "title": "Alex · Kicker starts",
+      "blocks": [
+       {
+        "head": "Alex",
+        "chip": null,
+        "rows": [
+         [
+          "2022",
+          "17 starts · 130.0 pts · 7.65/start"
+         ],
+         [
+          "2023",
+          "17 starts · 181.8 pts · 10.69/start"
+         ],
+         [
+          "2024",
+          "17 starts · 156.4 pts · 9.20/start"
+         ],
+         [
+          "2025",
+          "17 starts · 153.0 pts · 9.00/start"
+         ],
+         [
+          "2026",
+          "15 starts · 112.1 pts · 7.47/start"
+         ],
+         [
+          "Career",
+          "83 starts · 733.3 pts · 8.84/start"
          ]
         ]
        }
@@ -137137,7 +137249,7 @@
      }
     },
     {
-     "value": "8.71/start (100 starts, 871 pts)",
+     "value": "8.68/start (101 starts, 877 pts)",
      "holder": "Aidan",
      "when": "2021–2026",
      "replay": null,
@@ -137171,11 +137283,11 @@
          ],
          [
           "2026",
-          "15 starts · 123.4 pts · 8.23/start"
+          "16 starts · 129.7 pts · 8.11/start"
          ],
          [
           "Career",
-          "100 starts · 870.8 pts · 8.71/start"
+          "101 starts · 877.1 pts · 8.68/start"
          ]
         ]
        }
@@ -137183,53 +137295,7 @@
      }
     },
     {
-     "value": "8.45/start (99 starts, 837 pts)",
-     "holder": "Steven",
-     "when": "2021–2026",
-     "replay": null,
-     "detail": {
-      "kind": "facts",
-      "title": "Steven · Kicker starts",
-      "blocks": [
-       {
-        "head": "Steven",
-        "chip": null,
-        "rows": [
-         [
-          "2021",
-          "17 starts · 106.5 pts · 6.26/start"
-         ],
-         [
-          "2022",
-          "17 starts · 131.2 pts · 7.72/start"
-         ],
-         [
-          "2023",
-          "17 starts · 145.2 pts · 8.54/start"
-         ],
-         [
-          "2024",
-          "17 starts · 167.6 pts · 9.86/start"
-         ],
-         [
-          "2025",
-          "17 starts · 155.8 pts · 9.17/start"
-         ],
-         [
-          "2026",
-          "14 starts · 130.3 pts · 9.31/start"
-         ],
-         [
-          "Career",
-          "99 starts · 836.6 pts · 8.45/start"
-         ]
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "value": "8.43/start (100 starts, 843 pts)",
+     "value": "8.41/start (101 starts, 850 pts)",
      "holder": "Haan",
      "when": "2021–2026",
      "replay": null,
@@ -137263,11 +137329,11 @@
          ],
          [
           "2026",
-          "15 starts · 146.6 pts · 9.77/start"
+          "16 starts · 153.1 pts · 9.57/start"
          ],
          [
           "Career",
-          "100 starts · 843.2 pts · 8.43/start"
+          "101 starts · 849.7 pts · 8.41/start"
          ]
         ]
        }
@@ -137275,45 +137341,45 @@
      }
     },
     {
-     "value": "8.01/start (99 starts, 793 pts)",
-     "holder": "Ben",
+     "value": "8.41/start (100 starts, 841 pts)",
+     "holder": "Steven",
      "when": "2021–2026",
      "replay": null,
      "detail": {
       "kind": "facts",
-      "title": "Ben · Kicker starts",
+      "title": "Steven · Kicker starts",
       "blocks": [
        {
-        "head": "Ben",
+        "head": "Steven",
         "chip": null,
         "rows": [
          [
           "2021",
-          "17 starts · 129.0 pts · 7.59/start"
+          "17 starts · 106.5 pts · 6.26/start"
          ],
          [
           "2022",
-          "17 starts · 125.6 pts · 7.39/start"
+          "17 starts · 131.2 pts · 7.72/start"
          ],
          [
           "2023",
-          "17 starts · 114.8 pts · 6.75/start"
+          "17 starts · 145.2 pts · 8.54/start"
          ],
          [
           "2024",
-          "17 starts · 190.1 pts · 11.18/start"
+          "17 starts · 167.6 pts · 9.86/start"
          ],
          [
           "2025",
-          "17 starts · 115.3 pts · 6.78/start"
+          "17 starts · 155.8 pts · 9.17/start"
          ],
          [
           "2026",
-          "14 starts · 117.7 pts · 8.41/start"
+          "15 starts · 135.0 pts · 9.00/start"
          ],
          [
           "Career",
-          "99 starts · 792.6 pts · 8.01/start"
+          "100 starts · 841.3 pts · 8.41/start"
          ]
         ]
        }
@@ -137324,39 +137390,27 @@
    "by_season": [],
    "detail": {
     "kind": "facts",
-    "title": "Jake · Kicker starts",
+    "title": "Christian · Kicker starts",
     "blocks": [
      {
-      "head": "Jake",
+      "head": "Christian",
       "chip": null,
       "rows": [
        [
-        "2021",
-        "17 starts · 145.0 pts · 8.53/start"
-       ],
-       [
-        "2022",
-        "17 starts · 132.0 pts · 7.76/start"
-       ],
-       [
-        "2023",
-        "17 starts · 125.4 pts · 7.38/start"
-       ],
-       [
         "2024",
-        "17 starts · 182.6 pts · 10.74/start"
+        "17 starts · 183.8 pts · 10.81/start"
        ],
        [
         "2025",
-        "17 starts · 187.4 pts · 11.02/start"
+        "17 starts · 176.9 pts · 10.41/start"
        ],
        [
         "2026",
-        "15 starts · 172.3 pts · 11.48/start"
+        "16 starts · 160.8 pts · 10.05/start"
        ],
        [
         "Career",
-        "100 starts · 944.6 pts · 9.45/start"
+        "50 starts · 521.5 pts · 10.43/start"
        ]
       ]
      }
@@ -137372,8 +137426,8 @@
    "source": "computed",
    "metric": "ppst_def",
    "direction": "max",
-   "value": "9.86/start (99 starts, 976 pts)",
-   "value_num": 9.863,
+   "value": "9.91/start (100 starts, 991 pts)",
+   "value_num": 9.906,
    "when": "2021–2026",
    "holder": "Aidan",
    "holders": [
@@ -137384,7 +137438,15 @@
    "notes": [],
    "evidence": [],
    "replay": null,
-   "previous": null,
+   "previous": {
+    "value": "9.86/start (99 starts, 976 pts)",
+    "holder": "Aidan",
+    "when": "2021–2026",
+    "team": "",
+    "evidence": [],
+    "replaced_on": "2026-12-29",
+    "replaced_by": "Aidan"
+   },
    "ties": [],
    "locked": false,
    "status": "active",
@@ -137393,16 +137455,16 @@
    "needs_definition": null,
    "engine_gap": null,
    "definition": "The highest career points per start at defense by one manager: every defense he has started, since 2021 (the first Sleeper season). Needs at least 50 starts at the position. Shows the starts and total points; the details view lists each season.",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "leaderboard": [
     {
-     "value": "9.86/start (99 starts, 976 pts)",
+     "value": "9.91/start (100 starts, 991 pts)",
      "holder": "Aidan",
      "when": "2021–2026",
      "replay": null
     },
     {
-     "value": "9.62/start (82 starts, 789 pts)",
+     "value": "9.60/start (83 starts, 797 pts)",
      "holder": "Alex",
      "when": "2022–2026",
      "replay": null,
@@ -137432,11 +137494,11 @@
          ],
          [
           "2026",
-          "14 starts · 133.5 pts · 9.54/start"
+          "15 starts · 141.5 pts · 9.44/start"
          ],
          [
           "Career",
-          "82 starts · 788.7 pts · 9.62/start"
+          "83 starts · 796.7 pts · 9.60/start"
          ]
         ]
        }
@@ -137444,7 +137506,7 @@
      }
     },
     {
-     "value": "8.72/start (99 starts, 863 pts)",
+     "value": "8.80/start (100 starts, 880 pts)",
      "holder": "Ryan",
      "when": "2021–2026",
      "replay": null,
@@ -137478,11 +137540,11 @@
          ],
          [
           "2026",
-          "15 starts · 135.4 pts · 9.03/start"
+          "16 starts · 151.9 pts · 9.50/start"
          ],
          [
           "Career",
-          "99 starts · 863.1 pts · 8.72/start"
+          "100 starts · 879.6 pts · 8.80/start"
          ]
         ]
        }
@@ -137490,7 +137552,7 @@
      }
     },
     {
-     "value": "8.63/start (100 starts, 863 pts)",
+     "value": "8.63/start (101 starts, 872 pts)",
      "holder": "Joe",
      "when": "2021–2026",
      "replay": null,
@@ -137524,11 +137586,11 @@
          ],
          [
           "2026",
-          "15 starts · 142.0 pts · 9.47/start"
+          "16 starts · 150.9 pts · 9.43/start"
          ],
          [
           "Career",
-          "100 starts · 862.8 pts · 8.63/start"
+          "101 starts · 871.6 pts · 8.63/start"
          ]
         ]
        }
@@ -137536,7 +137598,7 @@
      }
     },
     {
-     "value": "8.50/start (100 starts, 850 pts)",
+     "value": "8.49/start (101 starts, 858 pts)",
      "holder": "Haan",
      "when": "2021–2026",
      "replay": null,
@@ -137570,11 +137632,11 @@
          ],
          [
           "2026",
-          "15 starts · 133.0 pts · 8.86/start"
+          "16 starts · 141.2 pts · 8.83/start"
          ],
          [
           "Career",
-          "100 starts · 849.7 pts · 8.50/start"
+          "101 starts · 858.0 pts · 8.49/start"
          ]
         ]
        }
@@ -137582,7 +137644,7 @@
      }
     },
     {
-     "value": "8.34/start (100 starts, 834 pts)",
+     "value": "8.31/start (101 starts, 839 pts)",
      "holder": "Jake",
      "when": "2021–2026",
      "replay": null,
@@ -137616,11 +137678,11 @@
          ],
          [
           "2026",
-          "15 starts · 143.7 pts · 9.58/start"
+          "16 starts · 149.3 pts · 9.33/start"
          ],
          [
           "Career",
-          "100 starts · 833.7 pts · 8.34/start"
+          "101 starts · 839.3 pts · 8.31/start"
          ]
         ]
        }
@@ -137628,7 +137690,7 @@
      }
     },
     {
-     "value": "8.21/start (99 starts, 812 pts)",
+     "value": "8.21/start (100 starts, 821 pts)",
      "holder": "Ankit",
      "when": "2021–2026",
      "replay": null,
@@ -137662,11 +137724,11 @@
          ],
          [
           "2026",
-          "14 starts · 166.2 pts · 11.87/start"
+          "15 starts · 175.2 pts · 11.68/start"
          ],
          [
           "Career",
-          "99 starts · 812.4 pts · 8.21/start"
+          "100 starts · 821.4 pts · 8.21/start"
          ]
         ]
        }
@@ -137674,7 +137736,7 @@
      }
     },
     {
-     "value": "7.93/start (99 starts, 785 pts)",
+     "value": "7.99/start (100 starts, 799 pts)",
      "holder": "Ben",
      "when": "2021–2026",
      "replay": null,
@@ -137708,11 +137770,11 @@
          ],
          [
           "2026",
-          "14 starts · 127.3 pts · 9.09/start"
+          "15 starts · 141.1 pts · 9.40/start"
          ],
          [
           "Career",
-          "99 starts · 785.0 pts · 7.93/start"
+          "100 starts · 798.9 pts · 7.99/start"
          ]
         ]
        }
@@ -137720,7 +137782,7 @@
      }
     },
     {
-     "value": "7.52/start (98 starts, 737 pts)",
+     "value": "7.56/start (99 starts, 748 pts)",
      "holder": "Steven",
      "when": "2021–2026",
      "replay": null,
@@ -137754,11 +137816,11 @@
          ],
          [
           "2026",
-          "14 starts · 114.3 pts · 8.16/start"
+          "15 starts · 125.7 pts · 8.38/start"
          ],
          [
           "Career",
-          "98 starts · 736.7 pts · 7.52/start"
+          "99 starts · 748.1 pts · 7.56/start"
          ]
         ]
        }
@@ -137831,11 +137893,11 @@
        ],
        [
         "2026",
-        "15 starts · 125.5 pts · 8.36/start"
+        "16 starts · 139.6 pts · 8.72/start"
        ],
        [
         "Career",
-        "99 starts · 976.4 pts · 9.86/start"
+        "100 starts · 990.6 pts · 9.91/start"
        ]
       ]
      }
@@ -137853,10 +137915,11 @@
    "direction": "max",
    "value": "8 straight",
    "value_num": 8,
-   "when": "Week 1 2022 - Week 11 2026",
-   "holder": "Aidan over Alex",
+   "when": "Week 1 2022 - Week 11 2026; Week 15 2023 - Week 16 2026",
+   "holder": "Aidan over Alex; Steven over Jake",
    "holders": [
-    "Aidan"
+    "Aidan",
+    "Steven"
    ],
    "league_level": false,
    "team": "",
@@ -137880,7 +137943,7 @@
    "needs_definition": null,
    "engine_gap": null,
    "definition": "Most consecutive wins by one manager over the same opponent (regular season and playoffs). Counts games since 2021, when Rumble Central's records begin.",
-   "updated": "2026-11-24",
+   "updated": "2026-12-29",
    "leaderboard": [
     {
      "value": "8 straight",
@@ -137889,9 +137952,9 @@
      "replay": null
     },
     {
-     "value": "7 straight",
+     "value": "8 straight",
      "holder": "Steven over Jake",
-     "when": "Week 15 2023 - Week 3 2026",
+     "when": "Week 15 2023 - Week 16 2026",
      "replay": null
     },
     {
@@ -137907,6 +137970,12 @@
      "replay": null
     },
     {
+     "value": "6 straight",
+     "holder": "Haan over Ryan",
+     "when": "Week 15 2023 - Week 16 2026",
+     "replay": null
+    },
+    {
      "value": "5 straight",
      "holder": "Joe over Jake",
      "when": "Week 9 2023 - Week 8 2025",
@@ -137916,12 +137985,6 @@
      "value": "5 straight",
      "holder": "Aidan over Ryan",
      "when": "Week 10 2023 - Week 12 2025",
-     "replay": null
-    },
-    {
-     "value": "5 straight",
-     "holder": "Haan over Ryan",
-     "when": "Week 15 2023 - Week 12 2026",
      "replay": null
     },
     {
@@ -138024,6 +138087,12 @@
      "replay": null
     },
     {
+     "value": "9-3",
+     "holder": "Steven vs Jake",
+     "when": "2021-",
+     "replay": null
+    },
+    {
      "value": "6-2",
      "holder": "Joe vs Tommy",
      "when": "2021-",
@@ -138049,13 +138118,7 @@
     },
     {
      "value": "8-3",
-     "holder": "Steven vs Jake",
-     "when": "2021-",
-     "replay": null
-    },
-    {
-     "value": "5-2",
-     "holder": "Ryan vs Tommy",
+     "holder": "Haan vs Ryan",
      "when": "2021-",
      "replay": null
     }
